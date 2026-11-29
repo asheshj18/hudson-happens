@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-28T17:33:36.926287-05:00",
+ "generated": "2026-11-29T05:45:40.905274-05:00",
  "sources": {
-  "jersey_city_gov": 106,
-  "bayonne_library": 296,
+  "jersey_city_gov": 105,
+  "bayonne_library": 287,
   "hoboken_library": 114,
-  "stevens": 48,
+  "stevens": 49,
   "jc_families": 4,
-  "luma": 7,
+  "luma": 8,
   "ticketmaster": 16,
   "seatgeek": 23,
-  "eventbrite": 445,
+  "eventbrite": 432,
   "serpapi_google_events": 78
  },
  "events": [
@@ -174,150 +174,6 @@
    ],
    "free": false,
    "path": "/events/autism-2026-nov-20-7a94b8/"
-  },
-  {
-   "id": "eventbrite:1406594454879",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-11-28T19:00:00-05:00",
-   "end": "2026-11-28T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594454879",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-nov-28-53fc97/"
-  },
-  {
-   "id": "eventbrite:1831587650969",
-   "title": "Dinner with Entrepreneurs | Hoboken",
-   "description": "Join us for a cozy dinner with entrepreneurs to network, share experiences, and make new connections! Meet your next collaborator here.",
-   "start": "2026-11-28T19:00:00-05:00",
-   "end": "2026-11-28T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Hoboken, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-hoboken-tickets-1831587650969",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$29+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/dinner-with-entrepreneurs-hoboken-nov-28-0efe06/"
-  },
-  {
-   "id": "eventbrite:1835447204999",
-   "title": "Dinner with Entrepreneurs | Bayonne",
-   "description": "Join us for a cozy dinner with entrepreneurs to network, share experiences, and make new connections! Meet your next collaborator here.",
-   "start": "2026-11-28T19:00:00-05:00",
-   "end": "2026-11-28T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Bayonne, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-bayonne-tickets-1835447204999",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$23+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/dinner-with-entrepreneurs-bayonne-nov-28-9f84cb/"
-  },
-  {
-   "id": "eventbrite:1250645858429",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-11-28T20:00:00-05:00",
-   "end": "2026-11-28T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645858429",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-nov-28-66f1a9/"
-  },
-  {
-   "id": "eventbrite:676802353057",
-   "title": "Muscle Men Male Strippers Revue & Male Strip Club Shows Hoboken, NJ",
-   "description": "Muscle Men Male Revue the hottest male stripper revue in Hoboken. Come visit this ultimate Hoboken male strip club show!",
-   "start": "2026-11-28T21:00:00-05:00",
-   "end": "2026-11-28T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Muscle Men Male Strippers Hoboken NJ",
-   "address": "150-198 7th St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/muscle-men-male-strippers-revue-male-strip-club-shows-hoboken-nj-tickets-676802353057",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F126587963%2F269303848782%2F1%2Foriginal.20190808-020455?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=261%2C0%2C1730%2C865&s=7825c824ad1bf882ee5ad9d6241bb501",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/muscle-men-male-strippers-revue-male-strip-club-shows-h-nov-28-5987fa/"
-  },
-  {
-   "id": "google:daypartyrecordsalchemy20261128jerseycity",
-   "title": "Day Party Records: ALCHEMY",
-   "description": "",
-   "start": "2026-11-28T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "902 Brewing Co.",
-   "address": "902 Brewing Co., Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://events.musicofourdesire.com/de/event/mqsw-day-party-records-alchemy-party-new-york-city-united-states",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRcyQwonYH8ODrvzuM5LXTMkgNDuwD2D40zTubmqO2FvVV2t3DmejUnuvAOTiEZ0d3I6_juzEhgyDfhVmg",
-   "price": null,
-   "source": "events.musicofourdesire.com",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/day-party-records-alchemy-nov-28-66ec78/"
-  },
-  {
-   "id": "google:williemcbrides20261128hoboken",
-   "title": "Willie McBride's",
-   "description": "",
-   "start": "2026-11-28T22:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Willie McBride\u2019s",
-   "address": "Willie McBride\u2019s, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.bandsintown.com/e/108299594?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFSe1C70y7wNU0RDd1Ow7R17zM8IKBYzgF8J3JK4qu6Jftu1xxkUnCawcVigkhZhK401peS8YwoOIYyI0",
-   "price": null,
-   "source": "bandsintown.com",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/willie-mcbride-s-nov-28-3c1fc0/"
   },
   {
    "id": "eventbrite:1774166021329",
@@ -2603,26 +2459,6 @@
    "path": "/events/oceans-between-our-names-duet-version-dec-4-1bd452/"
   },
   {
-   "id": "eventbrite:1250645868459",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-04T20:00:00-05:00",
-   "end": "2026-12-04T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645868459",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-4-79ce29/"
-  },
-  {
    "id": "google:burnoutpresentsclubstamplittlehagdoolittle20261204jerseycity",
    "title": "BURNOUT presents... Club Stamp, Little Hag, Doolittle",
    "description": "",
@@ -2848,26 +2684,6 @@
    "path": "/events/concert-band-performance-dec-5-20e7fa/"
   },
   {
-   "id": "eventbrite:1250645878489",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-05T20:00:00-05:00",
-   "end": "2026-12-05T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645878489",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-5-d5df95/"
-  },
-  {
    "id": "google:freewalkerswinterhudsonriverloop20261206jerseycity",
    "title": "FreeWalkers Winter Hudson River Loop",
    "description": "",
@@ -2947,6 +2763,26 @@
    ],
    "free": false,
    "path": "/events/alan-okun-trio-dec-6-a12be7/"
+  },
+  {
+   "id": "luma:evt-0U14VuYEtlsqT0A",
+   "title": "Bonjour Girls in NYC - \u4e00\u8d77\u6765\u770b\u300a\u4eba\u751f\u4e03\u5e74\u300b\u7eaa\u5f55\u7247",
+   "description": "",
+   "start": "2026-12-06T14:00:00-05:00",
+   "end": "2026-12-06T16:30:00-05:00",
+   "all_day": false,
+   "venue": "225 Grand St",
+   "address": "225 Grand St, Jersey City, NJ 07302, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/bonjour-hwky",
+   "image": "https://images.lumacdn.com/api-uploads/ky/9e9145ab-9346-4011-b8b6-b76cc95e02fe.jpg",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/bonjour-girls-in-nyc-dec-6-3afb51/"
   },
   {
    "id": "ticketmaster:Z7r9jZ1AAA6-8",
@@ -5430,26 +5266,6 @@
    "path": "/events/the-secret-cinema-presents-creepy-christmas-films-dec-11-18d518/"
   },
   {
-   "id": "eventbrite:1250645888519",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-11T20:00:00-05:00",
-   "end": "2026-12-11T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645888519",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-11-a75fe1/"
-  },
-  {
    "id": "google:livemusic20261211bayonne",
    "title": "Live Music",
    "description": "",
@@ -5939,26 +5755,6 @@
    ],
    "free": false,
    "path": "/events/ignore-tenderness-dec-12-2a7b96/"
-  },
-  {
-   "id": "eventbrite:1250645898549",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-12T20:00:00-05:00",
-   "end": "2026-12-12T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645898549",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-12-d8e76e/"
   },
   {
    "id": "google:anthony\u00b2band20261212bayonne",
@@ -8191,26 +7987,6 @@
    "path": "/events/benefit-for-the-water-project-foodies-new-friends-dec-18-8334b5/"
   },
   {
-   "id": "eventbrite:1250645908579",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-18T20:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645908579",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-18-b91d24/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-17327870",
    "title": "Music with Miss Julia (For 6 Months through 5 Years Old)",
    "description": "Join us for Music with Miss Julia! This monthly early childhood education music class will be held on Wednesdays at 10 am in the Children\u2019s Room of the Bayonne Public Library.\n\nThe classes will meet on:\n\n\tOctober 10th\n\tNovember 21st\n\tDecember 9th\n\nThis class is for ages 6 months through 5 years old. Sessions will include drums, tambourines, shakers, ukuleles, bubbles, parachute play, dancing, singing, scarves, and instrument exploration. \n\nAdvanced registration is required for all sessions individually. Walk-ins will be accommodated if space permits. Since this event is for children, please on",
@@ -8477,26 +8253,6 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-dec-19-812733/"
-  },
-  {
-   "id": "eventbrite:1250645918609",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-19T20:00:00-05:00",
-   "end": "2026-12-19T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645918609",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-19-7219a8/"
   },
   {
    "id": "google:radiostarreturnstothevictavern20261219bayonne",
@@ -9599,26 +9355,6 @@
    "path": "/events/dance-party-at-madd-hatter-dec-25-1271e8/"
   },
   {
-   "id": "eventbrite:1250645928639",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-25T20:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645928639",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-25-abfbd0/"
-  },
-  {
    "id": "eventbrite:1406594575239",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -9702,26 +9438,6 @@
    ],
    "free": true,
    "path": "/events/tally-ho-customer-appreciation-party-dec-26-fd0f79/"
-  },
-  {
-   "id": "eventbrite:1250645938669",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-26T20:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645938669",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-26-e0dd51/"
   },
   {
    "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
@@ -13290,6 +13006,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-27-4e9f11/"
+  },
+  {
+   "id": "hoboken-library:17743569",
+   "title": "Afternoon Story Time",
+   "description": "Story Times are a great place to meet other families and join our story time community. Together we will practice our ABCs, counting to 10, and try out our animal sounds!\u00a0\n\nThe Story Time is geared towards babies and toddlers of all ages.\n\nThrough reading, talking, and singing, Story Time helps your little one develop pre-literacy skills.\u00a0\n\nQuestions? Please email Ms. Val at valerie.coughlin@hobokenlibrary.org",
+   "start": "2027-01-27T13:15:00-05:00",
+   "end": "2027-01-27T13:45:00-05:00",
+   "all_day": false,
+   "venue": "ResilienCity Park Community Room",
+   "address": "ResilienCity Park Community Room",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/17743569",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/afternoon-story-time-jan-27-7db89f/"
   },
   {
    "id": "eventbrite:1986851464214",

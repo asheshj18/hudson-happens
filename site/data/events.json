@@ -1,15 +1,15 @@
 {
- "generated": "2026-11-30T06:00:51.185950-05:00",
+ "generated": "2026-11-30T11:50:57.848256-05:00",
  "sources": {
   "jersey_city_gov": 105,
   "bayonne_library": 282,
-  "hoboken_library": 114,
+  "hoboken_library": 125,
   "stevens": 47,
   "jc_families": 4,
   "luma": 8,
   "ticketmaster": 16,
   "seatgeek": 23,
-  "eventbrite": 427,
+  "eventbrite": 426,
   "serpapi_google_events": 96
  },
  "events": [
@@ -194,46 +194,6 @@
    ],
    "free": true,
    "path": "/events/esl-class-nov-30-a529cb/"
-  },
-  {
-   "id": "City of Jersey City:21437791",
-   "title": "\"The Helix\" - 211 Baldwin Ave Affordable Housing Lottery",
-   "description": "For the Lottery Viewing of the \"The Helix\", located at 211 Baldwin Ave., Jersey City, NJ 07306. Please click this zoom link: https://us06web.zoom.us/j/81023879179. Lottery date and time subject to change. Please check back regularly to view updated lottery scheduling and zoom link information.",
-   "start": "2026-11-30T11:00:00-05:00",
-   "end": "2026-11-30T11:15:00-05:00",
-   "all_day": false,
-   "venue": null,
-   "address": "",
-   "city": "Jersey City",
-   "url": null,
-   "image": null,
-   "price": "Free",
-   "source": "City of Jersey City",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/the-helix-211-baldwin-ave-affordable-housing-lottery-nov-30-c8a0c2/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15952325",
-   "title": "Lapsit Program (Ages 18-24 Months)",
-   "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
-   "start": "2026-11-30T11:00:00-05:00",
-   "end": "2026-11-30T11:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15952325",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/lapsit-program-ages-18-24-months-nov-30-9af515/"
   },
   {
    "id": "eventbrite:1986851340845",
@@ -445,8 +405,8 @@
    "start": "2026-12-01T10:00:00-05:00",
    "end": "2026-12-01T12:00:00-05:00",
    "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
    "city": "Bayonne",
    "url": "https://bayonnelibrary.libcal.com/event/17701587",
    "image": null,
@@ -994,8 +954,8 @@
    "start": "2026-12-02T10:00:00-05:00",
    "end": "2026-12-02T12:00:00-05:00",
    "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
    "city": "Bayonne",
    "url": "https://bayonnelibrary.libcal.com/event/17701588",
    "image": null,
@@ -2520,6 +2480,26 @@
    ],
    "free": true,
    "path": "/events/tally-ho-ugly-sweater-party-dec-5-06e65d/"
+  },
+  {
+   "id": "eventbrite:2005640508752",
+   "title": "Heels Choreography with Frida Molina",
+   "description": "Build on your heels basics in this advanced beginner/intermediate class. Refine your technique and transitions with a fun choreography combo",
+   "start": "2026-12-05T19:00:00-05:00",
+   "end": "2026-12-05T20:15:00-05:00",
+   "all_day": false,
+   "venue": "Fluid Arts Studio",
+   "address": "99 Mallory Avenue, Jersey City, NJ 07304",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/heels-choreography-with-frida-molina-tickets-2005640508752",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198919361%2F3009697406825%2F1%2Foriginal.20261130-155334?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1880%2C940&s=c7c2b9cdcdea4da1898baa150bf87a23",
+   "price": "$22+",
+   "source": "Eventbrite",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": false,
+   "path": "/events/heels-choreography-with-frida-molina-dec-5-a1e7b9/"
   },
   {
    "id": "eventbrite:2003385064658",
@@ -7248,27 +7228,6 @@
    "path": "/events/karaoke-night-dec-16-94f8b3/"
   },
   {
-   "id": "eventbrite:2005402556029",
-   "title": "General Knowledge Trivia- POINTS 4 PUPS NIGHT!",
-   "description": "Come show what you know at General Knowledge Trivia!",
-   "start": "2026-12-16T19:30:00-05:00",
-   "end": "2026-12-16T21:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ale House",
-   "address": "1034 Willow Avenue, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/general-knowledge-trivia-points-4-pups-night-tickets-2005402556029",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1183189319%2F2124635856523%2F1%2Foriginal.20260428-033259?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e5b0dccbf0265bab646d599b3ef50976",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/general-knowledge-trivia-points-4-pups-night-dec-16-929dc6/"
-  },
-  {
    "id": "eventbrite:2005402842887",
    "title": "General Knowledge Trivia at Black Bear!",
    "description": "Come show what you know at General Knowledge Trivia!",
@@ -9108,27 +9067,6 @@
    "path": "/events/guest-bartender-frankie-z-dec-23-f691c3/"
   },
   {
-   "id": "eventbrite:2005403120718",
-   "title": "General Knowledge Trivia at The Ale House!",
-   "description": "Come show what you know at General Knowledge Trivia!",
-   "start": "2026-12-23T19:30:00-05:00",
-   "end": "2026-12-23T21:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ale House",
-   "address": "1034 Willow Avenue, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/general-knowledge-trivia-at-the-ale-house-tickets-2005403120718",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173592145%2F2124635856523%2F1%2Foriginal.20251228-053352?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443&fp-y=0.399&s=4c362522dbbfff93f25cef128ad04014",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/general-knowledge-trivia-at-the-ale-house-dec-23-c6f05c/"
-  },
-  {
    "id": "eventbrite:2005403502861",
    "title": "General Knowledge Trivia- End of Year Holiday Party",
    "description": "Come show what you know at General Knowledge Trivia!",
@@ -10798,6 +10736,26 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-4-9e1bfc/"
   },
   {
+   "id": "hoboken-library:18035273",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-04T11:45:00-05:00",
+   "end": "2027-01-04T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035273",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-4-aae855/"
+  },
+  {
    "id": "eventbrite:1987134068491",
    "title": "Hudson Happy Hour",
    "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
@@ -10977,6 +10935,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-6-d85136/"
+  },
+  {
+   "id": "hoboken-library:18035274",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-06T11:45:00-05:00",
+   "end": "2027-01-06T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035274",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-6-09d440/"
   },
   {
    "id": "hoboken-library:17743566",
@@ -11220,6 +11198,27 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-8-ee3af2/"
+  },
+  {
+   "id": "hoboken-library:18034956",
+   "title": "Yoga Story Time",
+   "description": "Through one longer story and lots of yoga poses our Yoga Story Time focuses on developing early literacy skills through reading and play.\u00a0\n\nMovement in story time increases your little ones engagement, attention, and comprehension. Acting as animals and objects from our stories help our young readers begin to understand narrative structure.\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-08T11:45:00-05:00",
+   "end": "2027-01-08T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym at 605 Jackson St, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18034956",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Fitness & Wellness"
+   ],
+   "free": true,
+   "path": "/events/yoga-story-time-jan-8-b4ca02/"
   },
   {
    "id": "hoboken-library:17723316",
@@ -11508,6 +11507,26 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-11-433d0b/"
   },
   {
+   "id": "hoboken-library:18035275",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-11T11:45:00-05:00",
+   "end": "2027-01-11T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035275",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-11-03115e/"
+  },
+  {
    "id": "eventbrite:1987134072503",
    "title": "Hudson Happy Hour",
    "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
@@ -11667,6 +11686,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-13-33ca36/"
+  },
+  {
+   "id": "hoboken-library:18035276",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-13T11:45:00-05:00",
+   "end": "2027-01-13T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035276",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-13-93a159/"
   },
   {
    "id": "hoboken-library:17743567",
@@ -12012,6 +12051,27 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-15-e01663/"
   },
   {
+   "id": "hoboken-library:18034957",
+   "title": "Yoga Story Time",
+   "description": "Through one longer story and lots of yoga poses our Yoga Story Time focuses on developing early literacy skills through reading and play.\u00a0\n\nMovement in story time increases your little ones engagement, attention, and comprehension. Acting as animals and objects from our stories help our young readers begin to understand narrative structure.\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-15T11:45:00-05:00",
+   "end": "2027-01-15T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym at 605 Jackson St, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18034957",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Fitness & Wellness"
+   ],
+   "free": true,
+   "path": "/events/yoga-story-time-jan-15-be5c88/"
+  },
+  {
    "id": "hoboken-library:17723317",
    "title": "Teen-Led Debate Club",
    "description": "This vibrant club provides a welcoming environment where teens can engage in lively debate games, allowing them to explore diverse topics while having fun. Participants will learn the essentials of formal debating, including its structure, rules, and effective techniques to present compelling arguments.\n\nGuided by TAB Member Gabriel, teens will have the opportunity to practice public speaking, develop persuasive strategies, and enhance their ability to think on their feet. Whether you're a seasoned debater or new to the art of argumentation, the Teen-Led Debate Club is the perfect place to cul",
@@ -12217,6 +12277,26 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-18-2d1628/"
   },
   {
+   "id": "hoboken-library:18035277",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-18T11:45:00-05:00",
+   "end": "2027-01-18T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035277",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-18-d4746b/"
+  },
+  {
    "id": "eventbrite:1987134076515",
    "title": "Hudson Happy Hour",
    "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
@@ -12417,6 +12497,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-20-ec1372/"
+  },
+  {
+   "id": "hoboken-library:18035278",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-20T11:45:00-05:00",
+   "end": "2027-01-20T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035278",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-20-40b31e/"
   },
   {
    "id": "hoboken-library:17743568",
@@ -12680,6 +12780,27 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-22-01011b/"
+  },
+  {
+   "id": "hoboken-library:18034958",
+   "title": "Yoga Story Time",
+   "description": "Through one longer story and lots of yoga poses our Yoga Story Time focuses on developing early literacy skills through reading and play.\u00a0\n\nMovement in story time increases your little ones engagement, attention, and comprehension. Acting as animals and objects from our stories help our young readers begin to understand narrative structure.\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-22T11:45:00-05:00",
+   "end": "2027-01-22T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym at 605 Jackson St, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18034958",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Fitness & Wellness"
+   ],
+   "free": true,
+   "path": "/events/yoga-story-time-jan-22-d096b4/"
   },
   {
    "id": "hoboken-library:17723318",
@@ -12988,6 +13109,26 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-25-87cc5f/"
   },
   {
+   "id": "hoboken-library:18035279",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-25T11:45:00-05:00",
+   "end": "2027-01-25T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035279",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-25-e10ddc/"
+  },
+  {
    "id": "eventbrite:1987134080527",
    "title": "Hudson Happy Hour",
    "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
@@ -13146,6 +13287,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-27-4e9f11/"
+  },
+  {
+   "id": "hoboken-library:18035280",
+   "title": "Baby Story Time",
+   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
+   "start": "2027-01-27T11:45:00-05:00",
+   "end": "2027-01-27T12:15:00-05:00",
+   "all_day": false,
+   "venue": "Damon Murray Community Gym",
+   "address": "Damon Murray Community Gym",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18035280",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/baby-story-time-jan-27-3991b4/"
   },
   {
    "id": "hoboken-library:17743569",
@@ -13348,6 +13509,26 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-28-076002/"
+  },
+  {
+   "id": "eventbrite:1986851384977",
+   "title": "Power Lunch for People on the Go",
+   "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
+   "start": "2027-01-29T11:30:00-05:00",
+   "end": "2027-01-29T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Hyatt Regency Jersey City on the Hudson",
+   "address": "2 Exchange Place, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/power-lunch-for-people-on-the-go-tickets-1986851384977",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1156281893%2F2894508074541%2F1%2Foriginal.20251017-214945?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5651cd982fe95080b9883bc88a1eed42",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/power-lunch-for-people-on-the-go-jan-29-20edae/"
   }
  ]
 }

@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-02T12:43:47.041130-05:00",
+ "generated": "2026-12-02T18:45:19.720746-05:00",
  "sources": {
   "jersey_city_gov": 111,
-  "bayonne_library": 280,
-  "hoboken_library": 138,
+  "bayonne_library": 292,
+  "hoboken_library": 140,
   "stevens": 47,
   "jc_families": 4,
   "luma": 8,
   "ticketmaster": 17,
   "seatgeek": 24,
-  "eventbrite": 427,
-  "serpapi_google_events": 67
+  "eventbrite": 426,
+  "serpapi_google_events": 79
  },
  "events": [
   {
@@ -93,26 +93,6 @@
    ],
    "free": false,
    "path": "/events/welcome-to-computer-basics-fall-2026-oct-31-1d842d/"
-  },
-  {
-   "id": "eventbrite:153877344279",
-   "title": "SAT & ACT Math & LA Prep classes",
-   "description": "Get ready to crush SAT and ACT math & LA classes with tips and tricks that actually make sense and boost your scores!",
-   "start": "2026-11-11T16:00:00-05:00",
-   "end": "2026-12-02T18:30:00-05:00",
-   "all_day": false,
-   "venue": "Hudson County Community College",
-   "address": "70 Sip Avenue, Jersey City, NJ 07306",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/sat-act-math-la-prep-classes-registration-153877344279",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196783366%2F207732017007%2F1%2Foriginal.20261028-164553?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=ca172c91bb7b3d66cdc81ace2fb49b17",
-   "price": "$285+",
-   "source": "Eventbrite",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/sat-act-math-la-prep-classes-nov-11-ae86cb/"
   },
   {
    "id": "eventbrite:2004040749830",
@@ -216,129 +196,6 @@
    "path": "/events/toy-drive-dec-2-90b245/"
   },
   {
-   "id": "google:socialemotionallearningstorytimewithjessica20261202jerseycity",
-   "title": "Social Emotional Learning - Storytime with Jessica",
-   "description": "",
-   "start": "2026-12-02T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Jersey City Free Public Library: Heights Branch",
-   "address": "Jersey City Free Public Library: Heights Branch, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://jclibrary.org/branch/heights-branch/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuw3ITT0qgq-jpUMxwTtAKcczgBAoXtJYUdnxv-mj5K4KBEL3MuRbXW_sGtwfCtwy0s_epOsfR04acgfs",
-   "price": null,
-   "source": "jclibrary.org",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/social-emotional-learning-storytime-with-jessica-dec-2-9ec11e/"
-  },
-  {
-   "id": "eventbrite:1986851342851",
-   "title": "Power Lunch for People on the Go",
-   "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
-   "start": "2026-12-02T11:30:00-05:00",
-   "end": "2026-12-02T14:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/power-lunch-for-people-on-the-go-tickets-1986851342851",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1156281893%2F2894508074541%2F1%2Foriginal.20251017-214945?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5651cd982fe95080b9883bc88a1eed42",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/power-lunch-for-people-on-the-go-dec-2-3a8c96/"
-  },
-  {
-   "id": "hoboken-library:17743563",
-   "title": "Afternoon Story Time",
-   "description": "Story Times are a great place to meet other families and join our story time community. Together we will practice our ABCs, counting to 10, and try out our animal sounds!\u00a0\n\nThe Story Time is geared towards babies and toddlers of all ages.\n\nThrough reading, talking, and singing, Story Time helps your little one develop pre-literacy skills.\u00a0\n\nQuestions? Please email Ms. Val at valerie.coughlin@hobokenlibrary.org",
-   "start": "2026-12-02T13:15:00-05:00",
-   "end": "2026-12-02T13:45:00-05:00",
-   "all_day": false,
-   "venue": "ResilienCity Park Community Room",
-   "address": "ResilienCity Park Community Room",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17743563",
-   "image": null,
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/afternoon-story-time-dec-2-843b40/"
-  },
-  {
-   "id": "hoboken-library:17724844",
-   "title": "Homework Help",
-   "description": "Homework Help is a peer tutoring program for teens that empowers students by providing academic support through peer collaboration.\n\nThis program connects students with peer tutors who assist with homework and other academic challenges, creating a nurturing environment where learning is both supportive and engaging.\n\nTAB Members can earn volunteer services hours by volunteering as peer tutors!",
-   "start": "2026-12-02T15:00:00-05:00",
-   "end": "2026-12-02T16:30:00-05:00",
-   "all_day": false,
-   "venue": "Community Lifestyle Hoboken Center",
-   "address": "Community Lifestyle Hoboken Center at 301 Jackson St.",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17724844",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/hw_help.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Community",
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/homework-help-dec-2-867bb9/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15955206",
-   "title": "Story Time (Ages 4-5 Years Old)",
-   "description": "Story Time program is on Wednesdays from 3:15-4 pm. It is for children ages 4-5 years. Each week features themed crafts and stories. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
-   "start": "2026-12-02T15:15:00-05:00",
-   "end": "2026-12-02T16:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15955206",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/story-time-ages-4-5-years-old-dec-2-b391d5/"
-  },
-  {
-   "id": "hoboken-library:17745463",
-   "title": "Move & Play Wednesday",
-   "description": "Join us at the Grand Street Branch on Wednesdays for a half-hour of movement-based learning and interactive play! Open to children of all ages.\n\nWe'll practice our social skills and gross motor skills through half an hour of singing and dancing along to popular children's songs.\n\nStay and play games, blocks, trains, and puzzles to practice fine motor skills. Board games are available for older children.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
-   "start": "2026-12-02T15:30:00-05:00",
-   "end": "2026-12-02T16:30:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17745463",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Move_and_Play_Wednesdays.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Fitness & Wellness"
-   ],
-   "free": true,
-   "path": "/events/move-play-wednesday-dec-2-023aba/"
-  },
-  {
    "id": "Stevens Institute:RliBR6EdfcnUZYuSJ1Pk",
    "title": "Stevens Men's Basketball vs Arcadia",
    "description": "Sports Game",
@@ -399,47 +256,6 @@
    "path": "/events/hudson-happy-hour-dec-2-7795db/"
   },
   {
-   "id": "google:dinnermartiniwednesdaysgirlsnightout20261202jerseycity",
-   "title": "Dinner & Martini Wednesdays | Girls Night Out",
-   "description": "",
-   "start": "2026-12-02T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Ashford",
-   "address": "The Ashford, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/the-ashford-145-newark-avenue-jersey-city-nj-07302-us/19-dinner-martini-wednesdays-girls-night-out-jersey-city/1174807268214149/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTGCmofuUPRDthjCJidPJHiUPUi9pg7vENrdyPIJFSeZecU0puwHOnHhA3X5wOrC3uxu4KaTaJQ9We0MIU",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/dinner-martini-wednesdays-girls-night-out-dec-2-7181c4/"
-  },
-  {
-   "id": "hoboken-library:17723256",
-   "title": "Math Circle",
-   "description": "Organized jointly with Stevens Institute of Technology, a math circle exposes participants to interesting, challenging, and fun mathematical activities composed by faculty in the Department of Mathematical Sciences and led by STEM undergraduates at Stevens. Students in grades 4-5 are encouraged to register and can expect to play mathematical games, solve puzzles, and do hands-on activities.\u00a0There are no entry requirements other than an interest in exploring a different side of math!\u00a0\n\nThis program is supported by Grant No. 2236229 from the National Science Foundation.\u00a0For more information on m",
-   "start": "2026-12-02T17:45:00-05:00",
-   "end": "2026-12-02T18:45:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17723256",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Math_Circle_2.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/math-circle-dec-2-568519/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-15977895",
    "title": "Chess Club (Ages 8-18)",
    "description": "Join us at Bayonne Public Library for a Chess Club with Phil Rosado! Phil is the author of \u201cMind Matter: Welcome to Chess!\u201d This weekly class for ages 8-18 meets from 6-7 pm in the Children\u2019s Room. Attendees will learn how to play chess and meet other novices. Advanced registration is required for every session that you plan to attend. Walk-ins will be included if space permits.",
@@ -459,47 +275,6 @@
    ],
    "free": true,
    "path": "/events/chess-club-ages-8-18-dec-2-756a85/"
-  },
-  {
-   "id": "ticketmaster:vv11FZ_pPUbw_x",
-   "title": "Jersey City's Inaugural Holiday Concert Presented by Mayor Solomon",
-   "description": "Join Mayor James Solomon and the City of Jersey City for an unforgettable holiday concert featuring the New Jersey Symphony at the historic Loew's Theatre! This special celebration is free for Jersey City residents, with priority access for seniors and JC students. Special thanks to our generous sponsors for helping make this inaugural holiday concert possible. We'd also like to encourage attendees to bring a new, unwrapped toy in support of the City's Toy Drive.",
-   "start": "2026-12-02T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Loew's Jersey Theatre",
-   "address": "54 Journal Square Plaza",
-   "city": "Jersey City",
-   "url": "https://www.ticketmaster.com/jersey-citys-inaugural-holiday-concert-presented-jersey-city-new-jersey-12-02-2026/event/0200656976632662",
-   "image": "https://s1.ticketm.net/dam/a/f14/ca27b688-79ef-4376-8582-4bef0f0d8f14_SOURCE",
-   "price": "Paid",
-   "source": "Ticketmaster",
-   "categories": [
-    "Arts & Culture",
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-s-inaugural-holiday-concert-presented-by-ma-dec-2-e9bf73/"
-  },
-  {
-   "id": "seatgeek:18756678",
-   "title": "New Jersey Symphony Orchestra - Jersey City",
-   "description": "",
-   "start": "2026-12-02T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Loew's Jersey Theatre",
-   "address": "54 Journal Square Plaza",
-   "city": "Jersey City",
-   "url": "https://seatgeek.com/new-jersey-symphony-orchestra-tickets/orchestral/2026-12-02-6-pm/18756678",
-   "image": null,
-   "price": "Paid",
-   "source": "SeatGeek",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/new-jersey-symphony-orchestra-jersey-city-dec-2-ea02bd/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17701622",
@@ -542,6 +317,26 @@
    ],
    "free": true,
    "path": "/events/evening-yoga-class-dec-2-c0f3cc/"
+  },
+  {
+   "id": "google:karaoke20261202hoboken",
+   "title": "Karaoke",
+   "description": "",
+   "start": "2026-12-02T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "Madd Hatter Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b10ad70a33d2bc93d14bfba/images/3Pz0W4Z_IH6ZWa2fAGRVpWvU0HNrDK9f_Abt7M3eFkE.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/karaoke-dec-2-80151f/"
   },
   {
    "id": "eventbrite:2005400288246",
@@ -933,26 +728,6 @@
    "path": "/events/women-sold-out-singles-party-ugly-sweater-edition-dec-3-5d7934/"
   },
   {
-   "id": "google:jerseycityconnectssinglespartyuglysweatereditionsinglesmixer20261203hoboken",
-   "title": "Jersey City Connects | Singles Party | Ugly Sweater Edition | Singles Mixer",
-   "description": "",
-   "start": "2026-12-03T18:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Shepherd & the Knucklehead of Hoboken",
-   "address": "The Shepherd & the Knucklehead of Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2004156921302?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9g4Zv-hTW0wkXxQErT8z9bveMSHQsE3VLgCATq_N-FWOoH-trkYvSH-yge3-q-dp5AszdEq3vvsk8nPU",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-connects-singles-party-ugly-sweater-edition-dec-3-f0834c/"
-  },
-  {
    "id": "luma:evt-1aHBCyitkO3RoPQ",
    "title": "Yoga in the Community Room, Dec 3, 7 - 8pm",
    "description": "",
@@ -1053,6 +828,46 @@
    ],
    "free": false,
    "path": "/events/end-of-the-century-the-story-of-the-ramones-dec-3-ab2f72/"
+  },
+  {
+   "id": "google:laughsfreeweeklystandupcomedy20261203jerseycity",
+   "title": "Laughs - Free Weekly Standup Comedy",
+   "description": "",
+   "start": "2026-12-03T19:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "JJ Sports Bar",
+   "address": "JJ Sports Bar, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.facebook.com/events/jj-sports-bar-4-path-plaza-jersey-city-nj-07306-us/journal-square-laughs-free-weekly-standup-comedy/3389807301201867/",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmkbi4XNayByHClIopl7FH1_ur-AWSj-SI4d4kvvwHZF5SdT_ou8s_eoO1bdGxmueKM4PRBDctgcJc-YM",
+   "price": null,
+   "source": "Facebook",
+   "categories": [
+    "Comedy"
+   ],
+   "free": true,
+   "path": "/events/laughs-free-weekly-standup-comedy-dec-3-d514a9/"
+  },
+  {
+   "id": "google:gregorymcloughlinthelemonadebandwithbarbarabeeman20261203hoboken",
+   "title": "Gregory McLoughlin & The Lemonade Band with Barbara Beeman",
+   "description": "",
+   "start": "2026-12-03T19:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "503 Social Club",
+   "address": "503 Social Club, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=503+Social+Club&ludocid=5239736050251432147&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b10ad7ebbd349731614dca5/images/w0tFMCmnAmh6Ryr5a9qkkeO4PesYhIc59yopso8bBmM.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/gregory-mcloughlin-the-lemonade-band-with-barbara-beema-dec-3-9a12df/"
   },
   {
    "id": "eventbrite:2005048712674",
@@ -1241,7 +1056,7 @@
   },
   {
    "id": "google:5fridayshappyhourtopdjs2for1bottles20261204jerseycity",
-   "title": "$5 Fridays | Happy Hour \u2192 Top Djs + 2-For-1 Bottles",
+   "title": "$5 Fridays | Happy Hour Top DJs + 2-for-1 Bottles",
    "description": "",
    "start": "2026-12-04T16:00:00-05:00",
    "end": null,
@@ -1249,10 +1064,10 @@
    "venue": "The Ashford",
    "address": "The Ashford, Jersey City, NJ",
    "city": "Jersey City",
-   "url": "https://www.google.com/search?q=The+Ashford&ludocid=1475990651375112681&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b0f58db14718b3065948eae/images/xdF1geylBrxZU6WHxUHsKcPmslyNoy81BNpF8FWScy0.jpg",
+   "url": "https://www.facebook.com/events/the-ashford-145-newark-avenue-jersey-city-nj-07302-us/5-fridays-jersey-city-happy-hour-top-djs-2-for-1-bottles/908322732274998/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQKtE37bjTf-qvywip9p6lZYfGkIIaxxkG5QwnmF66FrO6rkSPsldQfomwj1jzdh_ti5rKkSSXXKIGJSTQ",
    "price": null,
-   "source": "Google Events",
+   "source": "Facebook",
    "categories": [
     "Food & Drink"
    ],
@@ -1260,8 +1075,8 @@
    "path": "/events/5-fridays-happy-hour-top-djs-2-for-1-bottles-dec-4-4b5e79/"
   },
   {
-   "id": "google:happyhourfriday20261204hoboken",
-   "title": "Happy Hour Friday",
+   "id": "google:happyhourfridaydiscounteddaypassesbelayclass20261204hoboken",
+   "title": "Happy Hour Friday (Discounted Day Passes & Belay Class)",
    "description": "",
    "start": "2026-12-04T17:00:00-05:00",
    "end": null,
@@ -1274,30 +1089,11 @@
    "price": null,
    "source": "gravityvault.com",
    "categories": [
-    "Food & Drink"
+    "Food & Drink",
+    "Learning"
    ],
    "free": false,
-   "path": "/events/happy-hour-friday-dec-4-7f508c/"
-  },
-  {
-   "id": "google:jazzholidayrock20261204jerseycity",
-   "title": "Jazz & Holiday Rock",
-   "description": "",
-   "start": "2026-12-04T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Milk Sugar Love Creamery & Bakeshop",
-   "address": "Milk Sugar Love Creamery & Bakeshop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.instagram.com/p/DfnRBwxM7fb/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqceA22t_uQESGYNVGaDK3kaNHuXB_8bq1eILV25Ri0qfQ-Me7zAc6mmnyKavnHygXu1G9qHLikzNAn0U",
-   "price": null,
-   "source": "instagram.com",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/jazz-holiday-rock-dec-4-193173/"
+   "path": "/events/happy-hour-friday-discounted-day-passes-belay-class-dec-4-6cd529/"
   },
   {
    "id": "google:awakenjcopenmicreturns20261204jerseycity",
@@ -1444,8 +1240,28 @@
    "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-4-79ce29/"
   },
   {
-   "id": "google:showtimeatsix2620261204jerseycity",
-   "title": "Showtime at Six26",
+   "id": "google:bingo20261204hoboken",
+   "title": "Bingo",
+   "description": "",
+   "start": "2026-12-04T20:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Black Bear Hoboken Bar & Grill",
+   "address": "Black Bear Hoboken Bar & Grill, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://blackbearhoboken.com/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTs3cNgtyUbt9ff3HfNLfP1Q9hRx00gr3CIhe_E2-d-gXxDOCsLW04dCr2aGC5QA8g0Uzs4Pnoru_c0S14",
+   "price": null,
+   "source": "blackbearhoboken.com",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/bingo-dec-4-776485/"
+  },
+  {
+   "id": "google:showtime20261204jerseycity",
+   "title": "Showtime",
    "description": "",
    "start": "2026-12-04T21:00:00-05:00",
    "end": null,
@@ -1461,7 +1277,7 @@
     "Community"
    ],
    "free": false,
-   "path": "/events/showtime-at-six26-dec-4-f5bb38/"
+   "path": "/events/showtime-dec-4-8df7e3/"
   },
   {
    "id": "google:theexitsdebut20261204hoboken",
@@ -1566,8 +1382,8 @@
    "path": "/events/meet-for-coffee-dec-5-4b8458/"
   },
   {
-   "id": "google:cakepicnic20261205hoboken",
-   "title": "Cake Picnic",
+   "id": "google:hobokencakepicnic20261205hoboken",
+   "title": "Hoboken Cake Picnic",
    "description": "",
    "start": "2026-12-05T13:00:00-05:00",
    "end": null,
@@ -1583,7 +1399,27 @@
     "Community"
    ],
    "free": false,
-   "path": "/events/cake-picnic-dec-5-f7b57b/"
+   "path": "/events/hoboken-cake-picnic-dec-5-712a9f/"
+  },
+  {
+   "id": "google:jamesmaddockreturnsrescheduled20261205hoboken",
+   "title": "James Maddock Returns! Rescheduled",
+   "description": "",
+   "start": "2026-12-05T15:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "503 Social Club",
+   "address": "503 Social Club, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=503+Social+Club&ludocid=5239736050251432147&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b10ad7ebbd349731614dca5/images/BeffnUaZfiNvvWQs8_bCfLhWSf0VEYffirJ8d8oGC8A.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/james-maddock-returns-rescheduled-dec-5-32c7c0/"
   },
   {
    "id": "eventbrite:2004739761593",
@@ -1707,6 +1543,26 @@
    ],
    "free": false,
    "path": "/events/oceans-between-our-names-duet-version-dec-5-20ce11/"
+  },
+  {
+   "id": "google:jamesmaddockreturns20261205hoboken",
+   "title": "James Maddock Returns",
+   "description": "",
+   "start": "2026-12-05T19:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "503 Social Club",
+   "address": "503 Social Club, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.facebook.com/events/503-social-club-503-3rd-street-hoboken-nj-07030-us/james-maddock-returns-rescheduled-to-sat-dec-5-2026/30287000470890027/",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2EgaSoVxplNO8X1MvagnFeW2pRtz3gHj65pvs93TE7vj4nyUTMv7osp_arOcpYSeO6HIMWZt_pA1x218",
+   "price": null,
+   "source": "Facebook",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/james-maddock-returns-dec-5-e403aa/"
   },
   {
    "id": "Stevens Institute:PTgrVpWBaM49BZesBZsw",
@@ -1851,26 +1707,6 @@
    "path": "/events/alan-okun-trio-dec-6-a12be7/"
   },
   {
-   "id": "google:pitbullthemedbrunch20261206hoboken",
-   "title": "Pitbull Themed Brunch",
-   "description": "",
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "FAT TACO TEQUILA BAR | Hoboken",
-   "address": "FAT TACO TEQUILA BAR | Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.instagram.com/p/Df745swl21Z/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR27QxmhlGK0oI1ZsdI7mOifDa0m8qSsm3rP3gNL3qsfw5zsAiIawglXCLhIFP086ovWm_KIQ6A30qj_io",
-   "price": null,
-   "source": "instagram.com",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/pitbull-themed-brunch-dec-6-467950/"
-  },
-  {
    "id": "luma:evt-0U14VuYEtlsqT0A",
    "title": "Bonjour Girls in NYC - \u4e00\u8d77\u6765\u770b\u300a\u4eba\u751f\u4e03\u5e74\u300b\u7eaa\u5f55\u7247",
    "description": "",
@@ -2012,24 +1848,24 @@
    "path": "/events/live-music-irish-music-session-dec-6-859324/"
   },
   {
-   "id": "google:beginnerfriendlycampaign20261206hoboken",
-   "title": "Beginner Friendly Campaign",
+   "id": "google:jazzjamsessionwithdrummerwinardharper20261206jerseycity",
+   "title": "Jazz Jam session with drummer Winard Harper",
    "description": "",
-   "start": "2026-12-06T19:00:00-05:00",
+   "start": "2026-12-06T20:00:00-05:00",
    "end": null,
    "all_day": false,
-   "venue": "Play! Hoboken",
-   "address": "Play! Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.facebook.com/events/play-hoboken/beginner-friendly-campaign-sundays/1362903148919952/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRchxxnYrCfgoIXAzzVS2AClZs-qZj7DnCwsLaDF3Antz7WUhwWHQ6S7ojKKhiQdfzeX3A4uj8vyDIg5x8",
+   "venue": "Moore's Place",
+   "address": "Moore's Place, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.facebook.com/events/moores-lounge-189-monticello-ave-jersey-city-nj-07304-us/jazz-jam-session-with-drummer-winard-harper-every-sun-eve-no-cover/1078870041873433/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-VK_7ObeL2QKZ96P_EKcIGArtokBx1YuuJloyGK4PZjqap-F5KhR621d5oFFiGYNBQBfP1cFCrS6zd78",
    "price": null,
    "source": "Facebook",
    "categories": [
-    "Community"
+    "Music"
    ],
    "free": false,
-   "path": "/events/beginner-friendly-campaign-dec-6-e239ce/"
+   "path": "/events/jazz-jam-session-with-drummer-winard-harper-dec-6-bda775/"
   },
   {
    "id": "hoboken-library:18041388",
@@ -2315,26 +2151,6 @@
    "path": "/events/family-game-night-dec-7-ff2de3/"
   },
   {
-   "id": "google:mahjongatuncleroccos20261207hoboken",
-   "title": "Mahjong at Uncle Rocco's",
-   "description": "",
-   "start": "2026-12-07T18:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Uncle Rocco",
-   "address": "Uncle Rocco, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2004810563363?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb59vcuyye0Rojq-dDqTBUBzEvGJwIt5neD51_62gOxhzGyeSzemALLxmpV3BU3qwEGq6JPrarHthli7o",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Sports"
-   ],
-   "free": false,
-   "path": "/events/mahjong-at-uncle-rocco-s-dec-7-881759/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-17627349",
    "title": "\"Healthy vs. Unhealthy Relationships for Tweens & Teens\" Workshop",
    "description": "Join us at the Bayonne Public Library on Monday, December 7th at 7 pm in the Gallery for a special workshop \u201cHealthy vs. Unhealthy Relationships for Tweens & Teens\u201d by NJ4S Hudson County Partners in Prevention. This organization works to deliver comprehensive mental health support to K-12 students and families in Hudson County.\n\nThis workshop explains the components of healthy relationships including boundaries and consent. Students explore dating and romantic-related challenges through scenarios and questions focused on establishing boundaries, consent, and understanding healthy relationships",
@@ -2479,25 +2295,24 @@
    "path": "/events/esl-class-dec-8-82e99d/"
   },
   {
-   "id": "google:kidsartclasses20261208hoboken",
-   "title": "Kids Art Classes",
+   "id": "google:hanukkahcookiedecorating20261208hoboken",
+   "title": "Hanukkah Cookie Decorating",
    "description": "",
    "start": "2026-12-08T10:00:00-05:00",
    "end": null,
    "all_day": false,
-   "venue": "Hoboken Historical Museum",
-   "address": "Hoboken Historical Museum, Hoboken, NJ",
+   "venue": "The Bunny Hive Hoboken",
+   "address": "The Bunny Hive Hoboken, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Hoboken+Historical+Museum&ludocid=8891198615277564082&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b0f590b739fd710aebf0392/images/WLhOVc6AjfufpxC4hvs80DNsHA5dC5KZThf3IAfwdQc.jpg",
+   "url": "https://www.instagram.com/p/DgIsgz5umnu/",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRxVzuC1czWqQWJlNCJFOxjnxzEoqtYHqwneCqQKqltaLa42ijpriaZcLrnX2GmBQD6gaqgrnFiMWt1srI",
    "price": null,
-   "source": "Google Events",
+   "source": "instagram.com",
    "categories": [
-    "Kids & Family",
-    "Arts & Culture"
+    "Community"
    ],
    "free": false,
-   "path": "/events/kids-art-classes-dec-8-1a17f8/"
+   "path": "/events/hanukkah-cookie-decorating-dec-8-f12e67/"
   },
   {
    "id": "hoboken-library:17745414",
@@ -2661,6 +2476,26 @@
    ],
    "free": true,
    "path": "/events/free-childhood-vaccination-clinic-ages-18-and-under-dec-8-f46d22/"
+  },
+  {
+   "id": "google:explorethefarmersmarket20261208hoboken",
+   "title": "Explore the Farmers' Market",
+   "description": "",
+   "start": "2026-12-08T14:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Hoboken Farmers' Market",
+   "address": "Hoboken Farmers' Market, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://favr.town/events/explore-the-farmers-market-hoboken-farmers-market-2026-12-08-14-00",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdU6aSpjNPi0e1C1NoTkVUsUFBTYn_ex6ib2X_KarPr7L_0DdA3mCTmnCJ69l4sA8fR-c5Qn2Cx-sEZRI",
+   "price": null,
+   "source": "favr.town",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/explore-the-farmers-market-dec-8-00a00c/"
   },
   {
    "id": "hoboken-library:17578765",
@@ -2987,6 +2822,26 @@
    "path": "/events/taco-tequila-tuesdays-at-the-exchange-dec-8-04f63f/"
   },
   {
+   "id": "google:tacotuesdays20261208hoboken",
+   "title": "Taco Tuesdays",
+   "description": "",
+   "start": "2026-12-08T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "Madd Hatter Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/1397814664289?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2JVNJ5Enj9juuJIIFBEJKFHxxwANkUY1kWjsxWZm3cpjoYQB2N77Id4fDs4dkF6Sz1BiLVtJ94t31J4I",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/taco-tuesdays-dec-8-638250/"
+  },
+  {
    "id": "google:trivianight20261208hoboken",
    "title": "Trivia Night",
    "description": "",
@@ -3005,6 +2860,46 @@
    ],
    "free": false,
    "path": "/events/trivia-night-dec-8-9586dc/"
+  },
+  {
+   "id": "google:singathatter20261208hoboken",
+   "title": "Sing At Hatter",
+   "description": "",
+   "start": "2026-12-08T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "Madd Hatter Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.facebook.com/events/madd-hatter-hoboken-221-washington-street-hoboken-nj-07030-us/karaoke-at-madd-hatter/1788516489046897/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX0SRtLH-7u6utVksW4yt_n-xfIEts7U7Yo_wG7GJ36wRzRv2Xhas3acqEC2OmVeE3wKqB_5Rn1kL1Egs",
+   "price": null,
+   "source": "Facebook",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/sing-at-hatter-dec-8-a115a6/"
+  },
+  {
+   "id": "google:derekhough20261208jerseycity",
+   "title": "Derek Hough",
+   "description": "",
+   "start": "2026-12-08T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Loew's Jersey Theatre",
+   "address": "Loew's Jersey Theatre, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.ticketmaster.com/derek-hough-dance-for-the-holidays-jersey-city-new-jersey-12-08-2026/event/020064F2F51C85F1?utm_medium=affiliate&utm_source=5128861-Google%20Events",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhnqfOm1L5xs2uTuljK0Ge_9juVQwBdSxCdTXpwjmECUZIpqlKmC8D9R_ZTvKmRGLpjiKoWIq3gjafxYM",
+   "price": null,
+   "source": "Ticketmaster",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/derek-hough-dec-8-ee96b7/"
   },
   {
    "id": "eventbrite:2005401104688",
@@ -3048,8 +2943,8 @@
    "path": "/events/rock-the-holidays-open-mic-dec-8-6d698c/"
   },
   {
-   "id": "google:mstdecemberopenmicnight20261208hoboken",
-   "title": "MST December Open Mic Night",
+   "id": "google:mstopenmicnight20261208hoboken",
+   "title": "MST Open Mic Night",
    "description": "",
    "start": "2026-12-08T19:30:00-05:00",
    "end": null,
@@ -3065,7 +2960,7 @@
     "Music"
    ],
    "free": false,
-   "path": "/events/mst-december-open-mic-night-dec-8-65bf87/"
+   "path": "/events/mst-open-mic-night-dec-8-70b021/"
   },
   {
    "id": "hoboken-library:18041390",
@@ -3371,6 +3266,26 @@
    ],
    "free": true,
    "path": "/events/hudson-happy-hour-dec-9-93467c/"
+  },
+  {
+   "id": "google:19dinnermartiniwednesdaysgirlsnightout20261209jerseycity",
+   "title": "$19 Dinner & Martini Wednesdays | Girls Night Out",
+   "description": "",
+   "start": "2026-12-09T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "The Ashford, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.google.com/search?q=The+Ashford&ludocid=1475990651375112681&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b10ad654814e519ed6ceb98/images/yY9UOf8flJ2CgzXHGV3UdaJNcqaXi-7ybdMK-ebeD3g.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/19-dinner-martini-wednesdays-girls-night-out-dec-9-d938b6/"
   },
   {
    "id": "luma:evt-uEfX7ObiNbB0mXg",
@@ -3698,6 +3613,26 @@
    ],
    "free": false,
    "path": "/events/trivia-night-dec-9-04c52e/"
+  },
+  {
+   "id": "google:points4pupstrivia20261209hoboken",
+   "title": "Points 4 Pups Trivia",
+   "description": "",
+   "start": "2026-12-09T19:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "The Ale House",
+   "address": "The Ale House, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=The+Ale+House&ludocid=1116197841565940064&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-FUyYgx87n-1Y7_HUq4ommGFKcOIx_2ujc37dW_fc95kJO4GiRuzZrx4m26XQuBMsmGLUnPXFIWAAt4A",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/points-4-pups-trivia-dec-9-cdd62c/"
   },
   {
    "id": "eventbrite:2004665784325",
@@ -4126,6 +4061,26 @@
    "path": "/events/paperback-sketchbook-making-dec-10-9d1bac/"
   },
   {
+   "id": "google:puzzlegroupnight20261210bayonne",
+   "title": "Puzzle Group Night",
+   "description": "",
+   "start": "2026-12-10T18:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Bayonne Public Library, Bayonne, NJ",
+   "city": "Bayonne",
+   "url": "https://www.instagram.com/p/DgXsAnJFl2N/",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5X-cKCmgIDL8IuvRv0QYcyxmDuwW8zFTPG9xYL_YgiNKR5p2OcLK2vEqSRvTkz9JugctLcoTUxhOL9g0",
+   "price": null,
+   "source": "instagram.com",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/puzzle-group-night-dec-10-45392c/"
+  },
+  {
    "id": "seatgeek:18543039",
    "title": "Chris Tomlin with Terrian",
    "description": "",
@@ -4435,8 +4390,8 @@
    "path": "/events/5-fridays-at-six26-happy-hour-drag-show-top-djs-dec-11-4d0971/"
   },
   {
-   "id": "google:fridaysatsix26happyhourdragshowtopdjs20261211jerseycity",
-   "title": "Fridays at Six26 | Happy Hour + Drag Show + Top DJs",
+   "id": "google:5fridayshappyhourdragshowtopdjs20261211jerseycity",
+   "title": "$5 Fridays | Happy Hour + Drag Show + Top DJs",
    "description": "",
    "start": "2026-12-11T16:00:00-05:00",
    "end": null,
@@ -4453,7 +4408,7 @@
     "Nightlife"
    ],
    "free": false,
-   "path": "/events/fridays-at-six26-happy-hour-drag-show-top-djs-dec-11-d532a7/"
+   "path": "/events/5-fridays-happy-hour-drag-show-top-djs-dec-11-046c32/"
   },
   {
    "id": "eventbrite:1406594505029",
@@ -4476,6 +4431,28 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-dec-11-3fc3b1/"
+  },
+  {
+   "id": "google:uglysweaterpjdancepartyafamilypromisefundraiser20261211jerseycity",
+   "title": "Ugly Sweater & PJ Dance Party | A Family Promise FUNdraiser",
+   "description": "",
+   "start": "2026-12-11T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Grace Church Van Vorst",
+   "address": "Grace Church Van Vorst, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/2003948237122?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQmPBTh_94wqoEhZZZ-nL0aqX0hPOt8XCV1dFmEQq7u9r2mXk5dBr6D4BzsNr35a1n-nMYpOjvoueGrx3g",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Kids & Family",
+    "Arts & Culture",
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/ugly-sweater-pj-dance-party-a-family-promise-fundraiser-dec-11-cc695a/"
   },
   {
    "id": "google:sipsingshoutrbbingo20261211bayonne",
@@ -4579,26 +4556,6 @@
    "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-11-a75fe1/"
   },
   {
-   "id": "google:lookinlikeasnackcomedyshow20261211hoboken",
-   "title": "Lookin' Like a Snack Comedy Show",
-   "description": "",
-   "start": "2026-12-11T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Snack Bar",
-   "address": "Snack Bar, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2004730649338?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREY5jtduCSLL7lBt9lCQC1GR10ASk3nJGFDaDFklFYOysAhfp4k00CmReON1YzLmfh__x1STP3vobxgCc",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Comedy"
-   ],
-   "free": false,
-   "path": "/events/lookin-like-a-snack-comedy-show-dec-11-974361/"
-  },
-  {
    "id": "google:livemusic20261211bayonne",
    "title": "Live Music",
    "description": "",
@@ -4617,6 +4574,26 @@
    ],
    "free": false,
    "path": "/events/live-music-dec-11-bd8a8c/"
+  },
+  {
+   "id": "google:bassenvy20261211hoboken",
+   "title": "Bass Envy",
+   "description": "",
+   "start": "2026-12-11T21:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Finnegan's Pub",
+   "address": "Finnegan's Pub, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.bandsintown.com/e/109038660?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTn67dJOOrFL2mQ59VDE9VHhq_18hqTlZzH2yc5v9mn3t9iTnN0j-qVCLLFIL2P3jFNPUZm4UC8qDx8LqQ",
+   "price": null,
+   "source": "bandsintown.com",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/bass-envy-dec-11-cf00f5/"
   },
   {
    "id": "hoboken-library:18041393",
@@ -4681,26 +4658,6 @@
    "path": "/events/family-yoga-dec-12-b00707/"
   },
   {
-   "id": "google:holidaycakedecoratingclass20261212hoboken",
-   "title": "Holiday Cake Decorating Class",
-   "description": "",
-   "start": "2026-12-12T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Ben & Jerry\u2019s",
-   "address": "Ben & Jerry\u2019s, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2005415617095?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTQzYzGjQU4dswkG36JiSGcterp0X6-5hJCsRTSZZ16DFOq_CMC1S7KMVEIz99z7XB4cXZVGhh7wexSq4",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Learning"
-   ],
-   "free": false,
-   "path": "/events/holiday-cake-decorating-class-dec-12-cdd81e/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-16000090",
    "title": "Little Spanish Scholars Bilingual Story Time",
    "description": "Little Spanish Scholars presents a fun and interactive bilingual Spanish Story Time with music & movement. This class is for ages 1 to 5 and will be on Saturdays at 10:30 am in the Children\u2019s Room of the Bayonne Public Library. The class will be on the following dates:\n\n\tJanuary 17th\n\tFebruary 28th\n\tMarch 7th\n\tApril 25th\n\tMay 16th\n\tJune 13th\n\tSeptember 26th\n\tOctober 24th\n\tNovember 21st\n\tDecember 12th\n\nIt is perfect for children and their caregivers who want to immerse themselves in the Spanish language through storytelling, song, and dance. Registration is required every session individually. ",
@@ -4744,7 +4701,7 @@
   {
    "id": "hoboken-library:17745356",
    "title": "Story Time with Jack and Bill",
-   "description": "Join us for a fun Saturday morning story time and craft at the Grand Street Branch with our friends Jack and Bill from the Hoboken Historical Museum!",
+   "description": "Join us for a fun Saturday morning story time and craft at the Grand Street Branch with our friends Jack and Bill from the Hoboken Historical Museum!\n\nWe'll be reading The Christmas Aliens by Jack Silbert and illustrated by John Manders, as well as Darryl's Christmas in Hollis by Darryl \"DMC\" McDaniels with Shawn\u00e9e and Johnny Warfield and illustrated by Tristan Tait.",
    "start": "2026-12-12T11:00:00-05:00",
    "end": "2026-12-12T12:00:00-05:00",
    "all_day": false,
@@ -4805,7 +4762,7 @@
   },
   {
    "id": "google:bayonneelksmotorcyclecommitteelunchwithsantatoydrive20261212bayonne",
-   "title": "BAYONNE ELKS MOTORCYCLE COMMITTEE LUNCH WITH SANTA TOY DRIVE",
+   "title": "Bayonne Elks Motorcycle Committee Lunch with Santa Toy Drive",
    "description": "",
    "start": "2026-12-12T12:00:00-05:00",
    "end": null,
@@ -4845,8 +4802,8 @@
   },
   {
    "id": "hoboken-library:17765156",
-   "title": "Sip and Pant",
-   "description": "Join us for a relaxing Sip & Paint experience at the library, featuring creative painting and refreshing mocktails. This guided program invites participants to unwind, socialize, and explore their artistic side in a welcoming, alcohol-free environment. Participants will enjoy step-by-step painting instruction while sipping on thoughtfully prepared mocktails, making this a fun and accessible event for all experience levels.\n\nNo prior painting experience is required, and all art supplies will be provided. Whether you\u2019re looking to try something new, connect with others in the community, or simpl",
+   "title": "Sip and Paint for Adults",
+   "description": "Sip on delicious mocktails, channel your inner artist and create beautiful watercolors each month. Please note this event is for adults only.",
    "start": "2026-12-12T14:00:00-05:00",
    "end": "2026-12-12T16:00:00-05:00",
    "all_day": false,
@@ -4861,7 +4818,7 @@
     "Arts & Culture"
    ],
    "free": true,
-   "path": "/events/sip-and-pant-dec-12-3e29bb/"
+   "path": "/events/sip-and-paint-for-adults-dec-12-3e29bb/"
   },
   {
    "id": "Stevens Institute:xUwL7GFXelnONynnrIGk",
@@ -5050,6 +5007,26 @@
    "path": "/events/tally-ho-naughty-or-nice-dec-12-bb8940/"
   },
   {
+   "id": "google:naughtyornice20261212hoboken",
+   "title": "Naughty or Nice",
+   "description": "",
+   "start": "2026-12-12T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Tally-Ho",
+   "address": "Tally-Ho, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/o/15685770131",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi1C9I623gxSOb9cyT4klTA6l1vjf96X9S89ay45BEvDpI2zJgUajJSqUEooYl5pyruYxI3d16yZ8w5uI",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/naughty-or-nice-dec-12-1319f1/"
+  },
+  {
    "id": "google:danceparty20261212hoboken",
    "title": "Dance Party",
    "description": "",
@@ -5133,7 +5110,7 @@
   },
   {
    "id": "google:anthony\u00b2band20261212bayonne",
-   "title": "Anthony\u00b2 BAND",
+   "title": "Anthony\u00b2 Band",
    "description": "",
    "start": "2026-12-12T21:00:00-05:00",
    "end": null,
@@ -5142,7 +5119,7 @@
    "address": "The Vic Tavern, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=The+Vic+Tavern&ludocid=6918995342981412836&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b0f592f856c1e6779821957/images/5v6oaY5su0N7P8kultYuwuaLWrlNNBD3e_tmHKlCWqk.jpg",
+   "image": "https://serpapi.com/searches/6b10ad834f19ee074f28bb9b/images/kMTb_M5S0kBdznrWmLQ-0-pU6BHFPNe3XdR401QkRTM.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -5293,6 +5270,26 @@
    ],
    "free": true,
    "path": "/events/live-music-irish-music-session-every-sunday-at-the-hutt-dec-13-d19917/"
+  },
+  {
+   "id": "google:phoebebridgerslostweekendplanetariumexperience20261213jerseycity",
+   "title": "Phoebe Bridgers: Lost Weekend Planetarium Experience",
+   "description": "",
+   "start": "2026-12-13T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Liberty Science Center",
+   "address": "Liberty Science Center, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "http://www.stubhub.com/tr/phoebe-bridgers-jersey-city-tickets-12-13-2026/event/162670795",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlYtgNvMEixTSpcmLs98xnpMWNOc558OXwtlR1ANzOZUU_P78VIL_FM-k-O9Uu15xlVY6uLCOzUjBuTsU",
+   "price": null,
+   "source": "stubhub.com",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/phoebe-bridgers-lost-weekend-planetarium-experience-dec-13-dd1a1e/"
   },
   {
    "id": "eventbrite:1831587981959",
@@ -5905,6 +5902,26 @@
    ],
    "free": true,
    "path": "/events/horror-thriller-book-club-when-the-wolf-comes-home-dec-15-862307/"
+  },
+  {
+   "id": "hoboken-library:18065725",
+   "title": "Bring Your Own Vinyl",
+   "description": "Hosted by Eshrack\n\nDust off your record collection and bring your favorite pressing to Haraz Coffee House in Hoboken! Bring Your Own Vinyl is an evening for music lovers, collectors, and the curious to connect over the records that matter most to them.\n\nJoin host Eshrack for an intro seminar on vinyl care and collecting, followed by open listening, refreshments, and plenty of time to meet fellow music fans in Hoboken. Whether you're a seasoned collector with a crate full of rarities or someone who just picked up their first record, this event is for you.\n\nAttendance is free.\u00a0\n\nLocation: Haraz ",
+   "start": "2026-12-15T18:00:00-05:00",
+   "end": "2026-12-15T19:30:00-05:00",
+   "all_day": false,
+   "venue": "Offsite",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18065725",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/BYOV_121526.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/bring-your-own-vinyl-dec-15-26d337/"
   },
   {
    "id": "eventbrite:2002475762912",
@@ -6573,15 +6590,35 @@
    "venue": "Little Bar",
    "address": "Little Bar, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Little+Bar&ludocid=11507345277735495304&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT46pWY0z5v9OepTNxJ9cRznEnHAxxW25tkWOKp4QUDTI9JJZSZQAPmNT2pQX8ILPD3LD1hIYvH8DxqQYA",
+   "url": "https://www.facebook.com/events/little-bar-1401-hudson-street-hoboken-nj-07030-us/after-dark-shaken-seduced/1179187787872483/",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx8ctQ_fgEvuXo6obj7MDPyd5kKNaW0lQ0VU0bpRHxuUUIT3DB1OKGt9TOF2Mm7KRxMPU0v8c8umgQ-kg",
    "price": null,
-   "source": "Google Events",
+   "source": "Facebook",
    "categories": [
     "Community"
    ],
    "free": false,
    "path": "/events/after-dark-shaken-seduced-dec-16-26f460/"
+  },
+  {
+   "id": "google:americanmahjong101forbeginners20261216hoboken",
+   "title": "American Mahjong 101 - for Beginners",
+   "description": "",
+   "start": "2026-12-16T18:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Mojo Coffee Company",
+   "address": "Mojo Coffee Company, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2003346930598?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSydmbDeTgJ87xY9B4-8lPwoaT1aoHyPHqxV87N9iPKLfnvVP-CLY3GdlhwlfDbjiYIWKtBkHxoEnpmvg0",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/american-mahjong-101-for-beginners-dec-16-0f75e8/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-15911874",
@@ -6646,24 +6683,24 @@
    "path": "/events/jersey-city-connects-winter-paint-sip-cozy-gnome-art-ni-dec-16-a15865/"
   },
   {
-   "id": "google:karaokenight20261216hoboken",
-   "title": "Karaoke Night",
+   "id": "google:singleprofessionals30s40sspeeddating20261216hoboken",
+   "title": "Single Professionals, 30s & 40s - Speed Dating",
    "description": "",
    "start": "2026-12-16T19:00:00-05:00",
    "end": null,
    "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
+   "venue": "Sushi Lounge",
+   "address": "Sushi Lounge, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTsg-Sc3NdkLSGRJPM2360XG7rDbRZaByQrFwtO5MqeH2WbRU2pn-JI_ApbENY2gHyFhF7TPqbZhI99YHo",
+   "url": "https://www.eventbrite.com/e/2005334462359?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmIyuQjwS6gqqRZbBJ16uXoO74mMOAkEROmQSfg7Pn1lgXyRAO-WMMOIlRmiumx9sbV5FIUAj617IlJXk",
    "price": null,
-   "source": "Google Events",
+   "source": "Eventbrite",
    "categories": [
-    "Music"
+    "Community"
    ],
    "free": false,
-   "path": "/events/karaoke-night-dec-16-94f8b3/"
+   "path": "/events/single-professionals-30s-40s-speed-dating-dec-16-9897f4/"
   },
   {
    "id": "eventbrite:2005402842887",
@@ -6887,6 +6924,28 @@
    ],
    "free": true,
    "path": "/events/social-work-drop-in-hours-dec-17-b40266/"
+  },
+  {
+   "id": "hoboken-library:18071714",
+   "title": "Baby Music Class",
+   "description": "Meet us for a story time that focuses on singing, dancing, and play. While we may not be reading books, Baby Music Class still helps promote your little ones early literacy skills with a focus on vocabulary expansion, and memory development,\u00a0Singing and dancing with the crowd will help our little ones (and adults!) foster community through shared experience.\u00a0\n\nRegistration is not required.",
+   "start": "2026-12-17T12:00:00-05:00",
+   "end": "2026-12-17T12:30:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18071714",
+   "image": null,
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/baby-music-class-dec-17-a8c217/"
   },
   {
    "id": "hoboken-library:17578680",
@@ -7178,8 +7237,8 @@
    "path": "/events/esl-class-dec-18-05964f/"
   },
   {
-   "id": "google:fridaystorytimeatthemuseum20261218hoboken",
-   "title": "Friday Storytime at the Museum",
+   "id": "google:storytimeatthemuseum20261218hoboken",
+   "title": "Storytime at the Museum",
    "description": "",
    "start": "2026-12-18T10:00:00-05:00",
    "end": null,
@@ -7196,7 +7255,7 @@
     "Arts & Culture"
    ],
    "free": false,
-   "path": "/events/friday-storytime-at-the-museum-dec-18-7cdd78/"
+   "path": "/events/storytime-at-the-museum-dec-18-795458/"
   },
   {
    "id": "eventbrite:2004931109921",
@@ -7692,6 +7751,26 @@
    "path": "/events/the-sugarplums-holiday-a-cappella-dec-19-e7f040/"
   },
   {
+   "id": "google:jcbornbredbenefitconcertraisingfundstohelppreventdisplacement20261219jerseycity",
+   "title": "JC Born & Bred Benefit Concert - Raising Funds to Help Prevent Displacement",
+   "description": "",
+   "start": "2026-12-19T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Jersey City Theater Center",
+   "address": "Jersey City Theater Center, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://wl.seetickets.us/event/JC-Born-and-Bred-The-Inaugural-Benefit-Concert/710782?afflky=JerseyCityTheaterCenter",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS2aBqm1590EXycqjpCvy47IjwyYoEnd_P_2DXhpJcKS9IiSbKaOD9Kaa2orkLlya4ZibofLJ6s0oYE6I8",
+   "price": null,
+   "source": "wl.seetickets.us",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/jc-born-bred-benefit-concert-raising-funds-to-help-prev-dec-19-effd96/"
+  },
+  {
    "id": "eventbrite:1406594545149",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -7734,8 +7813,8 @@
    "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-19-7219a8/"
   },
   {
-   "id": "google:radiostarreturnstothevictavern20261219bayonne",
-   "title": "RadioStar Returns to The VIC Tavern",
+   "id": "google:radiostar20261219bayonne",
+   "title": "RadioStar",
    "description": "",
    "start": "2026-12-19T21:00:00-05:00",
    "end": null,
@@ -7751,11 +7830,11 @@
     "Community"
    ],
    "free": false,
-   "path": "/events/radiostar-returns-to-the-vic-tavern-dec-19-d6780f/"
+   "path": "/events/radiostar-dec-19-c4713a/"
   },
   {
-   "id": "google:williemcbrides20261219hoboken",
-   "title": "Willie McBride's",
+   "id": "google:skycitysocial20261219hoboken",
+   "title": "Sky City Social",
    "description": "",
    "start": "2026-12-19T22:00:00-05:00",
    "end": null,
@@ -7771,7 +7850,27 @@
     "Community"
    ],
    "free": false,
-   "path": "/events/willie-mcbride-s-dec-19-5bec98/"
+   "path": "/events/sky-city-social-dec-19-5a70cb/"
+  },
+  {
+   "id": "google:thecliffs20261219hoboken",
+   "title": "The Cliffs",
+   "description": "",
+   "start": "2026-12-19T22:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "River Street Garage",
+   "address": "River Street Garage, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.bandsintown.com/de/e/108204193-the-cliffs-band-at-river-street-garage-llc",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNLqh8STsAJJkOBSU5lhIYHN7CyKBnWTCQ4RqT8AlF6SHXcWhFtNFpNHrAUc43JVzMcZcWGKcojHgv7OU",
+   "price": null,
+   "source": "bandsintown.com",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/the-cliffs-dec-19-774f06/"
   },
   {
    "id": "eventbrite:1774166051419",
@@ -8222,6 +8321,27 @@
    "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-dec-22-e7902a/"
   },
   {
+   "id": "Bayonne Public Library:LibCal-17197-18138361",
+   "title": "Bayonne Youth Center -Coco and Crafts with Santa",
+   "description": "The Bayonne Youth Center is hosting Coco & Crafts with Santa! Stop by and take a picture with Santa. We hope to see you there!",
+   "start": "2026-12-22T15:00:00-05:00",
+   "end": "2026-12-22T20:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18138361",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Arts & Culture"
+   ],
+   "free": true,
+   "path": "/events/bayonne-youth-center-coco-and-crafts-with-santa-dec-22-08b2ad/"
+  },
+  {
    "id": "hoboken-library:17578766",
    "title": "Tech Time",
    "description": "In collaboration with Konnekt Global's Konnekting Generations program, we are offering free technology classes at the Grand Street Branch Library. This 6-week series will focus on smartphones, led by a team of Hoboken High School student volunteers!\n\nOctober 13: Email basics\nOctober 27: AI awareness & how to use it\nNovember 10: Online safety & scam protection (with Project Senior Care)\nNovember 24: Video calling (Zoom, FaceTime, Google Meet)\nDecember 8: Online shopping & banking safely\nDecember 22: Organizing & backing up photos to the cloud\n\nYou do not need to register for all classes. You ma",
@@ -8269,8 +8389,8 @@
    "start": "2026-12-22T17:30:00-05:00",
    "end": null,
    "all_day": false,
-   "venue": "HOPES CAP, Inc.",
-   "address": "HOPES CAP, Inc., Hoboken, NJ",
+   "venue": "HOPES CAP, Inc. David E. Rue Building",
+   "address": "HOPES CAP, Inc. David E. Rue Building, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.facebook.com/events/hopes-cap-inc/winter-community-game-night/1853920086736763/",
    "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkrKSw0sljgY2HaNtv-wE_MAHJZEpwRJbx3EmyvpKN3d7bRLvBMAbIxBDnVNNwrT_GxKQdRON7LLEugTI",
@@ -8301,6 +8421,26 @@
    ],
    "free": true,
    "path": "/events/jazz-nights-at-the-exchange-dec-22-ee054a/"
+  },
+  {
+   "id": "google:cookiescocktails20261222hoboken",
+   "title": "Cookies & Cocktails",
+   "description": "",
+   "start": "2026-12-22T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Halifax",
+   "address": "Halifax, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.instagram.com/p/DgGUrDUJ7va/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT5Z9MtFp1Stt-u2wqvCASWbuLYJCrq33BHc87h_7Kc03R1_zjGRqO1FTZYjwHJBvLy6rIpWksAvAC-lro",
+   "price": null,
+   "source": "instagram.com",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/cookies-cocktails-dec-22-63b13a/"
   },
   {
    "id": "hoboken-library:17166408",
@@ -8871,6 +9011,26 @@
    ],
    "free": false,
    "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-25-abfbd0/"
+  },
+  {
+   "id": "google:runwithrunthesquarejc20261226jerseycity",
+   "title": "Run with Run The Square JC",
+   "description": "",
+   "start": "2026-12-26T09:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Whealth Kitchen",
+   "address": "Whealth Kitchen, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.google.com/search?q=Whealth+Kitchen&ludocid=10018933920930637757&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4s2bmkYaz9qjBuH-nga92DoFD28DdpfDS2CD4TL4IcsM1AbmkK7A7Sbu6DxrbbS42dPzzlP5K8sL4hqA",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Fitness & Wellness"
+   ],
+   "free": false,
+   "path": "/events/run-with-run-the-square-jc-dec-26-181f45/"
   },
   {
    "id": "eventbrite:1406594575239",
@@ -9525,6 +9685,26 @@
    "path": "/events/sinatra-nights-at-w-hoboken-dec-29-2dc617/"
   },
   {
+   "id": "google:sinatranights20261229hoboken",
+   "title": "Sinatra Nights",
+   "description": "",
+   "start": "2026-12-29T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "W Hoboken",
+   "address": "W Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2001887998894?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWsM4ubFYw44lvwtFtP9iIG6Gz7mLZA9GtK6KUTEJn7_UO9RmzRXFoonMPHrCh53d5aYrfAZkCIIAYmRk",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/sinatra-nights-dec-29-f8e1a7/"
+  },
+  {
    "id": "hoboken-library:17979587",
    "title": "Toddler Story Time",
    "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -9851,6 +10031,26 @@
    "path": "/events/dance-party-at-madd-hatter-dec-31-5219f3/"
   },
   {
+   "id": "google:nyeatwildmoosesaloon20261231hoboken",
+   "title": "NYE at Wild Moose Saloon",
+   "description": "",
+   "start": "2026-12-31T20:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Mike's Wild Moose Saloon",
+   "address": "Mike's Wild Moose Saloon, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2004922478103?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpZ8fR6TwtJmeOhBrfZZtn4dc_UYD7SkcqAoo3gvvIYF2biKZxpJcbZ0aoDA0meqWnvmfz1h3Z31vmuOI",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/nye-at-wild-moose-saloon-dec-31-ccff84/"
+  },
+  {
    "id": "eventbrite:1996323803235",
    "title": "New Year's Eve Masquerade at Tally Ho",
    "description": "Unmask the night. Welcome the new year.",
@@ -10013,8 +10213,8 @@
    "path": "/events/the-hoboken-biergarten-new-years-eve-party-2027-dec-31-58f2b3/"
   },
   {
-   "id": "google:theshannonhobokennewyearseveparty20261231hoboken",
-   "title": "The Shannon Hoboken New Years Eve Party",
+   "id": "google:newyearseveparty20261231hoboken",
+   "title": "New Years Eve Party",
    "description": "",
    "start": "2026-12-31T21:00:00-05:00",
    "end": null,
@@ -10030,7 +10230,7 @@
     "Nightlife"
    ],
    "free": false,
-   "path": "/events/the-shannon-hoboken-new-years-eve-party-dec-31-f2bb8d/"
+   "path": "/events/new-years-eve-party-dec-31-66f6c8/"
   },
   {
    "id": "eventbrite:1986851364917",
@@ -10317,6 +10517,27 @@
    ],
    "free": true,
    "path": "/events/hudson-happy-hour-jan-4-05055e/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18140970",
+   "title": "Kidney Wellness Workshop",
+   "description": "This interactive class, led by certified kidney care educators will provide you with the knowledge to protect your kidney health. Whether you are looking to prevent kidney disease, manage existing conditions, or simply learn more about these vital organs, this class is for you.",
+   "start": "2027-01-05T10:30:00-05:00",
+   "end": "2027-01-05T13:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classrooms C&D, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18140970",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Fitness & Wellness",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/kidney-wellness-workshop-jan-5-3901b4/"
   },
   {
    "id": "eventbrite:1986851366923",
@@ -10661,26 +10882,6 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-7-29838b/"
-  },
-  {
-   "id": "google:thecypherlaunch20270107bayonne",
-   "title": "The Cypher Launch",
-   "description": "",
-   "start": "2027-01-07T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Mona Lisa Pizzeria Ristorante",
-   "address": "Mona Lisa Pizzeria Ristorante, Bayonne, NJ",
-   "city": "Bayonne",
-   "url": "https://www.instagram.com/reel/Df5mKaQvEER/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_hGeyr9vk3B3bpnmrUrcjy-w8HdJJ5ye1DvlJhMonRYm7EvErqGJfZwqoSBa8WoS4ScKBQgohexHbc64",
-   "price": null,
-   "source": "instagram.com",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/the-cypher-launch-jan-7-8a2429/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17741939",
@@ -11678,6 +11879,26 @@
    "path": "/events/dance-party-at-madd-hatter-jan-15-6e02e6/"
   },
   {
+   "id": "google:strangersstoppingstrangers20270115jerseycity",
+   "title": "Strangers Stopping Strangers",
+   "description": "",
+   "start": "2027-01-15T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Liberty Science Center",
+   "address": "Liberty Science Center, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.google.com/search?q=Liberty+Science+Center&ludocid=17748767347202636413&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1feekvsLvb9inha4S0l94JqCOl7SD2tveWZL58vWAfU-TDu-mv0bsIkXZrjbbKb3Foj0-HVJiWSs3uYg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/strangers-stopping-strangers-jan-15-47d44f/"
+  },
+  {
    "id": "google:acousticfriday20270115bayonne",
    "title": "Acoustic Friday",
    "description": "",
@@ -11891,7 +12112,7 @@
    "address": "Bayonne Public Library, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b0f592f856c1e6779821957/images/pDDnabtJtqwd_Zk5okRVeSnaSZB1peZCKNgB1gjBVKg.jpg",
+   "image": "https://serpapi.com/searches/6b10ad834f19ee074f28bb9b/images/_qO6RtRgedgePoS9OHnj5RaHD3KHS2kzJjOuXEoX73s.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -12613,6 +12834,26 @@
    "path": "/events/gary-owen-jan-23-944430/"
   },
   {
+   "id": "google:emberstheband20270123hoboken",
+   "title": "Embers The Band",
+   "description": "",
+   "start": "2027-01-23T22:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Willie McBride\u2019s",
+   "address": "Willie McBride\u2019s, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=Willie+McBride%E2%80%99s&ludocid=8162576473449026667&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b10ad7ebbd349731614dca5/images/_jWakaF7bxnuMKOCLV7YPNqSTzmjV2k-ty7i4o6KSec.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/embers-the-band-jan-23-258711/"
+  },
+  {
    "id": "eventbrite:1984582766478",
    "title": "Sunday Supper at The Exchange",
    "description": "Unwind Sundays at The Exchange with a $45 Pasta Prix Fixe\u2014your choice of salad, pasta entr\u00e9e, and dessert from 4\u201311 PM.",
@@ -13279,6 +13520,86 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-30-d17a1a/"
+  },
+  {
+   "id": "google:gardenstateradio20270130hoboken",
+   "title": "Garden State Radio",
+   "description": "",
+   "start": "2027-01-30T22:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Willie McBride\u2019s",
+   "address": "Willie McBride\u2019s, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=Willie+McBride%E2%80%99s&ludocid=8162576473449026667&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHzNDG61LvmdNE76rZUmTO3GrAit0L1CnN-bvhTVbbqGsI4_okStfXHiS_xlKMHcm_PHkaTSQfT-64uJo",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Outdoors"
+   ],
+   "free": false,
+   "path": "/events/garden-state-radio-jan-30-5763da/"
+  },
+  {
+   "id": "ticketmaster:Z7r9jZ1AAA6-f",
+   "title": "Saint Peters Peacocks Mens Basketball vs. Niagra University Purple Eagles Mens Basketball",
+   "description": "",
+   "start": "2027-01-31T14:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Yanitelli Center",
+   "address": "2641 Kennedy Blvd",
+   "city": "Jersey City",
+   "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6-f",
+   "image": "https://s1.ticketm.net/dam/c/f51/ee785ed6-f806-4195-98f4-69f67e09df51_106201_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "price": "Paid",
+   "source": "Ticketmaster",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/saint-peters-peacocks-mens-basketball-vs-niagra-univers-jan-31-6704b9/"
+  },
+  {
+   "id": "seatgeek:18532547",
+   "title": "Niagara Purple Eagles at Saint Peter's Peacocks Mens Basketball",
+   "description": "",
+   "start": "2027-01-31T14:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Yanitelli Center",
+   "address": "870 Montgomery Street",
+   "city": "Jersey City",
+   "url": "https://seatgeek.com/saint-peter-s-peacocks-mens-basketball-tickets/ncaa-basketball/2027-01-31-2-pm/18532547",
+   "image": null,
+   "price": "Paid",
+   "source": "SeatGeek",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/niagara-purple-eagles-at-saint-peter-s-peacocks-mens-ba-jan-31-0861f8/"
+  },
+  {
+   "id": "eventbrite:1984582767481",
+   "title": "Sunday Supper at The Exchange",
+   "description": "Unwind Sundays at The Exchange with a $45 Pasta Prix Fixe\u2014your choice of salad, pasta entr\u00e9e, and dessert from 4\u201311 PM.",
+   "start": "2027-01-31T16:00:00-05:00",
+   "end": "2027-01-31T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Hyatt Regency Jersey City on the Hudson",
+   "address": "2 Exchange Place, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/sunday-supper-at-the-exchange-tickets-1984582767481",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179152613%2F2894508074541%2F1%2Foriginal.20260305-214350?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d169dc00386743c7970596216cc3422b",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/sunday-supper-at-the-exchange-jan-31-949016/"
   }
  ]
 }

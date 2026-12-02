@@ -48,7 +48,7 @@ CITIES = [
 CITY_BY_NAME = {c["name"]: c for c in CITIES}
 
 # Generated top-level paths under site/. Wiped and rebuilt every run; nothing else is touched.
-GENERATED = ["events", "venues", "this-weekend", "tonight", "free", "kids", "live-music", "sitemap.xml", "robots.txt", "404.html"] + [c["slug"] for c in CITIES]
+GENERATED = ["events", "venues", "this-weekend", "tonight", "free", "kids", "live-music", "new-years-eve", "sitemap.xml", "robots.txt", "404.html"] + [c["slug"] for c in CITIES]
 
 # Events we list but keep out of search and the sitemap (ad-network friendliness).
 NOINDEX = re.compile(r"strip(per|pers|club)|male revue|gentlemen'?s club|xxx|\b18\+ only", re.I)
@@ -157,13 +157,18 @@ HEADER = """<a class="skip" href="#main">Skip to content</a>
 </header>"""
 
 
+NYE_LINKS = []   # [(label, path)] set by build() while New Year's Eve pages exist
+
+
 def footer():
+    nye = "".join(f'<li><a href="{p}">{esc(l)}</a></li>' for l, p in NYE_LINKS)
+    tonight = "".join(f'<li><a href="/{c["slug"]}/tonight/">{esc(c["name"])} tonight</a></li>' for c in CITIES)
     towns = "".join(f'<li><a href="/{c["slug"]}/">Things to do in {esc(c["name"])}</a></li>' for c in CITIES)
     weekend = "".join(f'<li><a href="/{c["slug"]}/this-weekend/">{esc(c["name"])} this weekend</a></li>' for c in CITIES)
     free = "".join(f'<li><a href="/{c["slug"]}/free/">Free in {esc(c["name"])}</a></li>' for c in CITIES)
     return f"""<footer class="footer"><div class="footer-inner">
   <div><h4>Towns</h4><ul>{towns}</ul></div>
-  <div><h4>This weekend</h4><ul>{weekend}<li><a href="/this-weekend/">Everywhere this weekend</a></li></ul></div>
+  <div><h4>Tonight &amp; this weekend</h4><ul>{tonight}<li><a href="/tonight/">Everywhere tonight</a></li>{weekend}<li><a href="/this-weekend/">Everywhere this weekend</a></li>{nye}</ul></div>
   <div><h4>Free &amp; family</h4><ul>{free}<li><a href="/kids/">With the kids</a></li><li><a href="/live-music/">Live music</a></li></ul></div>
   <div><h4>Hudson Happens</h4><p class="foot-tag">Never miss what's happening.</p><p>Details come from each organizer. Check the original listing before you go.</p><p><a href="/venues/">All venues</a> · <a href="/">Home</a></p>
   <p class="foot-contact">Questions or a missing event? <a href="mailto:info@hudsonhappens.com">info@hudsonhappens.com</a><br><br>Advertise with us: <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a></p></div>
@@ -231,7 +236,7 @@ def row(e):
 </a>{f'<span class="row-price">{esc(p)}</span>' if p and p != 'Free' else ''}</li>"""
 
 
-def day_groups(events, cap=LIST_CAP):
+def day_groups(events, cap=LIST_CAP, empty_html=None):
     seen, uniq = set(), []
     for e in events:
         k = (re.sub(r"\W+", "", e["title"].lower()), e["_day"] - dt.timedelta(days=e["_day"].weekday()))
@@ -240,7 +245,7 @@ def day_groups(events, cap=LIST_CAP):
             uniq.append(e)
     events = uniq
     if not events:
-        return '<p class="empty">Nothing on the calendar here right now. <a href="/" style="color:var(--accent)">See everything coming up →</a></p>'
+        return empty_html or '<p class="empty">Nothing on the calendar here right now. <a href="/" style="color:var(--accent)">See everything coming up →</a></p>'
     groups = defaultdict(list)
     for e in events[:cap]:
         groups[e["_day"]].append(e)
@@ -337,7 +342,7 @@ def build_event(e, by_venue, by_city_day):
 
 
 # ---------------------------------------------------------------- list pages
-def build_list(path, h1, kicker, intro, events, title, description, crumb_items, links=None, noindex_if_empty=True):
+def build_list(path, h1, kicker, intro, events, title, description, crumb_items, links=None, noindex_if_empty=True, empty_html=None):
     cr, cr_ld = crumbs(crumb_items)
     chips = "".join(f'<a class="chip" href="{p}">{esc(l)}</a>' for l, p in links or [])
     sub = f'<nav class="sublinks" aria-label="Related">{chips}</nav>' if links else ""
@@ -346,7 +351,7 @@ def build_list(path, h1, kicker, intro, events, title, description, crumb_items,
   <header class="page-head"><p class="kicker">{esc(kicker)}</p><h1 class="display">{h1}</h1>
   <p class="sub">{esc(intro)}</p></header>
   {sub}
-  {day_groups(events)}
+  {day_groups(events, empty_html=empty_html)}
 </div>"""
     item_ld = {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "url": BASE + e["path"], "name": e["title"]} for i, e in enumerate(events[:50])]}
@@ -408,6 +413,12 @@ def build(events, generated=None):
         if e["_venue_slug"] and sum(x["_day"] >= today for x in by_venue[e["_venue_slug"]]) < 2:
             e["_venue_slug"] = None
 
+    # New Year's Eve landing pages (searched for weeks ahead; built only while Dec 31 is still upcoming)
+    nye_day = dt.date(today.year, 12, 31)
+    nye_evs = [e for e in evs if not e["_noindex"] and e["_day"] == nye_day and e["categories"] != ["Civic"] and not ADMIN.search(e["title"])] if today <= nye_day else []
+    nye_towns = [c for c in CITIES if any(e["city"] == c["name"] for e in nye_evs)]
+    NYE_LINKS[:] = ([("New Year's Eve, all towns", "/new-years-eve/")] + [(f"New Year's Eve in {c['name']}", f"/{c['slug']}/new-years-eve/") for c in nye_towns]) if nye_evs else []
+
     sitemap = ["/"]
     written = 0
 
@@ -451,8 +462,13 @@ def build(events, generated=None):
             desc = f"{heading}: {count_phrase(len(lst))} on the calendar" + (f", including {lst[0]['title']}" if lst else "") + ". Updated three times a day."
             body_intro = (c["intro"] + " " if key == "" else "") + intro.format(where=c["name"])
             crumb = [("Home", "/"), (c["name"], f"/{c['slug']}/" if key else None)] + ([(labels[key], None)] if key else [])
+            evergreen = key in ("tonight/", "this-weekend/")   # keep these indexable even on an empty day
+            empty = (f'<p class="empty">Nothing listed in {esc(c["name"])} {"tonight" if key == "tonight/" else "this weekend"} yet. Listings update three times a day. '
+                     f'See <a href="/{c["slug"]}/this-weekend/" style="color:var(--accent)">{esc(c["name"])} this weekend</a> or '
+                     f'<a href="/{c["slug"]}/" style="color:var(--accent)">everything in the next 30 days →</a></p>') if evergreen else None
             write(path, build_list(path, esc(heading).replace(esc(c["name"]), f'<span class="hl">{esc(c["name"])}</span>', 1), kicker, body_intro, lst,
-                                   f"{heading} · Hudson Happens", desc[:300], crumb, scope_links(f"/{c['slug']}/")), index=bool(lst))
+                                   f"{heading} · Hudson Happens", desc[:300], crumb, scope_links(f"/{c['slug']}/"),
+                                   noindex_if_empty=not evergreen, empty_html=empty), index=bool(lst) or evergreen)
 
     where_all = "Jersey City, Hoboken & Bayonne"
     for key, (h, intro, f) in filters.items():
@@ -463,8 +479,27 @@ def build(events, generated=None):
         heading = h.format(where=where_all)
         city_links = [(f"{c['name']}", f"/{c['slug']}/{key}") for c in CITIES]
         desc = f"{heading}: {count_phrase(len(lst))}" + (f", including {lst[0]['title']}" if lst else "") + ". Updated three times a day."
+        evergreen = key in ("tonight/", "this-weekend/")
+        empty = ('<p class="empty">Nothing listed yet. Listings update three times a day. <a href="/" style="color:var(--accent)">See everything coming up →</a></p>') if evergreen else None
         write(path, build_list(path, esc(heading), f"All three towns · {count_phrase(len(lst))}", intro.format(where=where_all), lst,
-                               f"{heading} · Hudson Happens", desc[:300], [("Home", "/"), (labels[key], None)], city_links), index=bool(lst))
+                               f"{heading} · Hudson Happens", desc[:300], [("Home", "/"), (labels[key], None)], city_links,
+                               noindex_if_empty=not evergreen, empty_html=empty), index=bool(lst) or evergreen)
+
+    # New Year's Eve pages: one per town with events, plus a combined page
+    if nye_evs:
+        yr = nye_day.year
+        for scope, towns in [(None, CITIES)] + [(c, [c]) for c in nye_towns]:
+            lst = [e for e in nye_evs if e["city"] in {t["name"] for t in towns}]
+            where = scope["name"] if scope else where_all
+            path = f"/{scope['slug']}/new-years-eve/" if scope else "/new-years-eve/"
+            heading = f"New Year's Eve {yr} in {where}"
+            kicker = f"{where} · {count_phrase(len(lst))} on Dec 31"
+            intro = f"Parties, dinners, shows and family countdowns for New Year's Eve in {where}. {count_phrase(len(lst))} listed so far, with more added as venues announce."
+            desc = f"New Year's Eve {yr} in {where}: {count_phrase(len(lst))}" + (f", including {lst[0]['title']}" if lst else "") + ". Parties, dinners, shows and family countdowns. Updated three times a day."
+            links = [(c["name"], f"/{c['slug']}/new-years-eve/") for c in nye_towns] if not scope else [("All towns", "/new-years-eve/"), (f"More in {scope['name']}", f"/{scope['slug']}/")]
+            crumb = [("Home", "/")] + ([(scope["name"], f"/{scope['slug']}/")] if scope else []) + [(f"New Year's Eve {yr}", None)]
+            h1 = esc(f"New Year's Eve {yr} in ") + f'<span class="hl">{esc(where)}</span>'
+            write(path, build_list(path, h1, kicker, intro, lst, f"{heading} · Hudson Happens", desc[:300], crumb, links))
 
     # Venues
     venues = []

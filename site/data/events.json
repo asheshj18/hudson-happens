@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T07:02:16.451776-05:00",
+ "generated": "2026-12-02T12:43:47.041130-05:00",
  "sources": {
   "jersey_city_gov": 111,
   "bayonne_library": 280,
@@ -9,7 +9,7 @@
   "luma": 8,
   "ticketmaster": 17,
   "seatgeek": 24,
-  "eventbrite": 425,
+  "eventbrite": 427,
   "serpapi_google_events": 67
  },
  "events": [
@@ -216,148 +216,6 @@
    "path": "/events/toy-drive-dec-2-90b245/"
   },
   {
-   "id": "google:sunriseyogacollectiveeastcoast20261202hoboken",
-   "title": "Sunrise Yoga Collective \u2013 East Coast",
-   "description": "",
-   "start": "2026-12-02T07:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Pier A Park",
-   "address": "Pier A Park, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/1990677555155?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk693iwX8XyvL9slJNBPwMQ4A571_iEiQFooxhgXFtd7pvvZmuSaUGpHm_JcdkoJpTf0j_YUMK8onTT2k",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Fitness & Wellness"
-   ],
-   "free": false,
-   "path": "/events/sunrise-yoga-collective-east-coast-dec-2-757506/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17068930",
-   "title": "Bayonne Public Schools Class Visit",
-   "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
-   "start": "2026-12-02T09:30:00-05:00",
-   "end": "2026-12-02T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17068930",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/bayonne-public-schools-class-visit-dec-2-18098a/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17701588",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-02T10:00:00-05:00",
-   "end": "2026-12-02T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Classroom A, Classroom B, Classrooms C&D",
-   "address": "Classroom A, Classroom B, Classrooms C&D",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17701588",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-2-1b9df3/"
-  },
-  {
-   "id": "google:storyhourwithmisssheena20261202jerseycity",
-   "title": "Story Hour with Miss Sheena",
-   "description": "",
-   "start": "2026-12-02T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Jersey City Free Public Library: West Bergen Branch",
-   "address": "Jersey City Free Public Library: West Bergen Branch, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://jclibrary.org/branch/west-bergen-branch/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTBH8AJraT0lwqLZaR9aKfpBC-8TNmUUa87SZAMzGpLKAHZtr9pUxgXi5ltVShxT-S7L11j9xGpGZuPxas",
-   "price": null,
-   "source": "jclibrary.org",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/story-hour-with-miss-sheena-dec-2-06d24b/"
-  },
-  {
-   "id": "hoboken-library:17979583",
-   "title": "Toddler Story Time",
-   "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
-   "start": "2026-12-02T10:30:00-05:00",
-   "end": "2026-12-02T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17979583",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Toddler_Story_Time.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/toddler-story-time-dec-2-86eab3/"
-  },
-  {
-   "id": "hoboken-library:18021204",
-   "title": "Art with Liz: Lecture and Workshop",
-   "description": "Our first class on Dec. 2 will be an exception to our month-long\u00a0theme. In honor of World AIDS Day, we will have a guest artist. Alvin Pettit, a renowned Jersey City sculptor, will be visiting our class to\u00a0speak to us about the monument he is creating for the City of\u00a0Hoboken of the great activist, leader, hero of LGBTQ+ rights and AIDS activism, Marsha P. Johnson.\n\nStudents will have the unique\u00a0opportunity to listen to Alvin talk about his process, look at examples\u00a0of his work and ask him questions about his artmaking. Following his\u00a0presentation, Liz Ndoye will lead students in basic technique",
-   "start": "2026-12-02T10:30:00-05:00",
-   "end": "2026-12-02T12:30:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/18021204",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Art_Class_Flyer_Instagram_Post_3_4_.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Community",
-    "Arts & Culture",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/art-with-liz-lecture-and-workshop-dec-2-c34690/"
-  },
-  {
-   "id": "google:storytimewithmrwillandmisso20261202jerseycity",
-   "title": "Story Time with Mr. Will and Miss. O",
-   "description": "",
-   "start": "2026-12-02T10:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Communipaw Jersey City Public Library",
-   "address": "Communipaw Jersey City Public Library, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://venunite.com/events/story-time-with-mr-will-and-miss-o-8",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4EKHiZ5KziVMPuVQ1TOzko78r1dUb1avVxJ49cIrnXQJcwD-_U6AWP7SA1_OMiknPCkbamISF760iruo",
-   "price": null,
-   "source": "venunite.com",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/story-time-with-mr-will-and-miss-o-dec-2-4f597a/"
-  },
-  {
    "id": "google:socialemotionallearningstorytimewithjessica20261202jerseycity",
    "title": "Social Emotional Learning - Storytime with Jessica",
    "description": "",
@@ -396,26 +254,6 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-dec-2-3a8c96/"
-  },
-  {
-   "id": "hoboken-library:17716170",
-   "title": "Baby Story Time",
-   "description": "This story time is geared toward babies and their caregivers and includes board books,\u00a0finger play rhymes, and\u00a0lapsit songs!\n\nThis program is meant for babies ages 0-2 and their caregivers. Strollers are not permitted in the building!\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Baby Story Time session will kick off promptly at 11:45pm.",
-   "start": "2026-12-02T11:45:00-05:00",
-   "end": "2026-12-02T12:15:00-05:00",
-   "all_day": false,
-   "venue": "Damon Murray Community Gym",
-   "address": "Damon Murray Community Gym at 605 Jackson St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17716170",
-   "image": null,
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/baby-story-time-dec-2-77e5d6/"
   },
   {
    "id": "hoboken-library:17743563",
@@ -662,6 +500,26 @@
    ],
    "free": false,
    "path": "/events/new-jersey-symphony-orchestra-jersey-city-dec-2-ea02bd/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17701622",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
+   "start": "2026-12-02T18:30:00-05:00",
+   "end": "2026-12-02T20:30:00-05:00",
+   "all_day": false,
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17701622",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-dec-2-9b79a1/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-15911873",
@@ -3635,6 +3493,27 @@
    ],
    "free": true,
    "path": "/events/seven-second-delay-music-bingo-dec-9-18605b/"
+  },
+  {
+   "id": "eventbrite:2005791703981",
+   "title": "Community Meeting with Mayor James Solomon",
+   "description": "Join Mayor Solomon, Pershing Field Neighborhood Association & Pershing Field Garden Friends to discuss issues affecting residents.",
+   "start": "2026-12-09T18:00:00-05:00",
+   "end": "2026-12-09T19:00:00-05:00",
+   "all_day": false,
+   "venue": "Pershing Field Community Center",
+   "address": "835 Summit Avenue, Jersey City, NJ 07307",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/community-meeting-with-mayor-james-solomon-tickets-2005791703981",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199069717%2F274366617814%2F1%2Foriginal.20261202-162914?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.866&fp-y=0.492&s=385b5d671464db63e77db0949603d341",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Civic"
+   ],
+   "free": true,
+   "path": "/events/community-meeting-with-mayor-james-solomon-dec-9-1a1a9e/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17485434",
@@ -10003,7 +9882,7 @@
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/all-access-nye-party-pass-nye-27-hob-tickets-1995094469264",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189550003%2F3003363033438%2F1%2Foriginal.20260724-143620?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2361d76db5c06ef8e59702f1b1026a07",
-   "price": "$126+",
+   "price": "Paid",
    "source": "Eventbrite",
    "categories": [
     "Nightlife"
@@ -10111,6 +9990,27 @@
    ],
    "free": false,
    "path": "/events/the-shannon-hoboken-new-years-eve-party-2027-dec-31-6462e9/"
+  },
+  {
+   "id": "eventbrite:2005788117253",
+   "title": "The Hoboken Biergarten New Years Eve Party 2027",
+   "description": "If you are looking for things to do in Hoboken for NYE look no further! Attend The Hoboken Biergarten New Years Eve Party to ring in 2027!",
+   "start": "2026-12-31T21:00:00-05:00",
+   "end": "2027-01-01T02:00:00-05:00",
+   "all_day": false,
+   "venue": "The Hoboken Biergarten",
+   "address": "1422 Grand Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/the-hoboken-biergarten-new-years-eve-party-2027-tickets-2005788117253",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199066297%2F131949733542%2F1%2Foriginal.20261202-154106?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464&fp-y=0.481&s=a35e15474d0b39f8c12459b4f5f4f9b4",
+   "price": "$26+",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink",
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/the-hoboken-biergarten-new-years-eve-party-2027-dec-31-58f2b3/"
   },
   {
    "id": "google:theshannonhobokennewyearseveparty20261231hoboken",

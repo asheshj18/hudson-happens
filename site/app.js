@@ -563,6 +563,12 @@
   function footer() {
     const cats = [...new Set(events.flatMap((e) => e.categories))].sort();
     return `
+      <div class="signup"><h4>Never miss what's happening</h4>
+        <p>One email a week with the best events in Hoboken, Jersey City and Bayonne. Free, and you can unsubscribe anytime.</p>
+        <form data-signup novalidate><label for="signup-email" style="position:absolute;left:-9999px">Your email</label>
+        <input id="signup-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+        <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit">Send me the list</button><p class="signup-msg" role="status" aria-live="polite"></p></form></div>
       <div><h4>Categories</h4><ul>${cats.map((c) => `<li><a href="#/events?cat=${encodeURIComponent(c)}">${esc(c)}</a></li>`).join("")}</ul></div>
       <div><h4>Towns</h4><ul>${CITIES.map((c) => `<li><a href="/${c.slug}/">Things to do in ${esc(c.name)}</a></li>`).join("")}
         ${CITIES.map((c) => `<li><a href="/${c.slug}/this-weekend/">${esc(c.name)} this weekend</a></li>`).join("")}</ul></div>
@@ -574,7 +580,7 @@
         <p class="foot-tag">${esc(TAGLINE)}</p>
         ${generated ? `<p>Updated ${esc(new Date(generated.generated).toLocaleString("en-US", { timeZone: TZ, dateStyle: "medium", timeStyle: "short" }))}</p>` : ""}
         <p>Details come from each organizer. Check the original listing before you go.</p>
-        <p class="foot-contact">Questions or a missing event? <a href="mailto:info@hudsonhappens.com">info@hudsonhappens.com</a><br><br>Advertise with us: <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a></p></div>`;
+        <p class="foot-contact">Questions or a missing event? <a href="mailto:info@hudsonhappens.com">info@hudsonhappens.com</a><br><br>Advertise with us: <a href="/advertise/">See options</a> or <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a></p></div>`;
   }
 
   // ---------------------------------------------------------------- routing

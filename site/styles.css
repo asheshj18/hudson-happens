@@ -399,3 +399,22 @@ main { outline: none; }
 .venue-index a { display: flex; flex-direction: column; gap: 2px; text-decoration: none; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
 .venue-index a:hover { border-color: var(--accent); }
 .venue-index span { color: var(--muted); font-size: 13.5px; }
+
+/* email signup (footer) */
+.signup { grid-column: 1 / -1; padding-bottom: 28px; margin-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,.14); }
+.signup h4 { margin-bottom: 4px; }
+.signup p { margin: 0 0 12px; max-width: 560px; }
+.signup form { display: flex; gap: 8px; flex-wrap: wrap; max-width: 560px; }
+.signup input[type=email] { flex: 1 1 240px; min-width: 0; padding: 11px 14px; border-radius: 10px; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08); color: var(--on-bar); font: inherit; }
+.signup input[type=email]::placeholder { color: var(--on-bar-muted); }
+.signup button { padding: 11px 18px; border: 0; border-radius: 10px; background: var(--accent-light); color: #0e2a43; font: inherit; font-weight: 700; cursor: pointer; }
+.signup button:disabled { opacity: .6; cursor: default; }
+.signup .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.signup .signup-msg { flex-basis: 100%; min-height: 1.3em; font-size: 14px; margin: 2px 0 0; }
+.signup .signup-msg[data-ok="0"] { color: #ffb4a8; }
+/* advertise page */
+.ad-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+.ad-card { background: #fff; border: 1px solid var(--line, #e3ddd2); border-radius: 14px; padding: 20px; }
+.ad-card h3 { font-family: var(--display); margin: 0 0 4px; }
+.ad-price { font-size: 28px; font-weight: 700; margin: 0 0 8px; }
+.ad-price small { font-size: 14px; font-weight: 500; color: var(--muted, #6b655b); }

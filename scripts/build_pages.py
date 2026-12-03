@@ -48,7 +48,7 @@ CITIES = [
 CITY_BY_NAME = {c["name"]: c for c in CITIES}
 
 # Generated top-level paths under site/. Wiped and rebuilt every run; nothing else is touched.
-GENERATED = ["events", "venues", "this-weekend", "tonight", "free", "kids", "live-music", "new-years-eve", "sitemap.xml", "robots.txt", "404.html"] + [c["slug"] for c in CITIES]
+GENERATED = ["events", "venues", "this-weekend", "tonight", "free", "kids", "live-music", "new-years-eve", "advertise", "sitemap.xml", "robots.txt", "404.html"] + [c["slug"] for c in CITIES]
 
 # Events we list but keep out of search and the sitemap (ad-network friendliness).
 NOINDEX = re.compile(r"strip(per|pers|club)|male revue|gentlemen'?s club|xxx|\b18\+ only", re.I)
@@ -157,6 +157,14 @@ HEADER = """<a class="skip" href="#main">Skip to content</a>
 </header>"""
 
 
+SIGNUP = """<div class="signup"><h4>Never miss what's happening</h4>
+  <p>One email a week with the best events in Hoboken, Jersey City and Bayonne. Free, and you can unsubscribe anytime.</p>
+  <form data-signup novalidate><label class="sr-only" for="signup-email" style="position:absolute;left:-9999px">Your email</label>
+  <input id="signup-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+  <input class="hp" name="company" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button type="submit">Send me the list</button><p class="signup-msg" role="status" aria-live="polite"></p></form></div>"""
+
+
 NYE_LINKS = []   # [(label, path)] set by build() while New Year's Eve pages exist
 
 
@@ -167,11 +175,12 @@ def footer():
     weekend = "".join(f'<li><a href="/{c["slug"]}/this-weekend/">{esc(c["name"])} this weekend</a></li>' for c in CITIES)
     free = "".join(f'<li><a href="/{c["slug"]}/free/">Free in {esc(c["name"])}</a></li>' for c in CITIES)
     return f"""<footer class="footer"><div class="footer-inner">
+  {SIGNUP}
   <div><h4>Towns</h4><ul>{towns}</ul></div>
   <div><h4>Tonight &amp; this weekend</h4><ul>{tonight}<li><a href="/tonight/">Everywhere tonight</a></li>{weekend}<li><a href="/this-weekend/">Everywhere this weekend</a></li>{nye}</ul></div>
   <div><h4>Free &amp; family</h4><ul>{free}<li><a href="/kids/">With the kids</a></li><li><a href="/live-music/">Live music</a></li></ul></div>
   <div><h4>Hudson Happens</h4><p class="foot-tag">Never miss what's happening.</p><p>Details come from each organizer. Check the original listing before you go.</p><p><a href="/venues/">All venues</a> · <a href="/">Home</a></p>
-  <p class="foot-contact">Questions or a missing event? <a href="mailto:info@hudsonhappens.com">info@hudsonhappens.com</a><br><br>Advertise with us: <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a></p></div>
+  <p class="foot-contact">Questions or a missing event? <a href="mailto:info@hudsonhappens.com">info@hudsonhappens.com</a><br><br>Advertise with us: <a href="/advertise/">See options</a> or <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a></p></div>
 </div></footer>"""
 
 
@@ -210,6 +219,7 @@ def page(*, path, title, description, body, jsonld=None, image=None, noindex=Fal
 {footer()}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="/static.js" defer></script>
+<script src="/signup.js" defer></script>
 <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "d279ee4d2ef44b568353db2e600fd994"}}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
@@ -500,6 +510,30 @@ def build(events, generated=None):
             crumb = [("Home", "/")] + ([(scope["name"], f"/{scope['slug']}/")] if scope else []) + [(f"New Year's Eve {yr}", None)]
             h1 = esc(f"New Year's Eve {yr} in ") + f'<span class="hl">{esc(where)}</span>'
             write(path, build_list(path, h1, kicker, intro, lst, f"{heading} · Hudson Happens", desc[:300], crumb, links))
+
+
+    # Advertise page
+    adv_body = """<div class="wrap" style="max-width:960px">
+  <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Advertise</li></ol></nav>
+  <header class="page-head"><p class="kicker">Advertise</p><h1 class="display">Reach people deciding what to do <span class="hl">this weekend</span></h1>
+  <p class="sub">Hudson Happens is a free calendar of events across Hoboken, Jersey City and Bayonne. People use it to decide where to go tonight, this weekend and on holidays like New Year's Eve. If you run a venue, a series or a local business, here's how to get in front of them.</p></header>
+  <div class="ad-grid">
+    <section class="ad-card"><h3>Featured event</h3><p class="ad-price">$25 <small>per event</small></p>
+      <p>Your event is pinned to the top of its town's tonight or this-weekend page for up to 7 days, with a "Featured" label and your image.</p></section>
+    <section class="ad-card"><h3>Holiday bundle</h3><p class="ad-price">$50 <small>per event</small></p>
+      <p>Featured on the New Year's Eve page and your town's tonight and weekend pages for up to 7 days.</p></section>
+    <section class="ad-card"><h3>Venue spotlight</h3><p class="ad-price">$75 <small>per month</small></p>
+      <p>A highlighted placement on your town's pages and a banner on your venue page, so people see your events first.</p></section>
+  </div>
+  <h2 class="day-h">Why it works</h2>
+  <ul><li>People come here when they're ready to pick a plan.</li><li>Your listing sits next to events they're already comparing.</li><li>Every featured spot is clearly labeled, so readers keep trusting the calendar.</li></ul>
+  <h2 class="day-h">How to start</h2>
+  <p>Email <a href="mailto:query@hudsonhappens.com">query@hudsonhappens.com</a> with your event or business name, the dates you want and the town. We'll reply within 2 business days with availability and a simple invoice. Newsletter sponsorships are coming once our weekly email launches.</p>
+</div>"""
+    adv_cr = crumbs([("Home", "/"), ("Advertise", None)])[1]
+    write("/advertise/", page(path="/advertise/", title="Advertise on Hudson Happens · Reach Hudson County locals",
+                              description="Put your event, venue or business in front of people planning their week in Hoboken, Jersey City and Bayonne. Featured events from $25.",
+                              body=adv_body, jsonld=[adv_cr]))
 
     # Venues
     venues = []

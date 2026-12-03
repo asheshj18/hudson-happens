@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T07:07:48.121440-05:00",
+ "generated": "2026-12-03T12:51:41.779379-05:00",
  "sources": {
   "jersey_city_gov": 111,
   "bayonne_library": 289,
@@ -176,48 +176,6 @@
    "path": "/events/toy-drive-dec-3-d33af4/"
   },
   {
-   "id": "luma:evt-9Uu9G0oXITXTMGJ",
-   "title": "TechWalk | Jersey City, 12/3",
-   "description": "",
-   "start": "2026-12-03T09:00:00-05:00",
-   "end": "2026-12-03T10:00:00-05:00",
-   "all_day": false,
-   "venue": "Jersey City",
-   "address": "",
-   "city": "Jersey City",
-   "url": "https://lu.ma/48jn8y8o",
-   "image": "https://images.lumacdn.com/uploads/8w/bbc53410-56f9-4dd6-a3e3-e01eda7b19d8.png",
-   "price": "Free",
-   "source": "Luma",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/techwalk-jersey-city-12-3-dec-3-15d7ac/"
-  },
-  {
-   "id": "hoboken-library:18020664",
-   "title": "Tai Chi Workshop",
-   "description": "Every Thursday, meet us in the gymnasium on the 2nd floor of the Multi-Service Center at 124 Grand Street for a free Tai Chi Workshop led by instructor Peter.\n\nOpen to beginners and all levels.\n\nPlease email laura.knittel@hobokenlibrary.org for more information.",
-   "start": "2026-12-03T10:00:00-05:00",
-   "end": "2026-12-03T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/18020664",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Tai_chi_practitioner_in_a_calm_balanced_pose_flowing_movement_serene_atmosphere_clean_composition_realistic_lighting.jpg",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Community",
-    "Fitness & Wellness",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/tai-chi-workshop-dec-3-3ada58/"
-  },
-  {
    "id": "eventbrite:1986851343854",
    "title": "Power Lunch for People on the Go",
    "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
@@ -341,7 +299,7 @@
   {
    "id": "City of Jersey City:21342965",
    "title": "Zoning Board Meeting",
-   "description": "Join via Zoom:\n\n(ID: 834 5083 8695): https://us02web.zoom.us/j/83450838695",
+   "description": "",
    "start": "2026-12-03T18:00:00-05:00",
    "end": "2026-12-03T20:30:00-05:00",
    "all_day": false,
@@ -624,6 +582,26 @@
    ],
    "free": true,
    "path": "/events/toy-drive-dec-4-45cfa5/"
+  },
+  {
+   "id": "luma:evt-aNzX1YCJfn6e7rY",
+   "title": "Ship 'n Run: a run club for founders & builders",
+   "description": "",
+   "start": "2026-12-04T07:00:00-05:00",
+   "end": "2026-12-04T09:00:00-05:00",
+   "all_day": false,
+   "venue": "Hoboken",
+   "address": "",
+   "city": "Hoboken",
+   "url": "https://lu.ma/shipnrun1204",
+   "image": "https://images.lumacdn.com/uploads/c3/3a7c709a-f16d-4b13-802b-cb5c7e3370d3.png",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Fitness & Wellness"
+   ],
+   "free": true,
+   "path": "/events/ship-n-run-a-run-club-for-founders-builders-dec-4-8e0f5e/"
   },
   {
    "id": "eventbrite:1986851344857",

@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-02T18:45:19.720746-05:00",
+ "generated": "2026-12-03T07:07:48.121440-05:00",
  "sources": {
   "jersey_city_gov": 111,
-  "bayonne_library": 292,
-  "hoboken_library": 140,
+  "bayonne_library": 289,
+  "hoboken_library": 132,
   "stevens": 47,
   "jc_families": 4,
-  "luma": 8,
+  "luma": 11,
   "ticketmaster": 17,
   "seatgeek": 24,
-  "eventbrite": 426,
+  "eventbrite": 420,
   "serpapi_google_events": 79
  },
  "events": [
@@ -153,292 +153,6 @@
    ],
    "free": true,
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
-   "id": "eventbrite:1984580527782",
-   "title": "Taco & Tequila Tuesdays at The Exchange",
-   "description": "Kick off your Tuesdays with $6 chef\u2011selected tacos and $12 house margaritas from 4\u20137 PM at The Exchange\u2014your perfect midweek flavor break.",
-   "start": "2026-12-01T19:00:00-05:00",
-   "end": "2026-12-02T19:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/taco-tequila-tuesdays-at-the-exchange-tickets-1984580527782",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179147819%2F2894508074541%2F1%2Foriginal.20260305-205711?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=50be47c881f7dd9eb9cd7c1af4ae8279",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/taco-tequila-tuesdays-at-the-exchange-dec-1-60468b/"
-  },
-  {
-   "id": "hoboken-library:18041384",
-   "title": "Toy Drive",
-   "description": "This holiday season, the Grand Street Branch is hosting a Toy Drive in support of HOPES CAP Inc.\n\nTo celebrate we will watch Toy Story and craft together.\n\nBring new, unopened toys to donate to children in need.",
-   "start": "2026-12-02T00:00:00-05:00",
-   "end": "2026-12-02T23:59:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/18041384",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/WinterToyDrive_26.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Community",
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/toy-drive-dec-2-90b245/"
-  },
-  {
-   "id": "Stevens Institute:RliBR6EdfcnUZYuSJ1Pk",
-   "title": "Stevens Men's Basketball vs Arcadia",
-   "description": "Sports Game",
-   "start": "2026-12-02T16:00:00-05:00",
-   "end": "2026-12-02T20:30:00-05:00",
-   "all_day": false,
-   "venue": "Schaefer Canavan Arena (Entire Arena)",
-   "address": "Schaefer Canavan Arena (Entire Arena)",
-   "city": "Hoboken",
-   "url": "https://events.stevens.edu/",
-   "image": null,
-   "price": null,
-   "source": "Stevens Institute",
-   "categories": [
-    "Sports"
-   ],
-   "free": false,
-   "path": "/events/stevens-men-s-basketball-vs-arcadia-dec-2-0e41df/"
-  },
-  {
-   "id": "eventbrite:1986851456190",
-   "title": "Wine Wednesday at The Exchange \u2013 Sip with Skyline Views",
-   "description": "Enjoy 15% off bottles of wine and $15 local cheese plates every Wednesday, 4\u201311 PM, with Manhattan skyline views.",
-   "start": "2026-12-02T16:00:00-05:00",
-   "end": "2026-12-02T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/wine-wednesday-at-the-exchange-sip-with-skyline-views-tickets-1986851456190",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1132150203%2F2894508074541%2F1%2Foriginal.20250923-015933?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=91ecb775a8a4b6d778354dc1a9f69adf",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/wine-wednesday-at-the-exchange-sip-with-skyline-views-dec-2-a8d190/"
-  },
-  {
-   "id": "eventbrite:1987134050437",
-   "title": "Hudson Happy Hour",
-   "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
-   "start": "2026-12-02T16:00:00-05:00",
-   "end": "2026-12-02T19:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/hudson-happy-hour-tickets-1987134050437",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1133082493%2F2894508074541%2F1%2Foriginal.20250923-191450?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.374134475219&fp-y=0.104085603113&s=e6119161db86dc67d1a9ae66cf780427",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/hudson-happy-hour-dec-2-7795db/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15977895",
-   "title": "Chess Club (Ages 8-18)",
-   "description": "Join us at Bayonne Public Library for a Chess Club with Phil Rosado! Phil is the author of \u201cMind Matter: Welcome to Chess!\u201d This weekly class for ages 8-18 meets from 6-7 pm in the Children\u2019s Room. Attendees will learn how to play chess and meet other novices. Advanced registration is required for every session that you plan to attend. Walk-ins will be included if space permits.",
-   "start": "2026-12-02T18:00:00-05:00",
-   "end": "2026-12-02T19:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15977895",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Sports"
-   ],
-   "free": true,
-   "path": "/events/chess-club-ages-8-18-dec-2-756a85/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17701622",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-02T18:30:00-05:00",
-   "end": "2026-12-02T20:30:00-05:00",
-   "all_day": false,
-   "venue": "Classroom A, Classroom B, Classrooms C&D",
-   "address": "Classroom A, Classroom B, Classrooms C&D",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17701622",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-2-9b79a1/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15911873",
-   "title": "Evening Yoga Class",
-   "description": "Join us at the Bayonne Public Library for Evening Yoga classes with @imagineyogalucy! This is a bi-monthly Wednesday class from 7-8 pm in the Gallery. This class will meet on the following days:\n\n\tJanuary 7th and 21st\n\tFebruary 4th and 18th\n\tMarch 4th and 18th\n\tApril 8th and 22nd\n\tMay 6th\n\tJune 3rd and 17th\n\tJuly 1st and 22nd\n\tAugust 5th and 19th\n\tSeptember 9th and 23rd\n\tOctober 7th and 21st\n\tNovember 11th and 18th\n\tDecember 2nd and 16th\n\nAges 11  are invited to attend. All abilities, & skill levels welcome! Advanced registration is required for each session individually. Walk-ins will be acco",
-   "start": "2026-12-02T19:00:00-05:00",
-   "end": "2026-12-02T20:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15911873",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Fitness & Wellness",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/evening-yoga-class-dec-2-c0f3cc/"
-  },
-  {
-   "id": "google:karaoke20261202hoboken",
-   "title": "Karaoke",
-   "description": "",
-   "start": "2026-12-02T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b10ad70a33d2bc93d14bfba/images/3Pz0W4Z_IH6ZWa2fAGRVpWvU0HNrDK9f_Abt7M3eFkE.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/karaoke-dec-2-80151f/"
-  },
-  {
-   "id": "eventbrite:2005400288246",
-   "title": "General Knowledge Trivia at The Ale House!",
-   "description": "Come show what you know at General Knowledge Trivia!",
-   "start": "2026-12-02T19:30:00-05:00",
-   "end": "2026-12-02T21:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ale House",
-   "address": "1034 Willow Avenue, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/general-knowledge-trivia-at-the-ale-house-tickets-2005400288246",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173592145%2F2124635856523%2F1%2Foriginal.20251228-053352?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.443&fp-y=0.399&s=4c362522dbbfff93f25cef128ad04014",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/general-knowledge-trivia-at-the-ale-house-dec-2-230e2d/"
-  },
-  {
-   "id": "eventbrite:2005708269426",
-   "title": "General Knowledge Trivia at Black Bear!",
-   "description": "Come show what you know at General Knowledge Trivia!",
-   "start": "2026-12-02T19:30:00-05:00",
-   "end": "2026-12-02T21:00:00-05:00",
-   "all_day": false,
-   "venue": "Black Bear Hoboken Bar & Grill",
-   "address": "205 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/general-knowledge-trivia-at-black-bear-tickets-2005708269426",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1080038183%2F2124635856523%2F1%2Foriginal.20250723-212702?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=5e-05&fp-y=5e-05&s=5e30567978a543c8ae14f5ac33641a23",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/general-knowledge-trivia-at-black-bear-dec-2-13307e/"
-  },
-  {
-   "id": "google:jeopardybarleague20261202jerseycity",
-   "title": "Jeopardy! Bar League",
-   "description": "",
-   "start": "2026-12-02T19:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Porta",
-   "address": "Porta, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/porta-135-newark-avenue-jersey-city-nj-07302-us/jeopardy-bar-league-porta-in-jersey-city/1159471326456044/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTL8WMinrHr3pqJYe4-Ri0L71zlLYO5vJ3ZpD-4jbwEYBoOX84iuM4zxRtwejuI5VspN1opcOTcDLH_DyQ",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/jeopardy-bar-league-dec-2-565389/"
-  },
-  {
-   "id": "eventbrite:2004665783322",
-   "title": "Survivor 51 Watch Parties at The Hutton",
-   "description": "Watch Survivor 51 with friends and fans on our patio on the giant projected screen!",
-   "start": "2026-12-02T20:00:00-05:00",
-   "end": "2026-12-02T21:30:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/survivor-51-watch-parties-at-the-hutton-tickets-2004665783322",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197698978%2F196151990297%2F1%2Foriginal.20261110-173214?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.083&s=667d65fc2acae985bb76eb8582680da6",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/survivor-51-watch-parties-at-the-hutton-dec-2-dd56c8/"
-  },
-  {
-   "id": "google:beneathopendecks20261202jerseycity",
-   "title": "BENEATH Open Decks",
-   "description": "",
-   "start": "2026-12-02T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Porta",
-   "address": "Porta, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Porta&ludocid=10851133669464012178&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSo9_cAPjqHRBy9WDoJrZIYBhR2m6jqPPYweZojktljdU9IZ78x8-c2xoy84m177Qh5D5KQObA0PXusyVI",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/beneath-open-decks-dec-2-ce6e93/"
   },
   {
    "id": "hoboken-library:18041385",
@@ -625,26 +339,6 @@
    "path": "/events/hudson-happy-hour-dec-3-f4065d/"
   },
   {
-   "id": "City of Jersey City:21448004",
-   "title": "Community Mtg: Historic Paulus Hook Association",
-   "description": "Register Here\n\nJoin Mayor Solomon and the Historic Paulus Hook Association for a community meeting focused on the issues affecting residents.\n\nThis meeting is an opportunity for residents to speak directly with the Mayor, share feedback, ask questions, and discuss the issues and priorities affecting Jersey City residents.\n\nCommunity meetings are intended to bring City Hall directly into Jersey City neighborhoods and provide residents with an opportunity to have an open conversation about the concerns, ideas, and opportunities that matter to them.\n\nResidents of the neighborhood and surrounding ",
-   "start": "2026-12-03T18:00:00-05:00",
-   "end": "2026-12-03T19:00:00-05:00",
-   "all_day": false,
-   "venue": "Saints Peter and Paul Orthodox Cathedral: 109 Grand St.",
-   "address": "Saints Peter and Paul Orthodox Cathedral: 109 Grand St.",
-   "city": "Jersey City",
-   "url": null,
-   "image": null,
-   "price": "Free",
-   "source": "City of Jersey City",
-   "categories": [
-    "Civic"
-   ],
-   "free": true,
-   "path": "/events/community-mtg-historic-paulus-hook-association-dec-3-8bf176/"
-  },
-  {
    "id": "City of Jersey City:21342965",
    "title": "Zoning Board Meeting",
    "description": "Join via Zoom:\n\n(ID: 834 5083 8695): https://us02web.zoom.us/j/83450838695",
@@ -664,6 +358,26 @@
    ],
    "free": true,
    "path": "/events/zoning-board-meeting-dec-3-3d3453/"
+  },
+  {
+   "id": "City of Jersey City:21448004",
+   "title": "Community Mtg: Historic Paulus Hook Association",
+   "description": "Register Here\n\nJoin Mayor Solomon and the Historic Paulus Hook Association for a community meeting focused on the issues affecting residents.\n\nThis meeting is an opportunity for residents to speak directly with the Mayor, share feedback, ask questions, and discuss the issues and priorities affecting Jersey City residents.\n\nCommunity meetings are intended to bring City Hall directly into Jersey City neighborhoods and provide residents with an opportunity to have an open conversation about the concerns, ideas, and opportunities that matter to them.\n\nResidents of the neighborhood and surrounding ",
+   "start": "2026-12-03T18:00:00-05:00",
+   "end": "2026-12-03T19:00:00-05:00",
+   "all_day": false,
+   "venue": "Saints Peter and Paul Orthodox Cathedral: 109 Grand St.",
+   "address": "Saints Peter and Paul Orthodox Cathedral: 109 Grand St.",
+   "city": "Jersey City",
+   "url": null,
+   "image": null,
+   "price": "Free",
+   "source": "City of Jersey City",
+   "categories": [
+    "Civic"
+   ],
+   "free": true,
+   "path": "/events/community-mtg-historic-paulus-hook-association-dec-3-8bf176/"
   },
   {
    "id": "luma:evt-EHdG7kYmSJRZ6uS",
@@ -2149,6 +1863,26 @@
    ],
    "free": true,
    "path": "/events/family-game-night-dec-7-ff2de3/"
+  },
+  {
+   "id": "eventbrite:2005779717128",
+   "title": "Jersey City Connects | The Grief Table (Dec) | Grief Support Meetup",
+   "description": "Come hang out and share your story or just listen at this chill grief support meetup.",
+   "start": "2026-12-07T18:45:00-05:00",
+   "end": "2026-12-07T20:15:00-05:00",
+   "all_day": false,
+   "venue": "Short Grain",
+   "address": "183 Montgomery Street, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-the-grief-table-dec-grief-support-meetup-tickets-2005779717128",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199056519%2F3018376597838%2F1%2Foriginal.20261202-125308?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7e6b7ad774acd3f62d57988974565267",
+   "price": "$8+",
+   "source": "Eventbrite",
+   "categories": [
+    "Fitness & Wellness"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-the-grief-table-dec-grief-support-dec-7-d8e2a1/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17627349",
@@ -3940,6 +3674,26 @@
    "path": "/events/teen-zone-dec-10-80d592/"
   },
   {
+   "id": "luma:evt-rUC81xap8YaPUSf",
+   "title": "Hoboken & JC Provider Meetup",
+   "description": "",
+   "start": "2026-12-10T16:00:00-05:00",
+   "end": "2026-12-10T17:30:00-05:00",
+   "all_day": false,
+   "venue": "Choc O Pain French Bakery and Caf\u00e9 - HOB 1st Street",
+   "address": "Choc O Pain French Bakery and Caf\u00e9 - HOB 1st Street, 157 1st St, Hoboken, NJ 07030, USA",
+   "city": "Hoboken",
+   "url": "https://lu.ma/c2w330yt",
+   "image": "https://images.lumacdn.com/uploads/9y/066a391f-6d3a-4428-af63-8243a0f92ed2.png",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/hoboken-jc-provider-meetup-dec-10-016ee3/"
+  },
+  {
    "id": "eventbrite:1987134055452",
    "title": "Hudson Happy Hour",
    "description": "Unwind Monday\u2013Thursday from 4\u20137 PM with elevated drink and bite specials\u2014paired with panoramic views of the Manhattan skyline.",
@@ -4038,6 +3792,46 @@
    ],
    "free": true,
    "path": "/events/jigsaw-puzzle-drop-in-dec-10-9b574c/"
+  },
+  {
+   "id": "luma:evt-pj6kkV3FziXpDHy",
+   "title": "CBS Northern NJ Alumni: Jersey City Happy Hour",
+   "description": "",
+   "start": "2026-12-10T18:00:00-05:00",
+   "end": "2026-12-10T20:00:00-05:00",
+   "all_day": false,
+   "venue": "The Archer",
+   "address": "The Archer, 176 Newark Ave, Jersey City, NJ 07302, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/mcfk0cjv",
+   "image": "https://images.lumacdn.com/uploads/dr/a1c1a212-4707-4252-9dc7-381718e1405a.png",
+   "price": "Paid",
+   "source": "Luma",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/cbs-northern-nj-alumni-jersey-city-happy-hour-dec-10-30b88e/"
+  },
+  {
+   "id": "luma:evt-oqwEmvI9xFM5n3T",
+   "title": "Winter Happy Hour",
+   "description": "",
+   "start": "2026-12-10T18:00:00-05:00",
+   "end": "2026-12-10T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Barsky Gallery: Art Showroom and Advisory",
+   "address": "Barsky Gallery: Art Showroom and Advisory, 50 Harrison St Ground Floor, Hoboken, NJ 07030, USA",
+   "city": "Hoboken",
+   "url": "https://lu.ma/c64ph70z",
+   "image": "https://images.lumacdn.com/uploads/1l/16279f2a-fd7a-4483-9382-f2448a4499e0.png",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/winter-happy-hour-dec-10-7eea71/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17794781",
@@ -7560,7 +7354,7 @@
    "price": "$0+",
    "source": "Eventbrite",
    "categories": [
-    "Food & Drink"
+    "Nightlife"
    ],
    "free": false,
    "path": "/events/hoboken-santacon-2026-dec-19-43a4ea/"
@@ -7668,6 +7462,26 @@
    "path": "/events/buen-dia-bilingual-children-s-story-time-holiday-orname-dec-19-4f7596/"
   },
   {
+   "id": "eventbrite:1986452899095",
+   "title": "Hoboken Official Ugly Sweater Bar Crawl by Bar Crawl LIVE! 2026",
+   "description": "Join us for the Hoboken Ugly Sweater Bar Crawl 2026! The city's most merriest Christmas Pub Crawl Hoboken has ever seen.",
+   "start": "2026-12-19T13:00:00-05:00",
+   "end": "2026-12-19T20:00:00-05:00",
+   "all_day": false,
+   "venue": "Birch Hoboken",
+   "address": "92 River Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/hoboken-official-ugly-sweater-bar-crawl-by-bar-crawl-live-2026-tickets-1986452899095",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181223358%2F196710296272%2F1%2Foriginal.20260401-182832?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bcbe1ff9e1bfaf83c772cd54670c2496",
+   "price": "$17+",
+   "source": "Eventbrite",
+   "categories": [
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/hoboken-official-ugly-sweater-bar-crawl-by-bar-crawl-li-dec-19-d1ac23/"
+  },
+  {
    "id": "hoboken-library:17979856",
    "title": "Our Year in Review",
    "description": "During this program, we will revisit the engaging and educational craft programs we shared throughout the year. Join us to help complete our leftover crafts before the new year! This program is for children and their caregivers.",
@@ -7688,26 +7502,6 @@
    ],
    "free": true,
    "path": "/events/our-year-in-review-dec-19-09c576/"
-  },
-  {
-   "id": "eventbrite:1986452899095",
-   "title": "Hoboken Official Ugly Sweater Bar Crawl by Bar Crawl LIVE! 2026",
-   "description": "Join us for the Hoboken Ugly Sweater Bar Crawl 2026! The city's most merriest Christmas Pub Crawl Hoboken has ever seen.",
-   "start": "2026-12-19T14:00:00-05:00",
-   "end": "2026-12-19T21:00:00-05:00",
-   "all_day": false,
-   "venue": "Birch Hoboken",
-   "address": "92 River Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/hoboken-official-ugly-sweater-bar-crawl-by-bar-crawl-live-2026-tickets-1986452899095",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181223358%2F196710296272%2F1%2Foriginal.20260401-182832?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bcbe1ff9e1bfaf83c772cd54670c2496",
-   "price": "$17+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/hoboken-official-ugly-sweater-bar-crawl-by-bar-crawl-li-dec-19-d1ac23/"
   },
   {
    "id": "eventbrite:2005402565056",
@@ -10165,7 +9959,6 @@
    "price": "$114+",
    "source": "Eventbrite",
    "categories": [
-    "Music",
     "Nightlife"
    ],
    "free": false,
@@ -10206,7 +9999,6 @@
    "price": "$26+",
    "source": "Eventbrite",
    "categories": [
-    "Food & Drink",
     "Nightlife"
    ],
    "free": false,

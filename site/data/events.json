@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-04T22:15:39.083091-05:00",
+ "generated": "2026-12-05T13:32:23.934098-05:00",
  "sources": {
   "jersey_city_gov": 115,
-  "bayonne_library": 331,
+  "bayonne_library": 325,
   "hoboken_library": 124,
   "stevens": 48,
   "jc_families": 4,
   "luma": 11,
   "ticketmaster": 17,
-  "seatgeek": 24,
-  "eventbrite": 418,
+  "seatgeek": 25,
+  "eventbrite": 409,
   "serpapi_google_events": 79
  },
  "events": [
@@ -174,47 +174,6 @@
    ],
    "free": true,
    "path": "/events/toy-drive-dec-5-b5b203/"
-  },
-  {
-   "id": "google:saturdaymorningrunwithrunthesquarejc20261205jerseycity",
-   "title": "Saturday Morning Run with Run The Square JC",
-   "description": "",
-   "start": "2026-12-05T09:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Whealth Kitchen",
-   "address": "Whealth Kitchen, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/whealth-kitchen-615-pavonia-avenue-jersey-city-nj-07306-us/saturday-morning-run-with-run-the-square-jc/2628060147696388/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZf41loeNCuZYiInJg4jHNGcf6C8bZPPi9wt3X12PGRj7tI2O9lzWEi6xya4qap0wtBTRh1wT_aiRO94",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Fitness & Wellness"
-   ],
-   "free": false,
-   "path": "/events/saturday-morning-run-with-run-the-square-jc-dec-5-c8098e/"
-  },
-  {
-   "id": "hoboken-library:17995532",
-   "title": "Morning Music",
-   "description": "Meet us for a story time that focuses on singing, dancing, and play. While we may not be reading books, Morning Music Class still helps promote your little ones early literacy skills with a focus on vocabulary expansion, and memory development,\u00a0Singing and dancing with the crowd will help our little ones (and adults!) foster community through shared experience.\u00a0\n\nRegistration is not required.",
-   "start": "2026-12-05T10:30:00-05:00",
-   "end": "2026-12-05T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17995532",
-   "image": null,
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/morning-music-dec-5-12bfdd/"
   },
   {
    "id": "google:leadclimbingclass20261205hoboken",
@@ -479,26 +438,6 @@
    ],
    "free": false,
    "path": "/events/concert-band-performance-dec-5-20e7fa/"
-  },
-  {
-   "id": "eventbrite:1250645878489",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-05T20:00:00-05:00",
-   "end": "2026-12-05T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645878489",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-5-d5df95/"
   },
   {
    "id": "google:kalipsodebut20261205jerseycity",
@@ -3157,26 +3096,6 @@
    "path": "/events/jigsaw-puzzle-drop-in-dec-10-9b574c/"
   },
   {
-   "id": "luma:evt-oqwEmvI9xFM5n3T",
-   "title": "Winter Happy Hour",
-   "description": "",
-   "start": "2026-12-10T18:00:00-05:00",
-   "end": "2026-12-10T21:00:00-05:00",
-   "all_day": false,
-   "venue": "Barsky Gallery: Art Showroom and Advisory",
-   "address": "Barsky Gallery: Art Showroom and Advisory, 50 Harrison St Ground Floor, Hoboken, NJ 07030, USA",
-   "city": "Hoboken",
-   "url": "https://lu.ma/c64ph70z",
-   "image": "https://images.lumacdn.com/uploads/1l/16279f2a-fd7a-4483-9382-f2448a4499e0.png",
-   "price": "Free",
-   "source": "Luma",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/winter-happy-hour-dec-10-7eea71/"
-  },
-  {
    "id": "luma:evt-pj6kkV3FziXpDHy",
    "title": "CBS Northern NJ Alumni: Jersey City Happy Hour",
    "description": "",
@@ -3195,6 +3114,26 @@
    ],
    "free": false,
    "path": "/events/cbs-northern-nj-alumni-jersey-city-happy-hour-dec-10-30b88e/"
+  },
+  {
+   "id": "luma:evt-oqwEmvI9xFM5n3T",
+   "title": "Winter Happy Hour",
+   "description": "",
+   "start": "2026-12-10T18:00:00-05:00",
+   "end": "2026-12-10T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Barsky Gallery: Art Showroom and Advisory",
+   "address": "Barsky Gallery: Art Showroom and Advisory, 50 Harrison St Ground Floor, Hoboken, NJ 07030, USA",
+   "city": "Hoboken",
+   "url": "https://lu.ma/c64ph70z",
+   "image": "https://images.lumacdn.com/uploads/1l/16279f2a-fd7a-4483-9382-f2448a4499e0.png",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/winter-happy-hour-dec-10-7eea71/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17794781",
@@ -3812,26 +3751,6 @@
    "path": "/events/the-secret-cinema-presents-creepy-christmas-films-dec-11-18d518/"
   },
   {
-   "id": "eventbrite:1250645888519",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-11T20:00:00-05:00",
-   "end": "2026-12-11T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645888519",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-11-a75fe1/"
-  },
-  {
    "id": "google:livemusic20261211bayonne",
    "title": "Live Music",
    "description": "",
@@ -4241,6 +4160,26 @@
    "path": "/events/russian-language-fall-fair-dec-12-651657/"
   },
   {
+   "id": "seatgeek:19019548",
+   "title": "Nai Ni Chen Dance - Jersey City",
+   "description": "",
+   "start": "2026-12-12T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "White Eagle Hall - Jersey City",
+   "address": "337 Newark Ave.",
+   "city": "Jersey City",
+   "url": "https://seatgeek.com/nai-ni-chen-dance-tickets/dance/2026-12-12-4-pm/19019548",
+   "image": null,
+   "price": "Paid",
+   "source": "SeatGeek",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": false,
+   "path": "/events/nai-ni-chen-dance-jersey-city-dec-12-60526d/"
+  },
+  {
    "id": "google:nainichendancecompanyannouncesafifthanniversarytributetothelifeandlegacyofnainic",
    "title": "Nai-Ni Chen Dance Company announces A Fifth Anniversary Tribute to the Life and Legacy of Nai-Ni Chen",
    "description": "",
@@ -4423,26 +4362,6 @@
    ],
    "free": false,
    "path": "/events/ignore-tenderness-dec-12-2a7b96/"
-  },
-  {
-   "id": "eventbrite:1250645898549",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-12T20:00:00-05:00",
-   "end": "2026-12-12T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645898549",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-12-d8e76e/"
   },
   {
    "id": "google:anthony\u00b2band20261212bayonne",
@@ -6943,26 +6862,6 @@
    "path": "/events/tally-ho-dj-caspers-birthday-bash-dec-18-279651/"
   },
   {
-   "id": "eventbrite:1250645908579",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-18T20:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645908579",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-18-b91d24/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-17327870",
    "title": "Music with Miss Julia (For 6 Months through 5 Years Old)",
    "description": "Join us for Music with Miss Julia! This monthly early childhood education music class will be held on Wednesdays at 10 am in the Children\u2019s Room of the Bayonne Public Library.\n\nThe classes will meet on:\n\n\tOctober 10th\n\tNovember 21st\n\tDecember 9th\n\nThis class is for ages 6 months through 5 years old. Sessions will include drums, tambourines, shakers, ukuleles, bubbles, parachute play, dancing, singing, scarves, and instrument exploration. \n\nAdvanced registration is required for all sessions individually. Walk-ins will be accommodated if space permits. Since this event is for children, please on",
@@ -6982,6 +6881,28 @@
    ],
    "free": true,
    "path": "/events/music-with-miss-julia-for-6-months-through-5-years-old-dec-19-6f1093/"
+  },
+  {
+   "id": "eventbrite:2005780581714",
+   "title": "Jersey City Connects | Coffee and Walk (Dec) | Friends Mixer",
+   "description": "Kick off your weekend with coffee, good vibes, and a chill walk to meet new friends and catch up!",
+   "start": "2026-12-19T10:00:00-05:00",
+   "end": "2026-12-19T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Roast'd Coffee - Jersey City",
+   "address": "10 River Drive South, Jersey City, NJ 07310",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-coffee-and-walk-dec-friends-mixer-tickets-2005780581714",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199057467%2F3018376597838%2F1%2Foriginal.20261202-131330?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e94e4e61b41612d7d22be257255db816",
+   "price": "$0+",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Food & Drink",
+    "Fitness & Wellness"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-coffee-and-walk-dec-friends-mixer-dec-19-2f5953/"
   },
   {
    "id": "eventbrite:2002842052494",
@@ -7249,26 +7170,6 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-dec-19-812733/"
-  },
-  {
-   "id": "eventbrite:1250645918609",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-19T20:00:00-05:00",
-   "end": "2026-12-19T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645918609",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-19-7219a8/"
   },
   {
    "id": "eventbrite:1774166051419",
@@ -8391,26 +8292,6 @@
    "path": "/events/dance-party-at-madd-hatter-dec-25-1271e8/"
   },
   {
-   "id": "eventbrite:1250645928639",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-25T20:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645928639",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-25-abfbd0/"
-  },
-  {
    "id": "eventbrite:1406594575239",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -8494,26 +8375,6 @@
    ],
    "free": true,
    "path": "/events/tally-ho-customer-appreciation-party-dec-26-fd0f79/"
-  },
-  {
-   "id": "eventbrite:1250645938669",
-   "title": "Ebony Men Black Male Revue Strip Clubs & Black Male Strippers Hoboken, NJ 8-10PM",
-   "description": "Ebony Men Black Male Revue & Male Strip Club Shows\u00a0If you\u2019re looking for the finest in all black male exotic entertainment Hoboken has to o",
-   "start": "2026-12-26T20:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Ebony Men Black Male Strippers",
-   "address": "41 Sixth St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ebony-men-black-male-revue-strip-clubs-black-male-strippers-hoboken-nj-8-10pm-tickets-1250645938669",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F70034657%2F276162861113%2F1%2Foriginal.20190827-134604?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=196%2C0%2C1740%2C870&s=b6601e29efd482ae7984df2c19432cb5",
-   "price": "$12+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/ebony-men-black-male-revue-strip-clubs-black-male-strip-dec-26-e0dd51/"
   },
   {
    "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
@@ -13262,6 +13123,26 @@
    ],
    "free": false,
    "path": "/events/taco-tuesdays-at-madd-hatter-feb-2-5df60c/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17068942",
+   "title": "Bayonne Public Schools Class Visit",
+   "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+   "start": "2027-02-03T09:30:00-05:00",
+   "end": "2027-02-03T11:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17068942",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/bayonne-public-schools-class-visit-feb-3-e90cee/"
   }
  ]
 }

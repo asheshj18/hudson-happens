@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-05T21:54:51.596449-05:00",
+ "generated": "2026-12-06T13:24:40.000903-05:00",
  "sources": {
   "jersey_city_gov": 115,
-  "bayonne_library": 325,
+  "bayonne_library": 320,
   "hoboken_library": 122,
   "stevens": 50,
   "jc_families": 4,
   "luma": 11,
   "ticketmaster": 17,
   "seatgeek": 25,
-  "eventbrite": 412,
+  "eventbrite": 407,
   "serpapi_google_events": 83
  },
  "events": [
@@ -155,129 +155,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "eventbrite:2004739761593",
-   "title": "Jersey City Ugly Sweater Bar Crawl 2026",
-   "description": "The Jersey City Ugly Sweater Bar Crawl 2026 is the biggest holiday bar crawl in Jersey City!",
-   "start": "2026-12-05T16:00:00-05:00",
-   "end": "2026-12-05T22:00:00-05:00",
-   "all_day": false,
-   "venue": "BOOTS & BONES",
-   "address": "116 Newark Avenue, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-ugly-sweater-bar-crawl-2026-tickets-2004739761593",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198635740%2F3014637355088%2F1%2Foriginal.20261124-200644?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1774%2C887&s=95c8629724cbf74a09070544c621fe35",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-ugly-sweater-bar-crawl-2026-dec-5-902faf/"
-  },
-  {
-   "id": "eventbrite:2004832417730",
-   "title": "Official Hoboken Ugly Sweater Bar Crawl 2026",
-   "description": "Get ready to rock your ugliest holiday sweater and crawl the best best bars on December 5th at 4:00 PM!",
-   "start": "2026-12-05T16:00:00-05:00",
-   "end": "2026-12-05T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter",
-   "address": "221 Washington St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/official-hoboken-ugly-sweater-bar-crawl-2026-tickets-2004832417730",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198635740%2F3014637355088%2F1%2Foriginal.20261124-200644?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C1774%2C887&s=95c8629724cbf74a09070544c621fe35",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/official-hoboken-ugly-sweater-bar-crawl-2026-dec-5-ad9da6/"
-  },
-  {
-   "id": "eventbrite:1406594484969",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-05T19:00:00-05:00",
-   "end": "2026-12-05T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594484969",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-5-fc6870/"
-  },
-  {
-   "id": "eventbrite:1996322179378",
-   "title": "Tally Ho Ugly Sweater Party",
-   "description": "The uglier the better.",
-   "start": "2026-12-05T19:00:00-05:00",
-   "end": "2026-12-05T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Tally-Ho",
-   "address": "215 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/tally-ho-ugly-sweater-party-tickets-1996322179378",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190084608%2F234542736450%2F1%2Foriginal.20260801-063708?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=45e34de2f188aba5c647c291ef27b02a",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/tally-ho-ugly-sweater-party-dec-5-06e65d/"
-  },
-  {
-   "id": "google:freewalkerswinterhudsonriverloop20261206jerseycity",
-   "title": "FreeWalkers Winter Hudson River Loop",
-   "description": "",
-   "start": "2026-12-06T08:15:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Exchange Place",
-   "address": "Exchange Place, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://allevents.in/jersey-city/2026-freewalkers-winter-hudson-river-loop/100002003197540769",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQELJ_xW9IHX8WsQ6e1rDAYckJz7-FIj8WOKW38zq-d_7lPDm4HvU4TNU7seMDnDHveUWwTxfgQJXzjDLM",
-   "price": null,
-   "source": "AllEvents",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/freewalkers-winter-hudson-river-loop-dec-6-e0099b/"
-  },
-  {
-   "id": "google:everysundaynaturewalks20261206bayonne",
-   "title": "Every Sunday Nature Walks",
-   "description": "",
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Otaiko Hibachi & Sushi Lounge",
-   "address": "Otaiko Hibachi & Sushi Lounge, Bayonne, NJ",
-   "city": "Bayonne",
-   "url": "https://www.facebook.com/events/otaiko-hibachi-sushi-lounge-near-this/every-sunday-nature-walks/1854143949061028/",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTf9OHvFSmtPihErlsJyeJ3o5iv54kDH7M6PAiQ3cELpOWueShRJ3IAj8fdjVLxnmbjPZ1mL0LdnmhTIks",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Outdoors"
-   ],
-   "free": false,
-   "path": "/events/every-sunday-nature-walks-dec-6-feda0b/"
-  },
-  {
    "id": "eventbrite:1774166031359",
    "title": "Breakfast with the Bros | Jersey City",
    "description": "Need a circle of good men in your life? Meet some new bros over  breakfast or coffee!",
@@ -296,67 +173,6 @@
    ],
    "free": false,
    "path": "/events/breakfast-with-the-bros-jersey-city-dec-6-f9b6af/"
-  },
-  {
-   "id": "City of Jersey City:21452336",
-   "title": "Community Meeting: The Beacon",
-   "description": "Join Mayor Solomon at the Beacon for a community meeting focused on the issues affecting residents.\n\nThis meeting is an opportunity for residents to speak directly with the Mayor, share feedback, ask questions, and discuss the issues and priorities affecting Jersey City residents.\n\nCommunity meetings are intended to bring City Hall directly into Jersey City neighborhoods and provide residents with an opportunity to have an open conversation about the concerns, ideas, and opportunities that matter to them.\n\nResidents of the neighborhood and surrounding community are encouraged to attend and par",
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T12:00:00-05:00",
-   "all_day": false,
-   "venue": "The Beacon Capitol Building \u2013 Juice Bar (Ground Floor) 4 Beacon Way",
-   "address": "The Beacon Capitol Building \u2013 Juice Bar (Ground Floor) 4 Beacon Way",
-   "city": "Jersey City",
-   "url": null,
-   "image": null,
-   "price": "Free",
-   "source": "City of Jersey City",
-   "categories": [
-    "Civic"
-   ],
-   "free": true,
-   "path": "/events/community-meeting-the-beacon-dec-6-b5ae92/"
-  },
-  {
-   "id": "eventbrite:2005486412847",
-   "title": "Community Meeting with Mayor James Solomon",
-   "description": "Join Mayor Solomon at the Beacon for a community meeting focused on the issues affecting residents .",
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T12:00:00-05:00",
-   "all_day": false,
-   "venue": "The Beacon Capitol Building \u2013 Juice Bar (Ground Floor)",
-   "address": "4 Beacon Way, Jersey City, NJ 07304",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/community-meeting-with-mayor-james-solomon-tickets-2005486412847",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198710809%2F274366617814%2F1%2Foriginal.20261125-221224?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.838&fp-y=0.414&s=2c8e622bbc0e06ad6d58625490aa45fa",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Civic"
-   ],
-   "free": true,
-   "path": "/events/community-meeting-with-mayor-james-solomon-dec-6-70f1dc/"
-  },
-  {
-   "id": "google:threedaymarket20261206jerseycity",
-   "title": "Three Day Market",
-   "description": "",
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Contemporary Flea",
-   "address": "Contemporary Flea, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.contemporaryflea.com/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuT-U5_94wifnPuyZ0BvTD8hrNRmBW1KmPjH3erNMz3kiEHGOBEZT0l6LpHOLl_BmBULHTLujBZVZXgzU",
-   "price": null,
-   "source": "contemporaryflea.com",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/three-day-market-dec-6-8acd7a/"
   },
   {
    "id": "google:pitbullthemedbrunch20261206hoboken",
@@ -478,6 +294,27 @@
    ],
    "free": true,
    "path": "/events/community-meeting-lincoln-park-north-neighborhood-assoc-dec-6-bef8c1/"
+  },
+  {
+   "id": "eventbrite:2005487391775",
+   "title": "Community Meeting with Mayor James Solomon",
+   "description": "Join Mayor Solomon and the Lincoln Park North Neighborhood Association for a community meeting focused on the issues affecting residents .",
+   "start": "2026-12-06T15:00:00-05:00",
+   "end": "2026-12-06T16:00:00-05:00",
+   "all_day": false,
+   "venue": "Halftime Bar & Grill",
+   "address": "746 West Side Avenue, Jersey City, NJ 07306",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/community-meeting-with-mayor-james-solomon-tickets-2005487391775",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198711018%2F274366617814%2F1%2Foriginal.20261125-221656?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.868&fp-y=0.511&s=ced0acbf89e9103b75381e51e7910bca",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Civic"
+   ],
+   "free": true,
+   "path": "/events/community-meeting-with-mayor-james-solomon-dec-6-41c5d8/"
   },
   {
    "id": "eventbrite:1984582759457",
@@ -13222,6 +13059,26 @@
    ],
    "free": false,
    "path": "/events/stevens-men-s-basketball-vs-delaware-valley-feb-3-ed2387/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17068943",
+   "title": "Bayonne Public Schools Class Visit",
+   "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+   "start": "2027-02-04T09:30:00-05:00",
+   "end": "2027-02-04T11:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17068943",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/bayonne-public-schools-class-visit-feb-4-025c3d/"
   }
  ]
 }

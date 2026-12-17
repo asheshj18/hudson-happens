@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-16T21:02:11.705534-05:00",
+ "generated": "2026-12-17T11:12:13.953889-05:00",
  "sources": {
-  "jersey_city_gov": 157,
-  "bayonne_library": 316,
+  "jersey_city_gov": 154,
+  "bayonne_library": 310,
   "hoboken_library": 78,
   "stevens": 53,
   "jc_families": 4,
-  "luma": 14,
+  "luma": 15,
   "ticketmaster": 13,
   "seatgeek": 21,
-  "eventbrite": 426,
+  "eventbrite": 419,
   "serpapi_google_events": 71
  },
  "events": [
@@ -115,106 +115,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "eventbrite:1986851458196",
-   "title": "Wine Wednesday at The Exchange \u2013 Sip with Skyline Views",
-   "description": "Enjoy 15% off bottles of wine and $15 local cheese plates every Wednesday, 4\u201311 PM, with Manhattan skyline views.",
-   "start": "2026-12-16T16:00:00-05:00",
-   "end": "2026-12-16T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/wine-wednesday-at-the-exchange-sip-with-skyline-views-tickets-1986851458196",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1132150203%2F2894508074541%2F1%2Foriginal.20250923-015933?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=91ecb775a8a4b6d778354dc1a9f69adf",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/wine-wednesday-at-the-exchange-sip-with-skyline-views-dec-16-5cf0d6/"
-  },
-  {
-   "id": "luma:evt-YSMl2NnEWF8F3Hx",
-   "title": "Hoboken Founders & Entrepreneurs Holiday Party 2026",
-   "description": "",
-   "start": "2026-12-16T19:00:00-05:00",
-   "end": "2026-12-16T21:30:00-05:00",
-   "all_day": false,
-   "venue": "Barsky Gallery: Art Showroom and Advisory",
-   "address": "Barsky Gallery: Art Showroom and Advisory, 50 Harrison St Ground Floor, Hoboken, NJ 07030, USA",
-   "city": "Hoboken",
-   "url": "https://lu.ma/jfzf78cs",
-   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-31.png",
-   "price": "Paid",
-   "source": "Luma",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/hoboken-founders-entrepreneurs-holiday-party-2026-dec-16-b981a1/"
-  },
-  {
-   "id": "eventbrite:2005039643548",
-   "title": "Jersey City Connects | Winter Paint & Sip: Cozy Gnome Art Night",
-   "description": "Get cozy, sip some brews, and paint your own adorable gnome at this chill winter art night!",
-   "start": "2026-12-16T19:00:00-05:00",
-   "end": "2026-12-16T21:30:00-05:00",
-   "all_day": false,
-   "venue": "902 Brewing Co .",
-   "address": "101 Pacific Avenue, Jersey City, NJ 07304",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-connects-winter-paint-sip-cozy-gnome-art-night-tickets-2005039643548",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198254619%2F3018376597838%2F1%2Foriginal.20261118-165732?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7dc11abf7442528e3450f765bcbe50f7",
-   "price": "$47+",
-   "source": "Eventbrite",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-connects-winter-paint-sip-cozy-gnome-art-ni-dec-16-a15865/"
-  },
-  {
-   "id": "eventbrite:1986557150915",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-16T19:00:00-05:00",
-   "end": "2026-12-16T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557150915",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-16-c8ef22/"
-  },
-  {
-   "id": "eventbrite:2004665785328",
-   "title": "Survivor 51 Watch Parties at The Hutton",
-   "description": "Watch Survivor 51 with friends and fans on our patio on the giant projected screen!",
-   "start": "2026-12-16T20:00:00-05:00",
-   "end": "2026-12-16T21:30:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/survivor-51-watch-parties-at-the-hutton-tickets-2004665785328",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197698978%2F196151990297%2F1%2Foriginal.20261110-173214?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.083&s=667d65fc2acae985bb76eb8582680da6",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/survivor-51-watch-parties-at-the-hutton-dec-16-e12950/"
-  },
-  {
    "id": "hoboken-library:18041398",
    "title": "Toy Drive",
    "description": "This holiday season, the Grand Street Branch is hosting a Toy Drive in support of HOPES CAP Inc.\n\nTo celebrate we will watch Toy Story and craft together.\n\nBring new, unopened toys to donate to children in need.",
@@ -236,26 +136,6 @@
    "path": "/events/toy-drive-dec-17-933e42/"
   },
   {
-   "id": "City of Jersey City:21448970",
-   "title": "JCCS Court Outreach @ Grace Community Services",
-   "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
-   "start": "2026-12-17T07:00:00-05:00",
-   "end": "2026-12-17T09:00:00-05:00",
-   "all_day": false,
-   "venue": "Grace Community Services, 39 Erie Street, Jersey City, NJ 07302",
-   "address": "Grace Community Services, 39 Erie Street, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": null,
-   "image": null,
-   "price": "Free",
-   "source": "City of Jersey City",
-   "categories": [
-    "Civic"
-   ],
-   "free": true,
-   "path": "/events/jccs-court-outreach-grace-community-services-dec-17-386ad7/"
-  },
-  {
    "id": "City of Jersey City:21448976",
    "title": "JCCS Court Outreach @ St. Lucy's Shelter",
    "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
@@ -274,26 +154,6 @@
    ],
    "free": true,
    "path": "/events/jccs-court-outreach-st-lucy-s-shelter-dec-17-0172a7/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-16425961",
-   "title": "Exploration Station",
-   "description": "Join us at the Bayonne Public Library for a monthly \u201cExploration Station\u201d program in the Small Programming Room on the following Thursdays:\n\n\tFebruary 26th\n\tMarch 19th\n\tApril 23rd\n\tMay 28th\n\tJune 25th\n\tJuly 23rd\n\tAugust 20th\n\tSeptember 24th\n\tOctober 15th\n\tNovember 19th\n\tDecember 17th\n\nDiscover the magic of learning through hands-on, sensory play programs that are designed to engage toddlers and preschoolers in imaginative and educational activities. Each session is a journey through themed stations that stimulate children\u2019s senses and curiosity while promoting early literacy, cognitive develop",
-   "start": "2026-12-17T10:00:00-05:00",
-   "end": "2026-12-17T10:50:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/16425961",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/exploration-station-dec-17-861f07/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17701597",
@@ -336,25 +196,24 @@
    "path": "/events/ucedc-small-business-hybrid-event-dec-17-8afb99/"
   },
   {
-   "id": "hoboken-library:18020725",
-   "title": "Tai Chi Workshop",
-   "description": "Every Thursday, meet us in the gymnasium on the 2nd floor of the Multi-Service Center at 124 Grand Street for a free Tai Chi Workshop led by instructor Peter.\n\nOpen to beginners and all levels.\n\nPlease email laura.knittel@hobokenlibrary.org for more information.",
+   "id": "google:explorationstation20261217bayonne",
+   "title": "Exploration Station",
+   "description": "",
    "start": "2026-12-17T10:00:00-05:00",
-   "end": "2026-12-17T11:00:00-05:00",
+   "end": null,
    "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/18020725",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Tai_chi_practitioner_in_a_calm_balanced_pose_flowing_movement_serene_atmosphere_clean_composition_realistic_lighting.jpg",
-   "price": "Free",
-   "source": "Hoboken Public Library",
+   "venue": "Bayonne Public Library",
+   "address": "Bayonne Public Library, Bayonne, NJ",
+   "city": "Bayonne",
+   "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b234288c8ef2613560128fe/images/if8sIQOg_t02LRucdUOe3W_IvjoxWB8xdif8Jm29UaE.jpg",
+   "price": null,
+   "source": "Google Events",
    "categories": [
-    "Fitness & Wellness",
-    "Learning"
+    "Community"
    ],
-   "free": true,
-   "path": "/events/tai-chi-workshop-dec-17-e50c9a/"
+   "free": false,
+   "path": "/events/exploration-station-dec-17-0df39c/"
   },
   {
    "id": "google:toddlerpreschoolstorytimeinperson20261217jerseycity",
@@ -2172,6 +2031,26 @@
    "path": "/events/the-lil-sport-class-1-5-2-5-years-old-dec-21-4c554d/"
   },
   {
+   "id": "Bayonne Public Library:LibCal-17197-17701594",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
+   "start": "2026-12-21T10:00:00-05:00",
+   "end": "2026-12-21T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17701594",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-dec-21-1827d0/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-15952328",
    "title": "Lapsit Program (Ages 18-24 Months)",
    "description": "The Lapsit program is Mondays from 11:00-11:30. It is for children ages 18-24 months. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
@@ -2535,6 +2414,26 @@
    ],
    "free": true,
    "path": "/events/bboed-principals-meeting-dec-22-7e40cc/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18280873",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
+   "start": "2026-12-22T10:00:00-05:00",
+   "end": "2026-12-22T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classrooms C&D, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18280873",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-dec-22-fff065/"
   },
   {
    "id": "google:kidsartclassesatthemuseum20261222hoboken",
@@ -8473,6 +8372,26 @@
    "path": "/events/how-to-use-chatgpt-a-hands-on-introduction-jan-21-f3fe19/"
   },
   {
+   "id": "luma:evt-84QQPAaUQec4LLu",
+   "title": "New Years \"Read\"-olutions !",
+   "description": "",
+   "start": "2027-01-21T18:30:00-05:00",
+   "end": "2027-01-21T20:30:00-05:00",
+   "all_day": false,
+   "venue": "Vis-\u00e0-Vis Cafe & Bistro",
+   "address": "Vis-\u00e0-Vis Cafe & Bistro, 197 Newark Ave, Jersey City, NJ 07302, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/reading-wsyr",
+   "image": "https://images.lumacdn.com/api-uploads/bb/df5147d1-1151-45aa-b542-571048623f1f.jpg",
+   "price": "Paid",
+   "source": "Luma",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/new-years-read-olutions-jan-21-ffb1e0/"
+  },
+  {
    "id": "eventbrite:1406594675539",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -9735,6 +9654,26 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-30-d17a1a/"
+  },
+  {
+   "id": "luma:evt-B7Ev4gsLEsFw3Ex",
+   "title": "Krayon Kare Pre-Holiday Party \ud83c\udf84",
+   "description": "",
+   "start": "2027-01-31T14:00:00-05:00",
+   "end": "2027-01-31T17:00:00-05:00",
+   "all_day": false,
+   "venue": "206 Van Vorst St 2nd floor",
+   "address": "206 Van Vorst St 2nd floor, Jersey City, NJ 07302, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/9lj5i9nl",
+   "image": "https://images.lumacdn.com/uploads/wc/d32f2325-6f9f-4315-9693-1c1279f25bd7.png",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Nightlife"
+   ],
+   "free": true,
+   "path": "/events/krayon-kare-pre-holiday-party-jan-31-243b70/"
   },
   {
    "id": "ticketmaster:Z7r9jZ1AAA6-f",

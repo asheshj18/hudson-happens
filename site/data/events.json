@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:01:28.364120-05:00",
+ "generated": "2026-12-18T15:20:48.896437-05:00",
  "sources": {
   "jersey_city_gov": 154,
   "bayonne_library": 371,
@@ -134,169 +134,6 @@
    ],
    "free": true,
    "path": "/events/toy-drive-dec-18-9f5b92/"
-  },
-  {
-   "id": "google:feelgoodfridaysmommyandmeclassforsmallandbigtoddlers20261218hoboken",
-   "title": "Feel-Good Fridays (Mommy and Me class for small and big toddlers)",
-   "description": "",
-   "start": "2026-12-18T09:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Urban JunGGle Play",
-   "address": "Urban JunGGle Play, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://tinyout.com/events/feel-good-fridays-mommy-and-me-class-for-small-and-big-toddlers-urban-junggle-play-dec-18",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZFtSgyJFRFH7Zp-hM1nNsXw02312JCpnhbB2I8pPwmpxOm1tM7Smrts21UVWAso4EmzVbDsvogQu75UM",
-   "price": null,
-   "source": "tinyout.com",
-   "categories": [
-    "Learning"
-   ],
-   "free": false,
-   "path": "/events/feel-good-fridays-mommy-and-me-class-for-small-and-big-dec-18-dd9e14/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17877398",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": "2026-12-18T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Classroom B, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17877398",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-18-05964f/"
-  },
-  {
-   "id": "google:storytimeatthemuseum20261218hoboken",
-   "title": "Storytime at the Museum",
-   "description": "",
-   "start": "2026-12-18T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Hoboken Historical Museum",
-   "address": "Hoboken Historical Museum, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Hoboken+Historical+Museum&ludocid=8891198615277564082&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b24874fb779dc92a4bd1808/images/mGHeNe99RGagjHszr2TJW6pwNkvgu6sfrVLRXr3qluQ.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/storytime-at-the-museum-dec-18-795458/"
-  },
-  {
-   "id": "eventbrite:2004931109921",
-   "title": "Coffee & Connect : Women's Business Networking 12.18",
-   "description": "Come meet other women in business, in this new , inclusive setting, hosted at 300 Communipaw Ave.",
-   "start": "2026-12-18T10:30:00-05:00",
-   "end": "2026-12-18T12:30:00-05:00",
-   "all_day": false,
-   "venue": "300 Communipaw Ave",
-   "address": "300 Communipaw Avenue, Jersey City, NJ 07304",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/coffee-connect-womens-business-networking-1218-tickets-2004931109921",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198128941%2F153284777701%2F1%2Foriginal.20261117-022318?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.508&fp-y=0.331&s=9748de7c146cbdbf7f27674421b054f7",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/coffee-connect-women-s-business-networking-12-18-dec-18-290a23/"
-  },
-  {
-   "id": "eventbrite:2003382019550",
-   "title": "Jersey City Job Fair - Jersey City Career Fair",
-   "description": "Hiring in Jersey City?",
-   "start": "2026-12-18T11:00:00-05:00",
-   "end": "2026-12-18T15:00:00-05:00",
-   "all_day": false,
-   "venue": "Jersey City",
-   "address": "Job Fair, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-job-fair-jersey-city-career-fair-registration-2003382019550",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195561187%2F211523508959%2F1%2Foriginal.20261011-202402?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c542d0ed45eb2d0d3ca1020ba517d13d",
-   "price": "$528+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-job-fair-jersey-city-career-fair-dec-18-b6e25a/"
-  },
-  {
-   "id": "eventbrite:1986851354887",
-   "title": "Power Lunch for People on the Go",
-   "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
-   "start": "2026-12-18T11:30:00-05:00",
-   "end": "2026-12-18T14:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/power-lunch-for-people-on-the-go-tickets-1986851354887",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1156281893%2F2894508074541%2F1%2Foriginal.20251017-214945?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5651cd982fe95080b9883bc88a1eed42",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/power-lunch-for-people-on-the-go-dec-18-c36edc/"
-  },
-  {
-   "id": "hoboken-library:17809191",
-   "title": "Yoga Story Time",
-   "description": "Through one longer story and lots of yoga poses our Yoga Story Time focuses on developing early literacy skills through reading and play.\u00a0\n\nMovement in story time increases your little ones engagement, attention, and comprehension. Acting as animals and objects from our stories help our young readers begin to understand narrative structure.\n\nTo ensure everyone has a wonderful experience, please arrive early as spots are limited. Our Story Time session will kick off promptly at 11:45pm.\u00a0\n\nOn December 11th Yoga Story Time will take place at the Grand St. Branch at 124 Grand St.",
-   "start": "2026-12-18T11:45:00-05:00",
-   "end": "2026-12-18T12:15:00-05:00",
-   "all_day": false,
-   "venue": "Damon Murray Community Gym",
-   "address": "Damon Murray Community Gym",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17809191",
-   "image": null,
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Fitness & Wellness"
-   ],
-   "free": true,
-   "path": "/events/yoga-story-time-dec-18-3259e7/"
-  },
-  {
-   "id": "google:meetforcoffee20261218jerseycity",
-   "title": "Meet for coffee",
-   "description": "",
-   "start": "2026-12-18T13:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Hybrid Coffee & Kitchen \u2013 Downtown",
-   "address": "Hybrid Coffee & Kitchen \u2013 Downtown, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://jcitytimes.com/the-horse-trailer-is-history-as-hybrid-coffee-settles-downtown/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnN5vXFLqETT6EmTqBE-lNbEYA904Q2rNHjYYXLGAyL-kRILNdyye07hF7WhwYfYVqUydvf_1yqrhwBwg",
-   "price": null,
-   "source": "jcitytimes.com",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/meet-for-coffee-dec-18-b0b309/"
   },
   {
    "id": "hoboken-library:17979650",
@@ -4184,7 +4021,7 @@
   {
    "id": "eventbrite:2007011808346",
    "title": "NYE Dinner at The Hutton",
-   "description": "Make reservations for dinner with everyone you love through 11PM! Families welcome with a \u201cKid Friendly Ball Drop\u201d at 7pm!",
+   "description": "Make reservations on OPEN TABLE  for dinner with everyone you love through 11PM! Families welcome with a \u201cKid Friendly Ball Drop\u201d at 7pm!",
    "start": "2026-12-31T16:00:00-05:00",
    "end": "2026-12-31T23:00:00-05:00",
    "all_day": false,

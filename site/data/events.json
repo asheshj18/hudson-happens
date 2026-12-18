@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-17T20:08:25.099510-05:00",
+ "generated": "2026-12-18T11:01:28.364120-05:00",
  "sources": {
   "jersey_city_gov": 154,
-  "bayonne_library": 379,
+  "bayonne_library": 371,
   "hoboken_library": 98,
   "stevens": 54,
   "jc_families": 4,
-  "luma": 14,
+  "luma": 13,
   "ticketmaster": 13,
   "seatgeek": 21,
-  "eventbrite": 417,
+  "eventbrite": 413,
   "serpapi_google_events": 70
  },
  "events": [
@@ -115,233 +115,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-17600207",
-   "title": "Book a Librarian",
-   "description": "Do you need help with an online application? Do you want to set up an email account but don\u2019t\n\nknow how? Do you need assistance with tracing your family tree?\n\nWhy not try the Bayonne Public Library\u2019s \u201cBook A Librarian\u201d service! Appointments are available\n\non Monday afternoons between 2:30 and 3:30 pm and on Thursday evenings between 5:30 and\n\n7:30 pm.\n\nBayonne patrons may schedule a 45-minute appointment for individualized assistance on a\n\nvariety of topics.\n\nWe can help with:\n\n\u25cf Online applications\n\n\u25cf Research including local history & genealogy\n\n\u25cf Using Library resources such as databases, ",
-   "start": "2026-12-17T17:30:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17600207",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Tech & Business"
-   ],
-   "free": true,
-   "path": "/events/book-a-librarian-dec-17-7c594d/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17701627",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-17T18:30:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17701627",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-17-a6f806/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-18011527",
-   "title": "Bayonne Book Club: \"Good Spirits\"",
-   "description": "Join Bayonne Public Library and Mamas in Bayonne for our December 2026 Bayonne Book Club and Holiday Party! \n\nAll are welcomed and encouraged to attend. The genre / theme of the books chosen will vary. The discussions will be moderated by Bayonne local, Angela van Genderen (@angela_the_ninja).\n\nThis month\u2019s meeting will be Thursday, December 17th at 7 pm at Thai O\u2019Brien\u2019s (478 Ave E). In celebration of the holiday season, we will be reading \u201cGood Spirits\u201d by B.K. Borison.\n\nPlease note, our book club and holiday party will only be in-person. No virtual attendance will be available.\n\nWhat\u2019s the ",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Thai O'Brien's (478 Ave E), Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/calendar/BPL/BayBCDec2026",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/bayonne-book-club-good-spirits-dec-17-455ed0/"
-  },
-  {
-   "id": "luma:evt-Aw0bi5XTRdmnaRx",
-   "title": "Jersey City Bitcoin: Monthly Socratic Seminar",
-   "description": "",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "venue": "The Barrow Mansion",
-   "address": "The Barrow Mansion, 83 Wayne St, Jersey City, NJ 07302, USA",
-   "city": "Jersey City",
-   "url": "https://lu.ma/jnk9cmp1",
-   "image": "https://images.lumacdn.com/event-covers/2s/65c990dd-bf65-4adc-9d19-160e47d71959.png",
-   "price": "Free",
-   "source": "Luma",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/jersey-city-bitcoin-monthly-socratic-seminar-dec-17-ed0c20/"
-  },
-  {
-   "id": "eventbrite:1406594525089",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594525089",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-17-c0cdc2/"
-  },
-  {
-   "id": "eventbrite:2005040300513",
-   "title": "Jersey City Connects | Dinner Club: 20s | Social Dinner",
-   "description": "Meet new friends in your 20s over great food and chill vibes at a social dinner you won\u2019t want to miss.",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T21:30:00-05:00",
-   "all_day": false,
-   "venue": "ITA Italian Kitchen",
-   "address": "682 Bergen Avenue, Jersey City, NJ 07304",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-connects-dinner-club-20s-social-dinner-tickets-2005040300513",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198255336%2F3018376597838%2F1%2Foriginal.20261118-170546?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e43bc250597f764911fb82834b428070",
-   "price": "$13+",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-connects-dinner-club-20s-social-dinner-dec-17-fb8be0/"
-  },
-  {
-   "id": "eventbrite:2005537803558",
-   "title": "Too Hot for Bedtime: Mirka's Birthday PJ Party",
-   "description": "Pajamas were never meant for sleeping.",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Tally-Ho",
-   "address": "215 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/too-hot-for-bedtime-mirkas-birthday-pj-party-tickets-2005537803558",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198789399%2F234542736450%2F1%2Foriginal.20261127-152824?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.018&s=27f16aaa19b7411c12d015cda246237f",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/too-hot-for-bedtime-mirka-s-birthday-pj-party-dec-17-2a8b95/"
-  },
-  {
-   "id": "eventbrite:1977992388480",
-   "title": "Jersey City Bitcoin: Socratic Seminar Series",
-   "description": "Educational seminars to teach and empower our local community",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T20:30:00-05:00",
-   "all_day": false,
-   "venue": "The Barrow Mansion",
-   "address": "83 Wayne Street, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-bitcoin-socratic-seminar-series-tickets-1977992388480",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1173014590%2F158050329676%2F1%2Foriginal.20251215-213550?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9787f4550047c0330268752f5fd20420",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/jersey-city-bitcoin-socratic-seminar-series-dec-17-035c8a/"
-  },
-  {
-   "id": "eventbrite:1986557151918",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-17T19:00:00-05:00",
-   "end": "2026-12-17T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557151918",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-17-fd144e/"
-  },
-  {
-   "id": "eventbrite:2005923067894",
-   "title": "Free Stand-Up Comedy at Pet Shop - Thursday, Dec. 17th at 8:30 & 10:30",
-   "description": "Jersey City's fun, free night of stand-up comedy hosted by Alex Grubard, Alex Nicholas and Kate Lawlor. 8:30 and 10:30.",
-   "start": "2026-12-17T20:00:00-05:00",
-   "end": "2026-12-17T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Pet Shop",
-   "address": "193 Newark Avenue, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/free-stand-up-comedy-at-pet-shop-thursday-dec-17th-at-830-1030-tickets-2005923067894",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198268066%2F26477195001%2F1%2Foriginal.20261118-194322?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=16e46782aec6335ed551f6eb2f9cc044",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Comedy"
-   ],
-   "free": true,
-   "path": "/events/free-stand-up-comedy-at-pet-shop-thursday-dec-17th-at-8-dec-17-c05f4e/"
-  },
-  {
-   "id": "google:singathatter20261217hoboken",
-   "title": "Sing At Hatter",
-   "description": "",
-   "start": "2026-12-17T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b24874fb779dc92a4bd1808/images/f54U65FVxb_ugIkbdj3EPf3hi4n4Wam6bHiB0D2VIuI.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/sing-at-hatter-dec-17-3c3f00/"
-  },
-  {
    "id": "hoboken-library:18041399",
    "title": "Toy Drive",
    "description": "This holiday season, the Grand Street Branch is hosting a Toy Drive in support of HOPES CAP Inc.\n\nTo celebrate we will watch Toy Story and craft together.\n\nBring new, unopened toys to donate to children in need.",
@@ -361,26 +134,6 @@
    ],
    "free": true,
    "path": "/events/toy-drive-dec-18-9f5b92/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17068938",
-   "title": "Bayonne Public Schools Class Visit",
-   "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
-   "start": "2026-12-18T09:30:00-05:00",
-   "end": "2026-12-18T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17068938",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/bayonne-public-schools-class-visit-dec-18-bfa1ea/"
   },
   {
    "id": "google:feelgoodfridaysmommyandmeclassforsmallandbigtoddlers20261218hoboken",
@@ -1233,7 +986,7 @@
    "city": "Jersey City",
    "url": "https://www.eventbrite.com/e/the-sugarplums-holiday-a-cappella-tickets-2004981117495",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198205797%2F3009697406825%2F1%2Foriginal.20261118-000605?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=80b6840c5ae2cd77599e1e9e16fce383",
-   "price": "$47+",
+   "price": "$25+",
    "source": "Eventbrite",
    "categories": [
     "Music"
@@ -4684,7 +4437,7 @@
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/2027-posh-w-hotel-vip-hoboken-new-years-eve-party-tickets-1988898225131",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198631141%2F401761721573%2F1%2Foriginal.20261124-190116?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.837&fp-y=0.854&s=f84b7f4ca23369199dadccd16bdffd7f",
-   "price": "$149+",
+   "price": "$196+",
    "source": "Eventbrite",
    "categories": [
     "Nightlife"
@@ -5466,6 +5219,27 @@
    ],
    "free": true,
    "path": "/events/taco-tequila-tuesdays-at-the-exchange-jan-5-9d2a6c/"
+  },
+  {
+   "id": "eventbrite:2007068368519",
+   "title": "Jersey City Connects | Community Run Club (January)",
+   "description": "Kick off the new year by joining a fun run crew that\u2019s all about community vibes and good times!",
+   "start": "2027-01-05T19:00:00-05:00",
+   "end": "2027-01-05T20:00:00-05:00",
+   "all_day": false,
+   "venue": "Made of Leaves",
+   "address": "195 New York Avenue, Jersey City, NJ 07307",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-community-run-club-january-tickets-2007068368519",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199973503%2F3018376597838%2F1%2Foriginal.20261217-143243?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=35f3f6d45869b16e6829419a378d1e5b",
+   "price": "$0+",
+   "source": "Eventbrite",
+   "categories": [
+    "Fitness & Wellness",
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-community-run-club-january-jan-5-5537fd/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17741938",
@@ -10114,7 +9888,7 @@
   },
   {
    "id": "luma:evt-B7Ev4gsLEsFw3Ex",
-   "title": "Krayon Kare Pre-Holiday Party \ud83c\udf84",
+   "title": "Krayon Kare: Play & Connect",
    "description": "",
    "start": "2027-01-31T14:00:00-05:00",
    "end": "2027-01-31T17:00:00-05:00",
@@ -10123,14 +9897,14 @@
    "address": "206 Van Vorst St 2nd floor, Jersey City, NJ 07302, USA",
    "city": "Jersey City",
    "url": "https://lu.ma/9lj5i9nl",
-   "image": "https://images.lumacdn.com/uploads/wc/d32f2325-6f9f-4315-9693-1c1279f25bd7.png",
+   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-17.png",
    "price": "Free",
    "source": "Luma",
    "categories": [
-    "Nightlife"
+    "Community"
    ],
    "free": true,
-   "path": "/events/krayon-kare-pre-holiday-party-jan-31-243b70/"
+   "path": "/events/krayon-kare-play-connect-jan-31-243b70/"
   },
   {
    "id": "ticketmaster:Z7r9jZ1AAA6-f",
@@ -11390,6 +11164,46 @@
    ],
    "free": true,
    "path": "/events/intuitive-tarot-card-reading-feb-15-77f6d1/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17620004",
+   "title": "BBOED Principals' Meeting",
+   "description": "This is a private meeting of the Bayonne Board of Education Principals.",
+   "start": "2027-02-16T09:15:00-05:00",
+   "end": "2027-02-16T11:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17620004",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/bboed-principals-meeting-feb-16-8a2ea0/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18282415",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "start": "2027-02-16T10:00:00-05:00",
+   "end": "2027-02-16T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18282415",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-16-fcb56b/"
   }
  ]
 }

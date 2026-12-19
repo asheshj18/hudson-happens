@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-18T20:02:44.048090-05:00",
+ "generated": "2026-12-19T10:17:26.984035-05:00",
  "sources": {
   "jersey_city_gov": 154,
-  "bayonne_library": 376,
+  "bayonne_library": 370,
   "hoboken_library": 97,
   "stevens": 55,
-  "jc_families": 0,
+  "jc_families": 4,
   "luma": 13,
   "ticketmaster": 12,
   "seatgeek": 20,
-  "eventbrite": 411,
+  "eventbrite": 359,
   "serpapi_google_events": 85
  },
  "events": [
   {
-   "id": "eventbrite:1992021494915",
-   "title": "Certificates in Construction Management Fall 2026",
-   "description": "Short certificates in Construction Management that are transferable to the 1-year certificate and A.A.S. program in Construction Management.",
-   "start": "2026-08-28T18:30:00-04:00",
-   "end": "2026-12-18T21:15:00-05:00",
+   "id": "JC Families:105809-1768561200-1798628400@jcfamilies.com",
+   "title": "Liberty Science Center\u2019s New Touch Tank and Climate Time Machine Virtual Reality Experience",
+   "description": "Liberty Science Center introduces two new interactive experiences\u2014the Izzo Family Touch Tank and the Climate Time Machine VR viewfinder\u2014as part of the reimagining of its longtime Our Hudson Home gallery. The Touch Tank features a 29-foot-long, 1,000-gallon, two-level riverscape habitat showcasing seven native Hudson River species, with hands-on encounters guided by trained STEM educators exploring how climate change impacts local marine life. The Climate Time Machine invites visitors to peer through a VR viewfinder overlooking the Hudson River and travel through time from the Ice Age to today ",
+   "start": "2026-01-16T11:00:00-05:00",
+   "end": "2026-12-30T11:00:00-05:00",
    "all_day": false,
-   "venue": "Hudson County Community College",
-   "address": "71 Sip Street, Jersey City, NJ 07306",
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
    "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/certificates-in-construction-management-fall-2026-registration-1992021494915",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F535967739%2F134852308328%2F1%2Foriginal.20230614-171015?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=1%2C195%2C5014%2C2507&s=206b178383a622ac9bcec94946664b5c",
-   "price": "$685+",
-   "source": "Eventbrite",
+   "url": "https://jcfamilies.com/event/liberty-science-centers-new-touch-tank-and-climate-time-machine-virtual-reality-experience-2/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
    "categories": [
-    "Tech & Business"
+    "Kids & Family"
    ],
    "free": false,
-   "path": "/events/certificates-in-construction-management-fall-2026-aug-28-e1f738/"
+   "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
   },
   {
    "id": "eventbrite:1998252814961",
@@ -55,6 +55,26 @@
    "path": "/events/welcome-to-computer-basics-fall-2026-oct-31-1d842d/"
   },
   {
+   "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
+   "title": "Autism 2026",
+   "description": "Autism Conference 2026 \u2013 The World Congress on Autism and Neurodevelopmental Disorders will take place on November 19\u201320, 2026, in London, UK, with virtual participation available. The conference brings together researchers, clinicians, psychologists, therapists, educators, healthcare professionals, and autism specialists to explore the latest developments in autism research, diagnosis, early intervention, neurobiology, behavioral approaches, inclusive education, sensory processing, co-occurring conditions, and lifelong support.\nUnder the theme \u201cAdvancing Research, Care, and Inclusion,\u201d Autism",
+   "start": "2026-11-20T08:00:00-05:00",
+   "end": "2027-11-20T18:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/autism-2026/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/autism-2026-nov-20-7a94b8/"
+  },
+  {
    "id": "eventbrite:2002891795276",
    "title": "Holiday Spirits at The Exchange",
    "description": "Celebrate the season with four festive cocktails available throughout December.",
@@ -73,130 +93,6 @@
    ],
    "free": true,
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
-   "id": "eventbrite:1406594535119",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594535119",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-18-556944/"
-  },
-  {
-   "id": "eventbrite:2004678351915",
-   "title": "Tally Ho DJ Casper\u2019s Birthday Bash",
-   "description": "Casper\u2019s birthday. Your excuse.",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Tally-Ho",
-   "address": "215 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/tally-ho-dj-caspers-birthday-bash-tickets-2004678351915",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197714244%2F234542736450%2F1%2Foriginal.20261110-202336?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=301256b50f8a74d7a6a01e45c3fa9d5f",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/tally-ho-dj-caspers-birthday-bash-dec-18-279651/"
-  },
-  {
-   "id": "eventbrite:1986557152921",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-18T19:00:00-05:00",
-   "end": "2026-12-18T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557152921",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-18-579f06/"
-  },
-  {
-   "id": "google:showtime20261218jerseycity",
-   "title": "Showtime",
-   "description": "",
-   "start": "2026-12-18T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVvMaplovSszchhMH4hIPSyOjn14V6SxXacuT9QARfUZpHlGPIf8atVFrLgagq037yFjTqvjma8jgZmVk",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/showtime-dec-18-9d75f0/"
-  },
-  {
-   "id": "google:danceparty20261218jerseycity",
-   "title": "Dance Party",
-   "description": "",
-   "start": "2026-12-18T23:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVvMaplovSszchhMH4hIPSyOjn14V6SxXacuT9QARfUZpHlGPIf8atVFrLgagq037yFjTqvjma8jgZmVk",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/dance-party-dec-18-1acd0f/"
-  },
-  {
-   "id": "eventbrite:2006676085189",
-   "title": "Storytime with Laura - Saturday",
-   "description": "Storytime with Laura Saturdays at 9am at Little City Books! $10",
-   "start": "2026-12-19T09:00:00-05:00",
-   "end": "2026-12-19T10:00:00-05:00",
-   "all_day": false,
-   "venue": "Little City Books",
-   "address": "100 Bloomfield Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/storytime-with-laura-saturday-tickets-2006676085189",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179694701%2F294282509964%2F1%2Foriginal.20260312-152844?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=68b976d406464fb8184a1a561dc2933b",
-   "price": "$13+",
-   "source": "Eventbrite",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/storytime-with-laura-saturday-dec-19-a6ab38/"
   },
   {
    "id": "google:saturdaymorningrunwithrunthesquarejc20261219jerseycity",
@@ -463,6 +359,26 @@
    ],
    "free": true,
    "path": "/events/buen-dia-bilingual-children-s-story-time-holiday-orname-dec-19-4f7596/"
+  },
+  {
+   "id": "luma:evt-N3NVdtqN5DEvxoE",
+   "title": "BYOC (Bring Your Own Camera) and Capture",
+   "description": "",
+   "start": "2026-12-19T13:00:00-05:00",
+   "end": "2026-12-19T16:00:00-05:00",
+   "all_day": false,
+   "venue": "86 Forrest St",
+   "address": "86 Forrest St, Jersey City, NJ 07304, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/erhxgca1",
+   "image": "https://images.lumacdn.com/uploads/dk/1e395bc6-8820-4db6-80bd-80eff2f1e7f2.jpg",
+   "price": "Paid",
+   "source": "Luma",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/byoc-bring-your-own-camera-and-capture-dec-19-9f0636/"
   },
   {
    "id": "eventbrite:1986452899095",
@@ -2902,6 +2818,26 @@
    ],
    "free": false,
    "path": "/events/dance-party-dec-26-334138/"
+  },
+  {
+   "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
+   "title": "The Power of Poison Exhibition at Liberty Science Center",
+   "description": "Whether as a defense against predators, a magical source of immortality, a lethal weapon, or a lifesaving medical treatment, the story of poison is full of surprising turns. \nThis premium exhibition organized by the American Museum of Natural History explores the many facets of poison\u2014its roles in nature, history, myth, health, and forensic science\u2014and shows the immense power of transformation that can be contained in a tiny drop. \nLifelike models and interactive exhibits illustrate how poisons show up in the natural world. The exhibition also features unique live presentations by the Science ",
+   "start": "2026-12-27T10:00:00-05:00",
+   "end": "2027-01-03T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/the-power-of-poison-exhibition-at-liberty-science-center/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": false,
+   "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
   },
   {
    "id": "eventbrite:1774166061449",
@@ -5406,6 +5342,26 @@
    "path": "/events/power-lunch-for-people-on-the-go-jan-7-ad851d/"
   },
   {
+   "id": "Bayonne Public Library:LibCal-17197-18302801",
+   "title": "Tech Thursdays: Ask Me Anything",
+   "description": "Want to learn about online shopping?  Have a burning tech question, but we haven\u2019t covered the issue in one of our tech classes yet?\n\n \n\nBayonne Public Library can help!  Most Thursdays in December from 2:30-3:30 PM in the Small Programming Room, we will be offering a Tech Thursday class with our Adult Services Librarian, Bill Fischer.  The following classes will be offered in December:\n\n \n\n\tDecember 10 - Online Shopping\n\tDecember 17 - Ask Me Anything\n\n \n\nFeel free to attend one - or all!  - of our Tech Thursdays classes!  During our Ask Me Anything class, you can ask any miscellaneous tech re",
+   "start": "2027-01-07T14:30:00-05:00",
+   "end": "2027-01-07T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18302801",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/tech-thursdays-ask-me-anything-jan-7-c4ef4d/"
+  },
+  {
    "id": "hoboken-library:18237108",
    "title": "After School Story Time",
    "description": "This story time will feature picture books, nursery rhymes, finger plays, and music.\u00a0Through reading, talking, and singing, Story Time helps your little one develop early literacy skills.\n\nOur weekly Story Times are a great place to meet other families and join our story time community. Attending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\u00a0\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -6083,6 +6039,28 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-9-21fd0d/"
+  },
+  {
+   "id": "eventbrite:2007070912127",
+   "title": "Jersey City Connects x Hot Gay Walk | LGBTQ+ Coffee & Walk",
+   "description": "Grab a cup and join us for a chill LGBTQ+ stroll where good vibes and great company meet.",
+   "start": "2027-01-10T10:00:00-05:00",
+   "end": "2027-01-10T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Roast'd Coffee - Jersey City",
+   "address": "10 River Drive South, Jersey City, NJ 07310",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-x-hot-gay-walk-lgbtq-coffee-walk-tickets-2007070912127",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199974287%2F3018376597838%2F1%2Foriginal.20261217-144720?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63bfbb27247c673bdac5a72397940e63",
+   "price": "$0+",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Food & Drink",
+    "Fitness & Wellness"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-x-hot-gay-walk-lgbtq-coffee-walk-jan-10-73665a/"
   },
   {
    "id": "luma:evt-F2qtrjWfSTBxMvr",
@@ -6894,6 +6872,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-14-27846f/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18302802",
+   "title": "Tech Thursdays: Ask Me Anything",
+   "description": "Want to learn about online shopping?  Have a burning tech question, but we haven\u2019t covered the issue in one of our tech classes yet?\n\n \n\nBayonne Public Library can help!  Most Thursdays in December from 2:30-3:30 PM in the Small Programming Room, we will be offering a Tech Thursday class with our Adult Services Librarian, Bill Fischer.  The following classes will be offered in December:\n\n \n\n\tDecember 10 - Online Shopping\n\tDecember 17 - Ask Me Anything\n\n \n\nFeel free to attend one - or all!  - of our Tech Thursdays classes!  During our Ask Me Anything class, you can ask any miscellaneous tech re",
+   "start": "2027-01-14T14:30:00-05:00",
+   "end": "2027-01-14T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18302802",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/tech-thursdays-ask-me-anything-jan-14-bf0dd3/"
   },
   {
    "id": "hoboken-library:18237109",
@@ -8135,6 +8133,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-21-88186a/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18302803",
+   "title": "Tech Thursdays: Ask Me Anything",
+   "description": "Want to learn about online shopping?  Have a burning tech question, but we haven\u2019t covered the issue in one of our tech classes yet?\n\n \n\nBayonne Public Library can help!  Most Thursdays in December from 2:30-3:30 PM in the Small Programming Room, we will be offering a Tech Thursday class with our Adult Services Librarian, Bill Fischer.  The following classes will be offered in December:\n\n \n\n\tDecember 10 - Online Shopping\n\tDecember 17 - Ask Me Anything\n\n \n\nFeel free to attend one - or all!  - of our Tech Thursdays classes!  During our Ask Me Anything class, you can ask any miscellaneous tech re",
+   "start": "2027-01-21T14:30:00-05:00",
+   "end": "2027-01-21T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18302803",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/tech-thursdays-ask-me-anything-jan-21-0b4e0a/"
   },
   {
    "id": "hoboken-library:18237110",
@@ -9394,6 +9412,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-28-d26f0d/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18302804",
+   "title": "Tech Thursdays: Ask Me Anything",
+   "description": "Want to learn about online shopping?  Have a burning tech question, but we haven\u2019t covered the issue in one of our tech classes yet?\n\n \n\nBayonne Public Library can help!  Most Thursdays in December from 2:30-3:30 PM in the Small Programming Room, we will be offering a Tech Thursday class with our Adult Services Librarian, Bill Fischer.  The following classes will be offered in December:\n\n \n\n\tDecember 10 - Online Shopping\n\tDecember 17 - Ask Me Anything\n\n \n\nFeel free to attend one - or all!  - of our Tech Thursdays classes!  During our Ask Me Anything class, you can ask any miscellaneous tech re",
+   "start": "2027-01-28T14:30:00-05:00",
+   "end": "2027-01-28T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18302804",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/tech-thursdays-ask-me-anything-jan-28-0c630b/"
   },
   {
    "id": "Stevens Institute:ZEjkw3mTScO1N2emEuvQ",
@@ -11325,6 +11363,46 @@
    ],
    "free": false,
    "path": "/events/taco-tuesdays-at-madd-hatter-feb-16-4c457f/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17068946",
+   "title": "Bayonne Public Schools Class Visit",
+   "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
+   "start": "2027-02-17T09:30:00-05:00",
+   "end": "2027-02-17T11:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17068946",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/bayonne-public-schools-class-visit-feb-17-98de96/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18282416",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "start": "2027-02-17T10:00:00-05:00",
+   "end": "2027-02-17T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18282416",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-17-c9f287/"
   }
  ]
 }

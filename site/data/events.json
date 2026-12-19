@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:17:26.984035-05:00",
+ "generated": "2026-12-19T14:27:18.006048-05:00",
  "sources": {
   "jersey_city_gov": 154,
   "bayonne_library": 370,
@@ -7,8 +7,8 @@
   "stevens": 55,
   "jc_families": 4,
   "luma": 13,
-  "ticketmaster": 12,
-  "seatgeek": 20,
+  "ticketmaster": 11,
+  "seatgeek": 19,
   "eventbrite": 359,
   "serpapi_google_events": 85
  },
@@ -32,27 +32,6 @@
    ],
    "free": false,
    "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
-  },
-  {
-   "id": "eventbrite:1998252814961",
-   "title": "Welcome to Computer Basics Fall 2026",
-   "description": "Are you a beginner when it comes to computers? Wouldn\u2019t you like to understand how they work so you can make better use of them?",
-   "start": "2026-10-31T10:00:00-04:00",
-   "end": "2026-12-19T13:00:00-05:00",
-   "all_day": false,
-   "venue": "Hudson County Community College",
-   "address": "161 Newkirk Street, Jersey City, NJ 07306",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/welcome-to-computer-basics-fall-2026-registration-1998252814961",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F405802369%2F134852308328%2F1%2Foriginal.20220309-171638?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C75%2C1200%2C600&s=61d7fae6343dd5d3c5947f2ae6e31f18",
-   "price": "$183+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Learning"
-   ],
-   "free": false,
-   "path": "/events/welcome-to-computer-basics-fall-2026-oct-31-1d842d/"
   },
   {
    "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
@@ -95,69 +74,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "google:saturdaymorningrunwithrunthesquarejc20261219jerseycity",
-   "title": "Saturday Morning Run with Run The Square JC",
-   "description": "",
-   "start": "2026-12-19T09:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Whealth Kitchen",
-   "address": "Whealth Kitchen, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/whealth-kitchen-615-pavonia-avenue-jersey-city-nj-07306-us/saturday-morning-run-with-run-the-square-jc/2628060157696387/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUZf41loeNCuZYiInJg4jHNGcf6C8bZPPi9wt3X12PGRj7tI2O9lzWEi6xya4qap0wtBTRh1wT_aiRO94",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Fitness & Wellness"
-   ],
-   "free": false,
-   "path": "/events/saturday-morning-run-with-run-the-square-jc-dec-19-85eb11/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17327870",
-   "title": "Music with Miss Julia (For 6 Months through 5 Years Old)",
-   "description": "Join us for Music with Miss Julia! This monthly early childhood education music class will be held on Wednesdays at 10 am in the Children\u2019s Room of the Bayonne Public Library.\n\nThe classes will meet on:\n\n\tOctober 10th\n\tNovember 21st\n\tDecember 9th\n\nThis class is for ages 6 months through 5 years old. Sessions will include drums, tambourines, shakers, ukuleles, bubbles, parachute play, dancing, singing, scarves, and instrument exploration. \n\nAdvanced registration is required for all sessions individually. Walk-ins will be accommodated if space permits. Since this event is for children, please on",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T10:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17327870",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/music-with-miss-julia-for-6-months-through-5-years-old-dec-19-6f1093/"
-  },
-  {
-   "id": "eventbrite:2005780581714",
-   "title": "Jersey City Connects | Coffee and Walk (Dec) | Friends Mixer",
-   "description": "Kick off your weekend with coffee, good vibes, and a chill walk to meet new friends and catch up!",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Roast'd Coffee - Jersey City",
-   "address": "10 River Drive South, Jersey City, NJ 07310",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-connects-coffee-and-walk-dec-friends-mixer-tickets-2005780581714",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199057467%2F3018376597838%2F1%2Foriginal.20261202-131330?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e94e4e61b41612d7d22be257255db816",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Food & Drink",
-    "Fitness & Wellness"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-connects-coffee-and-walk-dec-friends-mixer-dec-19-2f5953/"
-  },
-  {
    "id": "eventbrite:2002842052494",
    "title": "Hoboken SantaCon 2026",
    "description": "Hoboken SantaCon is here! Come dressed in your best Sexy Santa outfits, ugly sweaters, or elves costumes for the best Christmas bar crawl!",
@@ -178,128 +94,6 @@
    "path": "/events/hoboken-santacon-2026-dec-19-43a4ea/"
   },
   {
-   "id": "google:coffeeandwalkfriendsmixer20261219jerseycity",
-   "title": "Coffee and Walk | Friends Mixer",
-   "description": "",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Roast'd Coffee - Newport",
-   "address": "Roast'd Coffee - Newport, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/2005780581714?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHhXqbtRT64VZ-8PQxL1eMvH4e3tGT6gQUJRz5C4b07Oh2rjAiZjW4sM95KiQheI5-jl5y8iRtvc-AoKs",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Fitness & Wellness"
-   ],
-   "free": false,
-   "path": "/events/coffee-and-walk-friends-mixer-dec-19-a0ac94/"
-  },
-  {
-   "id": "google:hobokensantacon20261219hoboken",
-   "title": "Hoboken SantaCon",
-   "description": "",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Hoboken Terminal",
-   "address": "Hoboken Terminal, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2002842052494?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcREnUF0ZB77-2cTYm1booY_eNKU2x2BRZbuAiQ5ymPmAIHIjcORKTYYQDheDDwvGLrJu58rNHrMxy4owro",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/hoboken-santacon-dec-19-f1cc02/"
-  },
-  {
-   "id": "hoboken-library:17745369",
-   "title": "Spanish Conversation Caf\u00e9",
-   "description": "Did you learn Spanish but need to practice your conversation skills? Our new Spanish Conversation Caf\u00e9 is geared toward adults who have a Spanish vocabulary but need help putting it into conversation! We will meet once a month.\n\nThis is\u00a0not a Spanish class for beginners.\n\nLight refreshments will be served.",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": "2026-12-19T12:30:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17745369",
-   "image": null,
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Community",
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/spanish-conversation-cafe-dec-19-31c7c6/"
-  },
-  {
-   "id": "ticketmaster:vv1AeZkfIGkdkFDVz",
-   "title": "Nimbus Dance in Jersey Nutcracker",
-   "description": "Door time: 10:00AM Show time: 11:00AM",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Loew's Jersey Theatre",
-   "address": "54 Journal Square Plaza",
-   "city": "Jersey City",
-   "url": "https://www.ticketmaster.com/nimbus-dance-in-jersey-nutcracker-jersey-city-new-jersey-12-19-2026/event/02006528C623BD38",
-   "image": "https://s1.ticketm.net/dam/e/8d8/5d4cab57-9f06-4661-bab7-6ad5e44b08d8_SOURCE",
-   "price": "Paid",
-   "source": "Ticketmaster",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/nimbus-dance-in-jersey-nutcracker-dec-19-c29b4c/"
-  },
-  {
-   "id": "seatgeek:18612880",
-   "title": "Jersey Nutcracker - Jersey City",
-   "description": "",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Loew's Jersey Theatre",
-   "address": "54 Journal Square Plaza",
-   "city": "Jersey City",
-   "url": "https://seatgeek.com/jersey-nutcracker-tickets/dance/2026-12-19-11-am/18612880",
-   "image": null,
-   "price": "Paid",
-   "source": "SeatGeek",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/jersey-nutcracker-jersey-city-dec-19-0889f9/"
-  },
-  {
-   "id": "google:luckyduckpuppets20261219jerseycity",
-   "title": "Lucky Duck Puppets",
-   "description": "",
-   "start": "2026-12-19T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Jersey City Free Public Library",
-   "address": "Jersey City Free Public Library, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.instagram.com/luckyduckpuppets/",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTgcvNGsqQXAzh8kc4lacyHxCUaCYKXTT6GJUHKMWYIdUy7H_T0CtXhpyRoyC4T_z8MzVdam4SzqursToI",
-   "price": null,
-   "source": "instagram.com",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/lucky-duck-puppets-dec-19-e47406/"
-  },
-  {
    "id": "eventbrite:1988118405670",
    "title": "Jersey City SantaCon Bar Crawl 2026",
    "description": "Join the Jersey City SantaCon Bar Crawl 2026 with all your friends! Bar hop through the best bars in Jersey City on our Santa Pub Crawl.",
@@ -318,47 +112,6 @@
    ],
    "free": false,
    "path": "/events/jersey-city-santacon-bar-crawl-2026-dec-19-b0f1ea/"
-  },
-  {
-   "id": "google:leadclimbingclass20261219hoboken",
-   "title": "Lead Climbing Class",
-   "description": "",
-   "start": "2026-12-19T12:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Gravity Vault Hoboken, NJ",
-   "address": "The Gravity Vault Hoboken, NJ, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.facebook.com/TheGravityVaultHoboken/posts/if-you-have-never-led-before-or-its-been-a-while-since-you-have-this-class-is-fo/1841568617481631/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSxmPWETO_caoLi8V6kdXBPZAQ7lSAoMPpvOgzbeoS5J-BhY-Lrkn8wVrjK3AILDvwYlgh_QFZXdMpcoj0",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Learning"
-   ],
-   "free": false,
-   "path": "/events/lead-climbing-class-dec-19-623bb0/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17797089",
-   "title": "\u00a1Buen D\u00eda! Bilingual Children's Story Time & Holiday Ornament Painting",
-   "description": "Celebrate Puerto Rican stories and holiday traditions at \u00a1Buen D\u00eda! Bilingual Children's Story Time, presented by the Boricua Community Building Center in partnership with Bayonne Public Library and Nuyorican Books!\n\nJoin Puerto Rican children's author Samantha J. Garcia-Sherpa, founder of Nuyorican Books, for an engaging bilingual reading featuring \u201cI Am Boricua\u201d, \u201cABCs for Baby Boricuas\u201d, and \u201cABCs for Baby Boricuas: Pueblos\u201d. Families will discover stories celebrating Puerto Rican identity, language, and heritage.\n\nFollowing story time, children will enjoy painting free wooden holiday ornam",
-   "start": "2026-12-19T12:30:00-05:00",
-   "end": "2026-12-19T14:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17797089",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/buen-dia-bilingual-children-s-story-time-holiday-orname-dec-19-4f7596/"
   },
   {
    "id": "luma:evt-N3NVdtqN5DEvxoE",
@@ -482,6 +235,46 @@
    ],
    "free": false,
    "path": "/events/cre8sart-canvas-stocking-painting-party-hoboken-dec-19-214f44/"
+  },
+  {
+   "id": "ticketmaster:vv1AeZkfIGkdkalge",
+   "title": "Nimbus Dance in Jersey Nutcracker",
+   "description": "Door time: Show time: All set times and opening acts are subject to change without notice.",
+   "start": "2026-12-19T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Loew's Jersey Theatre",
+   "address": "54 Journal Square Plaza",
+   "city": "Jersey City",
+   "url": "https://www.ticketmaster.com/nimbus-dance-in-jersey-nutcracker-jersey-city-new-jersey-12-19-2026/event/02006528C626BD42",
+   "image": "https://s1.ticketm.net/dam/e/493/bbf67a17-0766-4367-b80a-f37d16cb4493_SOURCE",
+   "price": "Paid",
+   "source": "Ticketmaster",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": false,
+   "path": "/events/nimbus-dance-in-jersey-nutcracker-dec-19-32f903/"
+  },
+  {
+   "id": "seatgeek:18612881",
+   "title": "Jersey Nutcracker - Jersey City",
+   "description": "",
+   "start": "2026-12-19T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Loew's Jersey Theatre",
+   "address": "54 Journal Square Plaza",
+   "city": "Jersey City",
+   "url": "https://seatgeek.com/jersey-nutcracker-tickets/dance/2026-12-19-4-pm/18612881",
+   "image": null,
+   "price": "Paid",
+   "source": "SeatGeek",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/jersey-nutcracker-jersey-city-dec-19-9c598f/"
   },
   {
    "id": "eventbrite:2004981117495",
@@ -11403,6 +11196,26 @@
    ],
    "free": true,
    "path": "/events/esl-class-feb-17-c9f287/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18300289",
+   "title": "Homeschool Lunch and Learn",
+   "description": "Join us at the Bayonne Public Library for an opportunity to meet other families who home school their children. This monthly event will be on Wednesdays from 2-3 pm in the Small Programming Room on the following dates:\n\n\tJanuary 20th\n\tFebruary 17th\n\tMarch 10th\n\tApril 14th\n\tMay 12th\n\nAdvanced registration is recommended but not required. Walk-ins will be accommodated if space permits. Bring a packed lunch and spend time learning together!\n\nA representative from ENJOY Homeschool New Jersey will be available to answer questions and provide information about homeschooling for attendees.",
+   "start": "2027-02-17T14:00:00-05:00",
+   "end": "2027-02-17T15:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18300289",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/homeschool-lunch-and-learn-feb-17-6f94fb/"
   }
  ]
 }

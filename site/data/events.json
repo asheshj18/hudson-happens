@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-20T19:54:21.069841-05:00",
+ "generated": "2026-12-21T14:39:19.693102-05:00",
  "sources": {
-  "jersey_city_gov": 154,
-  "bayonne_library": 362,
-  "hoboken_library": 95,
+  "jersey_city_gov": 153,
+  "bayonne_library": 361,
+  "hoboken_library": 107,
   "stevens": 59,
-  "jc_families": 4,
+  "jc_families": 0,
   "luma": 11,
   "ticketmaster": 10,
   "seatgeek": 19,
@@ -13,46 +13,6 @@
   "serpapi_google_events": 83
  },
  "events": [
-  {
-   "id": "JC Families:105809-1768561200-1798628400@jcfamilies.com",
-   "title": "Liberty Science Center\u2019s New Touch Tank and Climate Time Machine Virtual Reality Experience",
-   "description": "Liberty Science Center introduces two new interactive experiences\u2014the Izzo Family Touch Tank and the Climate Time Machine VR viewfinder\u2014as part of the reimagining of its longtime Our Hudson Home gallery. The Touch Tank features a 29-foot-long, 1,000-gallon, two-level riverscape habitat showcasing seven native Hudson River species, with hands-on encounters guided by trained STEM educators exploring how climate change impacts local marine life. The Climate Time Machine invites visitors to peer through a VR viewfinder overlooking the Hudson River and travel through time from the Ice Age to today ",
-   "start": "2026-01-16T11:00:00-05:00",
-   "end": "2026-12-30T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "city": "Jersey City",
-   "url": "https://jcfamilies.com/event/liberty-science-centers-new-touch-tank-and-climate-time-machine-virtual-reality-experience-2/",
-   "image": null,
-   "price": null,
-   "source": "JC Families",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
-  },
-  {
-   "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
-   "title": "Autism 2026",
-   "description": "Autism Conference 2026 \u2013 The World Congress on Autism and Neurodevelopmental Disorders will take place on November 19\u201320, 2026, in London, UK, with virtual participation available. The conference brings together researchers, clinicians, psychologists, therapists, educators, healthcare professionals, and autism specialists to explore the latest developments in autism research, diagnosis, early intervention, neurobiology, behavioral approaches, inclusive education, sensory processing, co-occurring conditions, and lifelong support.\nUnder the theme \u201cAdvancing Research, Care, and Inclusion,\u201d Autism",
-   "start": "2026-11-20T08:00:00-05:00",
-   "end": "2027-11-20T18:00:00-05:00",
-   "all_day": false,
-   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "city": "Jersey City",
-   "url": "https://jcfamilies.com/event/autism-2026/",
-   "image": null,
-   "price": null,
-   "source": "JC Families",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/autism-2026-nov-20-7a94b8/"
-  },
   {
    "id": "eventbrite:2002891795276",
    "title": "Holiday Spirits at The Exchange",
@@ -72,227 +32,6 @@
    ],
    "free": true,
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
-   "id": "eventbrite:1774166051419",
-   "title": "Breakfast with the Bros | Jersey City",
-   "description": "Need a circle of good men in your life? Meet some new bros over  breakfast or coffee!",
-   "start": "2026-12-20T10:00:00-05:00",
-   "end": "2026-12-21T00:00:00-05:00",
-   "all_day": false,
-   "venue": "Cafe of the Day",
-   "address": "Jersey City, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/breakfast-with-the-bros-jersey-city-tickets-1774166051419",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1144984503%2F2665070848231%2F1%2Foriginal.20251005-144948?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c94c02f2e5d09354cbd0bf31e546b8ea",
-   "price": "$23+",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/breakfast-with-the-bros-jersey-city-dec-20-bf59a2/"
-  },
-  {
-   "id": "eventbrite:1984582761463",
-   "title": "Sunday Supper at The Exchange",
-   "description": "Unwind Sundays at The Exchange with a $45 Pasta Prix Fixe\u2014your choice of salad, pasta entr\u00e9e, and dessert from 4\u201311 PM.",
-   "start": "2026-12-20T16:00:00-05:00",
-   "end": "2026-12-20T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/sunday-supper-at-the-exchange-tickets-1984582761463",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179152613%2F2894508074541%2F1%2Foriginal.20260305-214350?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d169dc00386743c7970596216cc3422b",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/sunday-supper-at-the-exchange-dec-20-432490/"
-  },
-  {
-   "id": "eventbrite:1999108338856",
-   "title": "Live Music: Irish Music Session Every Sunday at The Hutton",
-   "description": "Come join us at The Hutton for a lively Irish session every Sunday!",
-   "start": "2026-12-20T17:00:00-05:00",
-   "end": "2026-12-20T20:00:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/live-music-irish-music-session-every-sunday-at-the-hutton-tickets-1999108338856",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1039750163%2F196151990297%2F1%2Foriginal.20250527-152612?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.895833333333&fp-y=0.475247524752&s=d4846f37b74a72b5237fcf3a8e5a7891",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/live-music-irish-music-session-every-sunday-at-the-hutt-dec-20-97663a/"
-  },
-  {
-   "id": "eventbrite:1986557154927",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-20T19:00:00-05:00",
-   "end": "2026-12-20T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557154927",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-20-119ebe/"
-  },
-  {
-   "id": "google:jazzjamsessionwithdrummerwinardharper20261220jerseycity",
-   "title": "Jazz Jam session with drummer Winard Harper",
-   "description": "",
-   "start": "2026-12-20T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Moore's Place",
-   "address": "Moore's Place, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/moores-lounge-189-monticello-ave-jersey-city-nj-07304-us/jazz-jam-session-with-drummer-winard-harper-every-sun-eve-no-cover/1078870048540099/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-VK_7ObeL2QKZ96P_EKcIGArtokBx1YuuJloyGK4PZjqap-F5KhR621d5oFFiGYNBQBfP1cFCrS6zd78",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/jazz-jam-session-with-drummer-winard-harper-dec-20-da5ddb/"
-  },
-  {
-   "id": "google:sundaynightfever20261220jerseycity",
-   "title": "Sunday Night Fever",
-   "description": "",
-   "start": "2026-12-20T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThi5frVfi7V_Kai16XTx7-tzIEPKT4YswTS_OiKAS-tDkSDt_B-HPdiqeaSucqeoJIoVUQXZPTkBZJr3Y",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/sunday-night-fever-dec-20-55b69c/"
-  },
-  {
-   "id": "google:thelilsportclass1525yearsold20261221hoboken",
-   "title": "The Lil' Sport Class (1.5 - 2.5 years old)",
-   "description": "",
-   "start": "2026-12-21T09:15:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Inner Athlete Hoboken",
-   "address": "The Inner Athlete Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.facebook.com/TheInnerathletenj/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb54jtR5YWjgKn3JhgYjnBJj1FZhY3Hr_1CMLcU1ZUgsE2RjCQKdQRGm4iYXBsMce6lFVJkgonCQl8mqU",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Learning",
-    "Sports"
-   ],
-   "free": false,
-   "path": "/events/the-lil-sport-class-1-5-2-5-years-old-dec-21-4c554d/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17701594",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-21T10:00:00-05:00",
-   "end": "2026-12-21T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Classroom A, Classroom B, Classrooms C&D",
-   "address": "Classroom A, Classroom B, Classrooms C&D",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17701594",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-21-1827d0/"
-  },
-  {
-   "id": "google:lapsitprogramages1824months20261221bayonne",
-   "title": "Lapsit Program (Ages 18-24 Months)",
-   "description": "",
-   "start": "2026-12-21T10:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Bayonne Public Library, Bayonne, NJ",
-   "city": "Bayonne",
-   "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b287898e85e6e68abf1c0fb/images/m6-8Cmfs-SisbrfzbJ8o4tuEWYflBMGEKvDKDwzql3c.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/lapsit-program-ages-18-24-months-dec-21-8880d3/"
-  },
-  {
-   "id": "google:lapsitprogram20261221bayonne",
-   "title": "Lapsit Program",
-   "description": "",
-   "start": "2026-12-21T11:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Bayonne Public Library, Bayonne, NJ",
-   "city": "Bayonne",
-   "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b287898e85e6e68abf1c0fb/images/UkwKnTepB7VjksmTmXUhrKff1BS8VBLSgKoiidnWOS8.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/lapsit-program-dec-21-59183f/"
-  },
-  {
-   "id": "eventbrite:1986851355890",
-   "title": "Power Lunch for People on the Go",
-   "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
-   "start": "2026-12-21T11:30:00-05:00",
-   "end": "2026-12-21T14:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/power-lunch-for-people-on-the-go-tickets-1986851355890",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1156281893%2F2894508074541%2F1%2Foriginal.20251017-214945?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5651cd982fe95080b9883bc88a1eed42",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/power-lunch-for-people-on-the-go-dec-21-20b604/"
   },
   {
    "id": "hoboken-library:17891914",
@@ -436,27 +175,6 @@
    ],
    "free": true,
    "path": "/events/shade-tree-committee-dec-21-cd925b/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15911703",
-   "title": "Intuitive Tarot Card Reading",
-   "description": "Join us at the Bayonne Public Library for intuitive tarot card reading classes for beginners!\n\nUnlock the power of tarot in this beginner friendly class with Bayonne tarot card reader, @tarot2thepeople! You\u2019ll learn how to interpret the imagery and symbolism of the cards to spark your intuitive insights in order to start reading for yourself and others. \n\nThis class will meet on the following Mondays at 7 pm:\n\n\tJanuary 12th & 26th\n\tFebruary 9th & 23rd\n\tMarch 9th & 23rd\n\tApril 6th & 27th\n\tMay 4th & 18th\n\tJune 8th & 22nd\n\tJuly 13th & 20th\n\tAugust 10th & 24th\n\tSeptember 14th & 21st\n\tOctober 5th &",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T20:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15911703",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/intuitive-tarot-card-reading-dec-21-567f9b/"
   },
   {
    "id": "eventbrite:1999108738050",
@@ -805,27 +523,6 @@
    "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-dec-22-e7902a/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18138361",
-   "title": "Bayonne Youth Center -Coco and Crafts with Santa",
-   "description": "The Bayonne Youth Center is hosting Coco & Crafts with Santa! Stop by and take a picture with Santa. We hope to see you there!",
-   "start": "2026-12-22T15:00:00-05:00",
-   "end": "2026-12-22T20:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18138361",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/bayonne-youth-center-coco-and-crafts-with-santa-dec-22-08b2ad/"
-  },
-  {
    "id": "hoboken-library:17578766",
    "title": "Tech Time",
    "description": "In collaboration with Konnekt Global's Konnekting Generations program, we are offering free technology classes at the Grand Street Branch Library. This 6-week series will focus on smartphones, led by a team of Hoboken High School student volunteers!\n\nOctober 13: Email basics\nOctober 27: AI awareness & how to use it\nNovember 10: Online safety & scam protection (with Project Senior Care)\nNovember 24: Video calling (Zoom, FaceTime, Google Meet)\nDecember 8: Online shopping & banking safely\nDecember 22: Organizing & backing up photos to the cloud\n\nYou do not need to register for all classes. You ma",
@@ -906,6 +603,27 @@
    ],
    "free": true,
    "path": "/events/community-meeting-with-mayor-james-solomon-dec-22-415dd9/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18138361",
+   "title": "Bayonne Youth Center -Coco and Crafts with Santa",
+   "description": "The Bayonne Youth Center is hosting Coco & Crafts with Santa! Stop by and take a picture with Santa. We hope to see you there!",
+   "start": "2026-12-22T17:30:00-05:00",
+   "end": "2026-12-22T19:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18138361",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Arts & Culture"
+   ],
+   "free": true,
+   "path": "/events/bayonne-youth-center-coco-and-crafts-with-santa-dec-22-08b2ad/"
   },
   {
    "id": "google:wintercommunitygamenight20261222hoboken",
@@ -2208,26 +1926,6 @@
    "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-26-aa1e7d/"
   },
   {
-   "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
-   "title": "The Power of Poison Exhibition at Liberty Science Center",
-   "description": "Whether as a defense against predators, a magical source of immortality, a lethal weapon, or a lifesaving medical treatment, the story of poison is full of surprising turns. \nThis premium exhibition organized by the American Museum of Natural History explores the many facets of poison\u2014its roles in nature, history, myth, health, and forensic science\u2014and shows the immense power of transformation that can be contained in a tiny drop. \nLifelike models and interactive exhibits illustrate how poisons show up in the natural world. The exhibition also features unique live presentations by the Science ",
-   "start": "2026-12-27T10:00:00-05:00",
-   "end": "2027-01-03T17:00:00-05:00",
-   "all_day": false,
-   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "city": "Jersey City",
-   "url": "https://jcfamilies.com/event/the-power-of-poison-exhibition-at-liberty-science-center/",
-   "image": null,
-   "price": null,
-   "source": "JC Families",
-   "categories": [
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
-  },
-  {
    "id": "eventbrite:1774166061449",
    "title": "Breakfast with the Bros | Jersey City",
    "description": "Need a circle of good men in your life? Meet some new bros over  breakfast or coffee!",
@@ -2489,27 +2187,6 @@
    "path": "/events/book-a-librarian-dec-28-894eee/"
   },
   {
-   "id": "hoboken-library:17979911",
-   "title": "Tween-Led Chess Club",
-   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
-   "start": "2026-12-28T15:30:00-05:00",
-   "end": "2026-12-28T17:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17979911",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Colorful_Illustrative_Chess_Game_Night_Invitation.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Sports"
-   ],
-   "free": true,
-   "path": "/events/tween-led-chess-club-dec-28-96766f/"
-  },
-  {
    "id": "hoboken-library:17745390",
    "title": "Maker Monday",
    "description": "Meet us for a weekly kid's craft program! Perfect for young artists and their caregivers who are eager to learn and create in a friendly, supportive environment.\n\nOur rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nAll materials will be provided, and no prior experience is necessary. We look forward to crafting with you!\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -2529,6 +2206,27 @@
    ],
    "free": true,
    "path": "/events/maker-monday-dec-28-aba522/"
+  },
+  {
+   "id": "hoboken-library:17979911",
+   "title": "Tween-Led Chess Club",
+   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
+   "start": "2026-12-28T15:30:00-05:00",
+   "end": "2026-12-28T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/17979911",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Colorful_Illustrative_Chess_Game_Night_Invitation.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Sports"
+   ],
+   "free": true,
+   "path": "/events/tween-led-chess-club-dec-28-96766f/"
   },
   {
    "id": "eventbrite:1987134064479",
@@ -2976,6 +2674,26 @@
    "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-29-a9d8a9/"
   },
   {
+   "id": "hoboken-library:17979587",
+   "title": "Toddler Story Time",
+   "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
+   "start": "2026-12-30T10:30:00-05:00",
+   "end": "2026-12-30T11:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/17979587",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Toddler_Story_Time.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/toddler-story-time-dec-30-70189a/"
+  },
+  {
    "id": "hoboken-library:18054244",
    "title": "Art with Liz: Lecture and Workshop",
    "description": "\u200b*Special Note: Art with Liz will be held at a new location while the library is under construction. Classes will be held at Hoboken Library's Grand Street branch, located at 124 Grand Street, on the second floor, in the Health Department's program room.\n\nPlease follow the way finding signs once you enter the building. If you cannot make it in person, you can register to receive a zoom link so you can join remotely and or watch us on YouTube either on the same day or view the class video at your leisure.\n\nFor December, during the season of \u201cgifting and giving\u201d, Liz Ndoye is going to invite stu",
@@ -2996,26 +2714,6 @@
    ],
    "free": true,
    "path": "/events/art-with-liz-lecture-and-workshop-dec-30-326b0a/"
-  },
-  {
-   "id": "hoboken-library:17979587",
-   "title": "Toddler Story Time",
-   "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
-   "start": "2026-12-30T10:30:00-05:00",
-   "end": "2026-12-30T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17979587",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Toddler_Story_Time.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/toddler-story-time-dec-30-70189a/"
   },
   {
    "id": "eventbrite:1986851362911",
@@ -4340,6 +4038,26 @@
    "path": "/events/baby-story-time-jan-4-aae855/"
   },
   {
+   "id": "hoboken-library:18259463",
+   "title": "Social Work Drop In-Hours with the City of Hoboken",
+   "description": "The Social Work Department will assist you housing referrals, renewing or obtaining your state ID,  connections to community resources, unemployment insurance applications and more.",
+   "start": "2027-01-04T12:00:00-05:00",
+   "end": "2027-01-04T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259463",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Social_Work_Drop_In_Grand_Street_Communico_Square.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-with-the-city-of-hoboken-jan-4-050fe8/"
+  },
+  {
    "id": "hoboken-library:18236919",
    "title": "Maker Monday",
    "description": "Meet us for a weekly kid's craft program! Perfect for young artists and their caregivers who are eager to learn and create in a friendly, supportive environment.\n\nOur rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nAll materials will be provided, and no prior experience is necessary. We look forward to crafting with you!\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -4483,6 +4201,26 @@
    ],
    "free": true,
    "path": "/events/tai-chi-workshop-jan-5-f2f400/"
+  },
+  {
+   "id": "hoboken-library:18259510",
+   "title": "Social Worker Drop-In Hours at Fox Hill Gardens",
+   "description": "We can help you with:\n\nReferrals to community resources such as Mental Health Support, Transportation, Meals-on-Wheels, Medical Care and more!\n\nBenefits Assistance\n\nJob Applications",
+   "start": "2027-01-05T13:30:00-05:00",
+   "end": "2027-01-05T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Fox Hill Gardens",
+   "address": "311 13th Street\n\nHoboken, NJ 07030\n\nCommunity Room",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259510",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Fox_Hill_Gardens_Communico_Square_2.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-jan-5-16e6f3/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18159132",
@@ -4861,7 +4599,7 @@
    "address": "205 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/general-knowledge-trivia-at-black-bear-tickets-2007320060336",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1080038183%2F2124635856523%2F1%2Foriginal.20250723-212702?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=5e-05&fp-y=5e-05&s=5e30567978a543c8ae14f5ac33641a23",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200222690%2F2124635856523%2F1%2Foriginal.20261221-184456?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.484&fp-y=0.5&s=b622bb1ed824c1598e97f140d9c0a414",
    "price": "Free",
    "source": "Eventbrite",
    "categories": [
@@ -4951,6 +4689,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-7-ad851d/"
+  },
+  {
+   "id": "hoboken-library:18259533",
+   "title": "Social Work Drop-In Hours at Grand",
+   "description": "Drop-in referrals, benefits application assistance, and social service assistance are now available on Thursdays from 12:00-2:00 PM at the Grand Street Branch.\n\nWe can help you with:\n\nReferrals to Community Resources including:\n\nHome Health Care/Older Adult Services\n\nAffordable Housing and Career Resources\n\nMental Health Support\n\nTransportation\n\nHead Start & Early Childhood Programs\n\nBenefits Applications including:\u00a0\n\nTemporary Disability Insurance\n\nPaid Family Leave Insurance\n\nUnemployment Insurance\n\nAnd more!\n\nQuestions? Email socialwork@hobokenlibrary.org",
+   "start": "2027-01-07T12:00:00-05:00",
+   "end": "2027-01-07T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259533",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Grand_Street_Drop_In_Hours_2026-_Final.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-at-grand-jan-7-c9e7e6/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18302801",
@@ -5754,6 +5512,26 @@
    "path": "/events/baby-story-time-jan-11-03115e/"
   },
   {
+   "id": "hoboken-library:18259464",
+   "title": "Social Work Drop In-Hours with the City of Hoboken",
+   "description": "The Social Work Department will assist you housing referrals, renewing or obtaining your state ID,  connections to community resources, unemployment insurance applications and more.",
+   "start": "2027-01-11T12:00:00-05:00",
+   "end": "2027-01-11T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259464",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Social_Work_Drop_In_Grand_Street_Communico_Square.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-with-the-city-of-hoboken-jan-11-a67c75/"
+  },
+  {
    "id": "hoboken-library:18236920",
    "title": "Maker Monday",
    "description": "Meet us for a weekly kid's craft program! Perfect for young artists and their caregivers who are eager to learn and create in a friendly, supportive environment.\n\nOur rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nAll materials will be provided, and no prior experience is necessary. We look forward to crafting with you!\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -5957,6 +5735,26 @@
    ],
    "free": true,
    "path": "/events/tai-chi-workshop-jan-12-d39e73/"
+  },
+  {
+   "id": "hoboken-library:18259511",
+   "title": "Social Worker Drop-In Hours at Fox Hill Gardens",
+   "description": "We can help you with:\n\nReferrals to community resources such as Mental Health Support, Transportation, Meals-on-Wheels, Medical Care and more!\n\nBenefits Assistance\n\nJob Applications",
+   "start": "2027-01-12T13:30:00-05:00",
+   "end": "2027-01-12T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Fox Hill Gardens",
+   "address": "311 13th Street\n\nHoboken, NJ 07030\n\nCommunity Room",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259511",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Fox_Hill_Gardens_Communico_Square_2.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-jan-12-2b7758/"
   },
   {
    "id": "hoboken-library:18250347",
@@ -6444,6 +6242,28 @@
    "path": "/events/merrimack-warriors-at-saint-peter-s-peacocks-mens-baske-jan-13-5ce298/"
   },
   {
+   "id": "eventbrite:2007625633313",
+   "title": "Hunger Games Movie Trivia at Black Bear!",
+   "description": "Come show what you know at Hunger Games Movie Trivia!",
+   "start": "2027-01-13T19:30:00-05:00",
+   "end": "2027-01-13T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Black Bear Hoboken Bar & Grill",
+   "address": "205 Washington Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/hunger-games-movie-trivia-at-black-bear-tickets-2007625633313",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200222891%2F2124635856523%2F1%2Foriginal.20261221-184748?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.473&fp-y=0.522&s=62c8bb8b72b86749dcdde08fd775890e",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Arts & Culture",
+    "Nightlife"
+   ],
+   "free": true,
+   "path": "/events/hunger-games-movie-trivia-at-black-bear-jan-13-f17773/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-17068940",
    "title": "Bayonne Public Schools Class Visit",
    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
@@ -6503,6 +6323,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-14-27846f/"
+  },
+  {
+   "id": "hoboken-library:18259534",
+   "title": "Social Work Drop-In Hours at Grand",
+   "description": "Drop-in referrals, benefits application assistance, and social service assistance are now available on Thursdays from 12:00-2:00 PM at the Grand Street Branch.\n\nWe can help you with:\n\nReferrals to Community Resources including:\n\nHome Health Care/Older Adult Services\n\nAffordable Housing and Career Resources\n\nMental Health Support\n\nTransportation\n\nHead Start & Early Childhood Programs\n\nBenefits Applications including:\u00a0\n\nTemporary Disability Insurance\n\nPaid Family Leave Insurance\n\nUnemployment Insurance\n\nAnd more!\n\nQuestions? Email socialwork@hobokenlibrary.org",
+   "start": "2027-01-14T12:00:00-05:00",
+   "end": "2027-01-14T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259534",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Grand_Street_Drop_In_Hours_2026-_Final.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-at-grand-jan-14-6ad291/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18302802",
@@ -6623,6 +6463,26 @@
    ],
    "free": false,
    "path": "/events/mahj-at-mojo-jan-14-4df93f/"
+  },
+  {
+   "id": "eventbrite:2007083652233",
+   "title": "Jersey City Connects | 2027 Vision Board Night",
+   "description": "A creative workshop to set intentions, visualize your 2027 goals, and connect with others.",
+   "start": "2027-01-14T18:45:00-05:00",
+   "end": "2027-01-14T21:15:00-05:00",
+   "all_day": false,
+   "venue": "Studio",
+   "address": "159 Morgan St, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-2027-vision-board-night-tickets-2007083652233",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199975745%2F3018376597838%2F1%2Foriginal.20261217-151106?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=afb587da0e39f3e4b87dfab035efc69f",
+   "price": "$42+",
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-2027-vision-board-night-jan-14-17c3b5/"
   },
   {
    "id": "eventbrite:1406594645449",
@@ -7321,6 +7181,26 @@
    "path": "/events/tai-chi-workshop-jan-19-09cf36/"
   },
   {
+   "id": "hoboken-library:18259512",
+   "title": "Social Worker Drop-In Hours at Fox Hill Gardens",
+   "description": "We can help you with:\n\nReferrals to community resources such as Mental Health Support, Transportation, Meals-on-Wheels, Medical Care and more!\n\nBenefits Assistance\n\nJob Applications",
+   "start": "2027-01-19T13:30:00-05:00",
+   "end": "2027-01-19T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Fox Hill Gardens",
+   "address": "311 13th Street\n\nHoboken, NJ 07030\n\nCommunity Room",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259512",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Fox_Hill_Gardens_Communico_Square_2.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-jan-19-7a27dd/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-18159133",
    "title": "Tween Dungeons & Dragons",
    "description": "Watched Stranger Things and want to try some Dungeons & Dragons? Looking for a good after school activity? Used to play but can\u2019t find enough friends for a campaign? Want to make some fun new friends?\n\nThen join us at the Bayonne Public Library for Dungeons & Dragons! What\u2019s that? Dungeons & Dragons (D&D) is a fantasy tabletop role-playing game where the players form an adventuring party who explore fantasy worlds together as they embark on epic quests and level up in experience. \n\nThis every-other-Tuesday gaming session is run by a professional Dungeon Master on the following dates:\n\n\tJanuary",
@@ -7674,7 +7554,7 @@
    "address": "205 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/general-knowledge-trivia-at-black-bear-tickets-2007320567854",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1080038183%2F2124635856523%2F1%2Foriginal.20250723-212702?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=5e-05&fp-y=5e-05&s=5e30567978a543c8ae14f5ac33641a23",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200222732%2F2124635856523%2F1%2Foriginal.20261221-184537?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.499&fp-y=0.526&s=32377e52bee34c02a47bb130cbfd98c9",
    "price": "Free",
    "source": "Eventbrite",
    "categories": [
@@ -7784,6 +7664,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-21-88186a/"
+  },
+  {
+   "id": "hoboken-library:18259535",
+   "title": "Social Work Drop-In Hours at Grand",
+   "description": "Drop-in referrals, benefits application assistance, and social service assistance are now available on Thursdays from 12:00-2:00 PM at the Grand Street Branch.\n\nWe can help you with:\n\nReferrals to Community Resources including:\n\nHome Health Care/Older Adult Services\n\nAffordable Housing and Career Resources\n\nMental Health Support\n\nTransportation\n\nHead Start & Early Childhood Programs\n\nBenefits Applications including:\u00a0\n\nTemporary Disability Insurance\n\nPaid Family Leave Insurance\n\nUnemployment Insurance\n\nAnd more!\n\nQuestions? Email socialwork@hobokenlibrary.org",
+   "start": "2027-01-21T12:00:00-05:00",
+   "end": "2027-01-21T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259535",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Grand_Street_Drop_In_Hours_2026-_Final.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-at-grand-jan-21-e78ab7/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18302803",
@@ -8194,6 +8094,26 @@
    "path": "/events/stevens-swimming-vs-ursinus-jan-23-ec0602/"
   },
   {
+   "id": "eventbrite:2006926237401",
+   "title": "WFMU's  Monty Hall   CD Sale",
+   "description": "Happy New Year! The  Monty Hall CD  Sale is back!  Tickets only available at the Door.",
+   "start": "2027-01-23T11:00:00-05:00",
+   "end": "2027-01-23T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Monty Hall",
+   "address": "43 Montgomery Street, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/wfmus-monty-hall-cd-sale-tickets-2006926237401",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1181088005%2F301379834887%2F1%2Foriginal.20260331-124445?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1c8a7270bedd0c1552ba2ca7825f909d",
+   "price": "$8+",
+   "source": "Eventbrite",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/wfmu-s-monty-hall-cd-sale-jan-23-09ebae/"
+  },
+  {
    "id": "Stevens Institute:kzxfyFu7ymNZMnvOg5CF",
    "title": "Stevens Women's Basketball vs Marywood",
    "description": "Sports Game",
@@ -8437,6 +8357,26 @@
    "path": "/events/baby-story-time-jan-25-e10ddc/"
   },
   {
+   "id": "hoboken-library:18259465",
+   "title": "Social Work Drop In-Hours with the City of Hoboken",
+   "description": "The Social Work Department will assist you housing referrals, renewing or obtaining your state ID,  connections to community resources, unemployment insurance applications and more.",
+   "start": "2027-01-25T12:00:00-05:00",
+   "end": "2027-01-25T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259465",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Social_Work_Drop_In_Grand_Street_Communico_Square.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-with-the-city-of-hoboken-jan-25-a09fd5/"
+  },
+  {
    "id": "hoboken-library:18236921",
    "title": "Maker Monday",
    "description": "Meet us for a weekly kid's craft program! Perfect for young artists and their caregivers who are eager to learn and create in a friendly, supportive environment.\n\nOur rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nAll materials will be provided, and no prior experience is necessary. We look forward to crafting with you!\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -8640,6 +8580,26 @@
    ],
    "free": true,
    "path": "/events/tai-chi-workshop-jan-26-fa83e6/"
+  },
+  {
+   "id": "hoboken-library:18259513",
+   "title": "Social Worker Drop-In Hours at Fox Hill Gardens",
+   "description": "We can help you with:\n\nReferrals to community resources such as Mental Health Support, Transportation, Meals-on-Wheels, Medical Care and more!\n\nBenefits Assistance\n\nJob Applications",
+   "start": "2027-01-26T13:30:00-05:00",
+   "end": "2027-01-26T15:30:00-05:00",
+   "all_day": false,
+   "venue": "Fox Hill Gardens",
+   "address": "311 13th Street\n\nHoboken, NJ 07030\n\nCommunity Room",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259513",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Fox_Hill_Gardens_Communico_Square_2.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-worker-drop-in-hours-at-fox-hill-gardens-jan-26-fa5021/"
   },
   {
    "id": "hoboken-library:18250348",
@@ -9003,6 +8963,27 @@
    "path": "/events/tequila-margarita-experience-at-living-room-bar-jan-27-cd5b0d/"
   },
   {
+   "id": "eventbrite:2007633741565",
+   "title": "The Avengers Trivia at Black Bear!",
+   "description": "Come show what you know at General Knowledge Trivia!",
+   "start": "2027-01-27T19:30:00-05:00",
+   "end": "2027-01-27T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Black Bear Hoboken Bar & Grill",
+   "address": "205 Washington Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/the-avengers-trivia-at-black-bear-tickets-2007633741565",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200223870%2F2124635856523%2F1%2Foriginal.20261221-190517?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.501&fp-y=0.544&s=2816b32a8b2891c6db554aa85decf174",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Nightlife"
+   ],
+   "free": true,
+   "path": "/events/the-avengers-trivia-at-black-bear-jan-27-5204c0/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-18282348",
    "title": "ESL Class",
    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
@@ -9063,6 +9044,26 @@
    ],
    "free": true,
    "path": "/events/power-lunch-for-people-on-the-go-jan-28-d26f0d/"
+  },
+  {
+   "id": "hoboken-library:18259536",
+   "title": "Social Work Drop-In Hours at Grand",
+   "description": "Drop-in referrals, benefits application assistance, and social service assistance are now available on Thursdays from 12:00-2:00 PM at the Grand Street Branch.\n\nWe can help you with:\n\nReferrals to Community Resources including:\n\nHome Health Care/Older Adult Services\n\nAffordable Housing and Career Resources\n\nMental Health Support\n\nTransportation\n\nHead Start & Early Childhood Programs\n\nBenefits Applications including:\u00a0\n\nTemporary Disability Insurance\n\nPaid Family Leave Insurance\n\nUnemployment Insurance\n\nAnd more!\n\nQuestions? Email socialwork@hobokenlibrary.org",
+   "start": "2027-01-28T12:00:00-05:00",
+   "end": "2027-01-28T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259536",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Grand_Street_Drop_In_Hours_2026-_Final.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-at-grand-jan-28-e6462c/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18302804",
@@ -9714,6 +9715,26 @@
    ],
    "free": true,
    "path": "/events/baby-story-time-feb-1-8fa2cb/"
+  },
+  {
+   "id": "hoboken-library:18259466",
+   "title": "Social Work Drop In-Hours with the City of Hoboken",
+   "description": "The Social Work Department will assist you housing referrals, renewing or obtaining your state ID,  connections to community resources, unemployment insurance applications and more.",
+   "start": "2027-02-01T13:00:00-05:00",
+   "end": "2027-02-01T15:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18259466",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Social_Work_Drop_In_Grand_Street_Communico_Square.jpg",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Community"
+   ],
+   "free": true,
+   "path": "/events/social-work-drop-in-hours-with-the-city-of-hoboken-feb-1-eb45db/"
   },
   {
    "id": "Stevens Institute:eNAYtkBvdirJJub5XxLZ",
@@ -11217,6 +11238,26 @@
    ],
    "free": true,
    "path": "/events/jersey-city-bitcoin-socratic-seminar-series-feb-18-b3824c/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18282418",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "start": "2027-02-19T10:00:00-05:00",
+   "end": "2027-02-19T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18282418",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-19-ac7a22/"
   }
  ]
 }

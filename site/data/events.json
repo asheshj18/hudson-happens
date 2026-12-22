@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T21:59:45.874402-05:00",
+ "generated": "2026-12-22T12:21:32.669698-05:00",
  "sources": {
   "jersey_city_gov": 153,
-  "bayonne_library": 362,
+  "bayonne_library": 390,
   "hoboken_library": 106,
   "stevens": 60,
   "jc_families": 4,
   "luma": 11,
   "ticketmaster": 10,
   "seatgeek": 19,
-  "eventbrite": 399,
+  "eventbrite": 398,
   "serpapi_google_events": 63
  },
  "events": [
@@ -74,190 +74,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "eventbrite:1999108738050",
-   "title": "Open Mic Monday at The Hutton",
-   "description": "Get ready to showcase your talent and vibe with the crowd at The Hutton's Open Mic Monday! Comedians, Singers, Musicians, Poets, and More!",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T23:00:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/open-mic-monday-at-the-hutton-tickets-1999108738050",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1040583933%2F196151990297%2F1%2Foriginal.20250528-134150?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=8365d74378183a628cbb95e5e4fcde6b",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/open-mic-monday-at-the-hutton-dec-21-97a425/"
-  },
-  {
-   "id": "eventbrite:1986557155930",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-21T19:00:00-05:00",
-   "end": "2026-12-21T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557155930",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-21-dd998b/"
-  },
-  {
-   "id": "City of Jersey City:21448987",
-   "title": "JCCS Court Outreach @ CSPNJ",
-   "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
-   "start": "2026-12-22T09:00:00-05:00",
-   "end": "2026-12-22T11:00:00-05:00",
-   "all_day": false,
-   "venue": "CSPNJ Hudson County Comm Wellness Center, 422 MLK Drive, Jersey CIty, NJ 07304",
-   "address": "CSPNJ Hudson County Comm Wellness Center, 422 MLK Drive, Jersey CIty, NJ 07304",
-   "city": "Jersey City",
-   "url": null,
-   "image": null,
-   "price": "Free",
-   "source": "City of Jersey City",
-   "categories": [
-    "Civic"
-   ],
-   "free": true,
-   "path": "/events/jccs-court-outreach-cspnj-dec-22-5b5aa2/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-17620002",
-   "title": "BBOED Principals' Meeting",
-   "description": "This is a private meeting of the Bayonne Board of Education Principals.",
-   "start": "2026-12-22T09:15:00-05:00",
-   "end": "2026-12-22T11:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/17620002",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/bboed-principals-meeting-dec-22-7e40cc/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-18280873",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run October 12th through December 18th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at ",
-   "start": "2026-12-22T10:00:00-05:00",
-   "end": "2026-12-22T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Classroom A, Classrooms C&D, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18280873",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-dec-22-fff065/"
-  },
-  {
-   "id": "google:kidsartclasses20261222hoboken",
-   "title": "Kids Art Classes",
-   "description": "",
-   "start": "2026-12-22T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Hoboken Historical Museum",
-   "address": "Hoboken Historical Museum, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://parentguidenews.com/events/category/arts-crafts/day/2026-12-22/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU8sdn-0WNNP1_3ECBtdOy36xZofGfMtyzE6C9sYXJvd_n8XoRMswraYx0SVfiDj-Ti6gp3TM52AE9BQ4",
-   "price": null,
-   "source": "parentguidenews.com",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": false,
-   "path": "/events/kids-art-classes-dec-22-55ae29/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-18105612",
-   "title": "Winter Party",
-   "description": "Join us at the Bayonne Public Library for a Winter Party on Tuesday, December 22nd from 10:30-11:30 am in the Gallery. This fun winter celebration for kids is intended for ages 5 and under & their caretakers and will include themed games, dancing, music, and food. No advanced registration is required. We hope to see you there!",
-   "start": "2026-12-22T10:30:00-05:00",
-   "end": "2026-12-22T11:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Gallery, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18105612",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/winter-party-dec-22-25f599/"
-  },
-  {
-   "id": "hoboken-library:17745416",
-   "title": "Rise & Read",
-   "description": "Rise & Read engages toddlers and their caregivers in a story time followed by a craft! Our weekly Story Times are a great place to meet other families and join our story time community.\u00a0\n\nThis story time will feature picture books, nursery rhymes, finger plays, and music.\u00a0Through reading, talking, and singing, Story Time helps your little one develop early literacy skills.\u00a0Our rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please ",
-   "start": "2026-12-22T10:30:00-05:00",
-   "end": "2026-12-22T11:30:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17745416",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Rise_n_Read_Tuesdays.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Arts & Culture"
-   ],
-   "free": true,
-   "path": "/events/rise-read-dec-22-d45b34/"
-  },
-  {
-   "id": "Bayonne Public Library:LibCal-17197-15955058",
-   "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
-   "description": "The Parent/Toddler program is on Tuesdays from 11 to 11:30 am. It is for children ages 2-3 years. Each week features themed stories and songs. Parents/guardians must be present during the entire program. No advanced registration is required. Spots will be filled on a first come, first served basis.",
-   "start": "2026-12-22T11:00:00-05:00",
-   "end": "2026-12-22T11:30:00-05:00",
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/15955058",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/parent-toddler-time-ages-2-3-years-old-dec-22-c1564f/"
-  },
-  {
    "id": "google:storytime20261222jerseycity",
    "title": "Storytime",
    "description": "",
@@ -276,6 +92,26 @@
    ],
    "free": false,
    "path": "/events/storytime-dec-22-a645f9/"
+  },
+  {
+   "id": "google:parenttoddlertimeages23yearsold20261222bayonne",
+   "title": "Parent/Toddler Time (Ages 2-3 Years Old)",
+   "description": "",
+   "start": "2026-12-22T11:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Bayonne Public Library, Bayonne, NJ",
+   "city": "Bayonne",
+   "url": "https://www.bayonnelibrary.org/children",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRicGXJPvcd_1A4YjM7r4cYyjZMMJAtvLmxBGb_VdKKG_mQ3M4G7N-C7eSG9NmjYJJ6Mp7xtzmRiC72mO4",
+   "price": null,
+   "source": "bayonnelibrary.org",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": false,
+   "path": "/events/parent-toddler-time-ages-2-3-years-old-dec-22-09a18b/"
   },
   {
    "id": "eventbrite:1986851356893",
@@ -4937,6 +4773,28 @@
    "path": "/events/storytime-with-laura-saturday-jan-9-2ad93d/"
   },
   {
+   "id": "Bayonne Public Library:LibCal-17197-17722028",
+   "title": "Little Spanish Scholars Bilingual Story Time",
+   "description": "Little Spanish Scholars presents a fun and interactive bilingual Spanish Story Time with music &. This class is for ages 1 to 5 and will be on Saturdays at 11 am in the Children\u2019s Room of the Bayonne Public Library. The class will be on the following dates:\n\n\tJanuary 9th\n\tFebruary 13th\n\tMarch 13th\n\tApril 3rd\n\tMay 22nd\n\tJune 5th\n\tSeptember 25th\n\tOctober 23rd\n\tNovember 20th\n\tDecember 4th\n\nIt is perfect for children and their caregivers who want to immerse themselves in the Spanish language through storytelling, song, and dance. Registration is required every session individually. Please register",
+   "start": "2027-01-09T11:00:00-05:00",
+   "end": "2027-01-09T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17722028",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/little-spanish-scholars-bilingual-story-time-jan-9-f3084d/"
+  },
+  {
    "id": "hoboken-library:18237148",
    "title": "Story Time with Jack and Bill",
    "description": "Join us for a fun Saturday morning story time and craft at the Grand Street Branch with our friends Jack and Bill from the Hoboken Historical Museum!",
@@ -5246,6 +5104,27 @@
    "path": "/events/sunday-supper-at-the-exchange-jan-10-e4b0c4/"
   },
   {
+   "id": "Bayonne Public Library:LibCal-17197-18318659",
+   "title": "ESL Class Registration and Testing",
+   "description": "In-person registration and testing will be occurring for the upcoming ESL classes.",
+   "start": "2027-01-11T10:00:00-05:00",
+   "end": "2027-01-11T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318659",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-registration-and-testing-jan-11-34ef86/"
+  },
+  {
    "id": "luma:evt-BkN03c7JNZ0WBjV",
    "title": "Mamas Who Walk: Providers Walk, Hudson County",
    "description": "",
@@ -5487,6 +5366,27 @@
    ],
    "free": true,
    "path": "/events/rise-read-jan-12-20bf24/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17721947",
+   "title": "Shimmy and Shake Story Time",
+   "description": "Join us at the Bayonne Public Library for \u201cShimmy & Shake\u201d: an interactive story time with a new theme every month for children ages 5 & under and their caregivers!\n\nThis twice monthly story time includes stories, music & instruments, dance & movement, props & play, and a bubble party!\n\nThis program meets on the following Tuesdays and Saturdays:\n\n\tJanuary 12 & 23\n\tFebruary 9 & 27\n\tMarch 9 & 27\n\tApril 6 & 17\n\tMay 4 & 15\n\tJune 8\n\tSeptember 7 & 11\n\tOctober 5 & 9\n\tNovember 6 & 16\n\tDecember 7 & 18\n\nAdvanced registration is required for each session individually. Walk-ins will be accommodated if spa",
+   "start": "2027-01-12T11:00:00-05:00",
+   "end": "2027-01-12T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17721947",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music"
+   ],
+   "free": true,
+   "path": "/events/shimmy-and-shake-story-time-jan-12-14d052/"
   },
   {
    "id": "eventbrite:1986851371938",
@@ -5732,6 +5632,27 @@
    ],
    "free": true,
    "path": "/events/bayonne-public-schools-class-visit-jan-13-91e5b9/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318660",
+   "title": "ESL Class Registration and Testing",
+   "description": "In-person registration and testing will be occurring for the upcoming ESL classes.",
+   "start": "2027-01-13T10:00:00-05:00",
+   "end": "2027-01-13T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318660",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-registration-and-testing-jan-13-f642df/"
   },
   {
    "id": "hoboken-library:18237022",
@@ -6096,6 +6017,27 @@
    ],
    "free": true,
    "path": "/events/bayonne-public-schools-class-visit-jan-14-9cafe0/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318661",
+   "title": "ESL Class Registration and Testing",
+   "description": "In-person registration and testing will be occurring for the upcoming ESL classes.",
+   "start": "2027-01-14T10:00:00-05:00",
+   "end": "2027-01-14T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318661",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-registration-and-testing-jan-14-ede190/"
   },
   {
    "id": "hoboken-library:18222711",
@@ -6751,26 +6693,6 @@
    "path": "/events/sunday-supper-at-the-exchange-jan-17-64b365/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282093",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
-   "start": "2027-01-18T10:00:00-05:00",
-   "end": "2027-01-18T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Classroom A, Classroom B, Classrooms C&D",
-   "address": "Classroom A, Classroom B, Classrooms C&D",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282093",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-jan-18-929156/"
-  },
-  {
    "id": "eventbrite:1986851375950",
    "title": "Power Lunch for People on the Go",
    "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
@@ -6892,16 +6814,16 @@
    "path": "/events/bboed-principals-meeting-jan-19-5cac8e/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282131",
+   "id": "Bayonne Public Library:LibCal-17197-18318394",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-19T10:00:00-05:00",
    "end": "2027-01-19T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282131",
+   "url": "https://bayonnelibrary.libcal.com/event/18318394",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -6909,7 +6831,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-19-f01aae/"
+   "path": "/events/esl-class-jan-19-7f2581/"
   },
   {
    "id": "hoboken-library:18236969",
@@ -7178,16 +7100,16 @@
    "path": "/events/taco-tequila-tuesdays-at-the-exchange-jan-19-a36a32/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282276",
+   "id": "Bayonne Public Library:LibCal-17197-18318395",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-20T10:00:00-05:00",
    "end": "2027-01-20T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282276",
+   "url": "https://bayonnelibrary.libcal.com/event/18318395",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -7195,7 +7117,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-20-aa0bcc/"
+   "path": "/events/esl-class-jan-20-3ca349/"
   },
   {
    "id": "hoboken-library:18237023",
@@ -7420,16 +7342,16 @@
    "path": "/events/exploration-station-jan-21-0c3c7b/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282277",
+   "id": "Bayonne Public Library:LibCal-17197-18318396",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-21T10:00:00-05:00",
    "end": "2027-01-21T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282277",
+   "url": "https://bayonnelibrary.libcal.com/event/18318396",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -7437,7 +7359,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-21-67af0b/"
+   "path": "/events/esl-class-jan-21-4f9b39/"
   },
   {
    "id": "hoboken-library:18222819",
@@ -7683,6 +7605,27 @@
    "path": "/events/dance-party-at-madd-hatter-jan-21-a987b3/"
   },
   {
+   "id": "eventbrite:2007083872893",
+   "title": "Jersey City Connects | Dinner Club: 40s + 50s | Social Dinner",
+   "description": "A social dinner for adults in their 40s and 50s to enjoy good food, meet new people, and build meaningful connections in Jersey City.",
+   "start": "2027-01-21T19:00:00-05:00",
+   "end": "2027-01-21T21:30:00-05:00",
+   "all_day": false,
+   "venue": "Luna",
+   "address": "279 Grove Street, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-dinner-club-40s-50s-social-dinner-tickets-2007083872893",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199976258%2F3018376597838%2F1%2Foriginal.20261217-151926?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=62efbaf38d185d50af1be1cddd01810b",
+   "price": "$16+",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-dinner-club-40s-50s-social-dinner-jan-21-53e634/"
+  },
+  {
    "id": "eventbrite:1977992389483",
    "title": "Jersey City Bitcoin: Socratic Seminar Series",
    "description": "Educational seminars to teach and empower our local community",
@@ -7704,16 +7647,16 @@
    "path": "/events/jersey-city-bitcoin-socratic-seminar-series-jan-21-1164d9/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282278",
+   "id": "Bayonne Public Library:LibCal-17197-18318397",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-22T10:00:00-05:00",
    "end": "2027-01-22T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282278",
+   "url": "https://bayonnelibrary.libcal.com/event/18318397",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -7721,7 +7664,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-22-517ad8/"
+   "path": "/events/esl-class-jan-22-47b982/"
   },
   {
    "id": "eventbrite:1986851379962",
@@ -7907,6 +7850,27 @@
    ],
    "free": false,
    "path": "/events/storytime-with-laura-saturday-jan-23-44b586/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17721948",
+   "title": "Shimmy and Shake Story Time",
+   "description": "Join us at the Bayonne Public Library for \u201cShimmy & Shake\u201d: an interactive story time with a new theme every month for children ages 5 & under and their caregivers!\n\nThis twice monthly story time includes stories, music & instruments, dance & movement, props & play, and a bubble party!\n\nThis program meets on the following Tuesdays and Saturdays:\n\n\tJanuary 12 & 23\n\tFebruary 9 & 27\n\tMarch 9 & 27\n\tApril 6 & 17\n\tMay 4 & 15\n\tJune 8\n\tSeptember 7 & 11\n\tOctober 5 & 9\n\tNovember 6 & 16\n\tDecember 7 & 18\n\nAdvanced registration is required for each session individually. Walk-ins will be accommodated if spa",
+   "start": "2027-01-23T11:00:00-05:00",
+   "end": "2027-01-23T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17721948",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music"
+   ],
+   "free": true,
+   "path": "/events/shimmy-and-shake-story-time-jan-23-31a92f/"
   },
   {
    "id": "Stevens Institute:ZPTsAF7wv6JzYK0Un8TC",
@@ -8132,16 +8096,16 @@
    "path": "/events/sunday-supper-at-the-exchange-jan-24-b71998/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282351",
+   "id": "Bayonne Public Library:LibCal-17197-18318398",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-25T10:00:00-05:00",
    "end": "2027-01-25T12:00:00-05:00",
    "all_day": false,
    "venue": "Classroom A, Classroom B, Classrooms C&D",
    "address": "Classroom A, Classroom B, Classrooms C&D",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282351",
+   "url": "https://bayonnelibrary.libcal.com/event/18318398",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -8149,7 +8113,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-25-776a80/"
+   "path": "/events/esl-class-jan-25-efce57/"
   },
   {
    "id": "eventbrite:1986851380965",
@@ -8334,16 +8298,16 @@
    "path": "/events/intuitive-tarot-card-reading-jan-25-73d17b/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282346",
+   "id": "Bayonne Public Library:LibCal-17197-18318399",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-26T10:00:00-05:00",
    "end": "2027-01-26T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282346",
+   "url": "https://bayonnelibrary.libcal.com/event/18318399",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -8351,7 +8315,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-26-da5a2b/"
+   "path": "/events/esl-class-jan-26-dc8008/"
   },
   {
    "id": "hoboken-library:18236970",
@@ -8557,16 +8521,16 @@
    "path": "/events/board-game-night-400-game-library-jan-26-1512bc/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282347",
+   "id": "Bayonne Public Library:LibCal-17197-18318400",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-27T10:00:00-05:00",
    "end": "2027-01-27T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282347",
+   "url": "https://bayonnelibrary.libcal.com/event/18318400",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -8574,7 +8538,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-27-b331be/"
+   "path": "/events/esl-class-jan-27-e2b9af/"
   },
   {
    "id": "hoboken-library:18237024",
@@ -8819,16 +8783,16 @@
    "path": "/events/the-avengers-trivia-at-black-bear-jan-27-5204c0/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282348",
+   "id": "Bayonne Public Library:LibCal-17197-18318401",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-28T10:00:00-05:00",
    "end": "2027-01-28T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282348",
+   "url": "https://bayonnelibrary.libcal.com/event/18318401",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -8836,7 +8800,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-28-7fbb28/"
+   "path": "/events/esl-class-jan-28-d199cd/"
   },
   {
    "id": "hoboken-library:18222952",
@@ -9044,16 +9008,16 @@
    "path": "/events/dance-party-at-madd-hatter-jan-28-076002/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282349",
+   "id": "Bayonne Public Library:LibCal-17197-18318402",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-01-29T10:00:00-05:00",
    "end": "2027-01-29T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282349",
+   "url": "https://bayonnelibrary.libcal.com/event/18318402",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9061,7 +9025,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-jan-29-9e96dc/"
+   "path": "/events/esl-class-jan-29-692e4c/"
   },
   {
    "id": "eventbrite:1986851384977",
@@ -9472,16 +9436,16 @@
    "path": "/events/places-i-saw-you-last-jan-31-5e5953/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282370",
+   "id": "Bayonne Public Library:LibCal-17197-18318403",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-01T10:00:00-05:00",
    "end": "2027-02-01T12:00:00-05:00",
    "all_day": false,
    "venue": "Classroom A, Classroom B, Classrooms C&D",
    "address": "Classroom A, Classroom B, Classrooms C&D",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282370",
+   "url": "https://bayonnelibrary.libcal.com/event/18318403",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9489,7 +9453,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-1-ab861e/"
+   "path": "/events/esl-class-feb-1-10c150/"
   },
   {
    "id": "hoboken-library:18035281",
@@ -9572,16 +9536,16 @@
    "path": "/events/writers-circle-monthly-meet-up-feb-1-e25448/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282389",
+   "id": "Bayonne Public Library:LibCal-17197-18318404",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-02T10:00:00-05:00",
    "end": "2027-02-02T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282389",
+   "url": "https://bayonnelibrary.libcal.com/event/18318404",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9589,7 +9553,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-2-94b133/"
+   "path": "/events/esl-class-feb-2-31862d/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18140971",
@@ -9714,16 +9678,16 @@
    "path": "/events/bayonne-public-schools-class-visit-feb-3-e90cee/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282459",
+   "id": "Bayonne Public Library:LibCal-17197-18318405",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-03T10:00:00-05:00",
    "end": "2027-02-03T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282459",
+   "url": "https://bayonnelibrary.libcal.com/event/18318405",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9731,7 +9695,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-3-67dd77/"
+   "path": "/events/esl-class-feb-3-56216a/"
   },
   {
    "id": "google:tinytalesstorytime20270203jerseycity",
@@ -9794,16 +9758,16 @@
    "path": "/events/bayonne-public-schools-class-visit-feb-4-025c3d/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282460",
+   "id": "Bayonne Public Library:LibCal-17197-18318406",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-04T10:00:00-05:00",
    "end": "2027-02-04T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282460",
+   "url": "https://bayonnelibrary.libcal.com/event/18318406",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9811,7 +9775,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-4-333022/"
+   "path": "/events/esl-class-feb-4-9ee418/"
   },
   {
    "id": "Stevens Institute:mRebsFwDfwGD4yk8tU5l",
@@ -9936,16 +9900,16 @@
    "path": "/events/bayonne-public-schools-class-visit-feb-5-92a7c0/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282461",
+   "id": "Bayonne Public Library:LibCal-17197-18318407",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-05T10:00:00-05:00",
    "end": "2027-02-05T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282461",
+   "url": "https://bayonnelibrary.libcal.com/event/18318407",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -9953,7 +9917,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-5-07d4e0/"
+   "path": "/events/esl-class-feb-5-2f0a6e/"
   },
   {
    "id": "eventbrite:1999737053358",
@@ -10101,16 +10065,16 @@
    "path": "/events/stevens-baseball-scrimmage-vs-drew-feb-7-39ca20/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282371",
+   "id": "Bayonne Public Library:LibCal-17197-18318408",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-08T10:00:00-05:00",
    "end": "2027-02-08T12:00:00-05:00",
    "all_day": false,
    "venue": "Classroom A, Classroom B, Classrooms C&D",
    "address": "Classroom A, Classroom B, Classrooms C&D",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282371",
+   "url": "https://bayonnelibrary.libcal.com/event/18318408",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10118,7 +10082,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-8-f0ccbf/"
+   "path": "/events/esl-class-feb-8-2a4613/"
   },
   {
    "id": "City of Jersey City:21458336",
@@ -10141,16 +10105,16 @@
    "path": "/events/city-caucus-meeting-feb-8-a0f1e8/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282411",
+   "id": "Bayonne Public Library:LibCal-17197-18318409",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-09T10:00:00-05:00",
    "end": "2027-02-09T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282411",
+   "url": "https://bayonnelibrary.libcal.com/event/18318409",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10158,7 +10122,28 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-9-720a39/"
+   "path": "/events/esl-class-feb-9-149ce9/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17721949",
+   "title": "Shimmy and Shake Story Time",
+   "description": "Join us at the Bayonne Public Library for \u201cShimmy & Shake\u201d: an interactive story time with a new theme every month for children ages 5 & under and their caregivers!\n\nThis twice monthly story time includes stories, music & instruments, dance & movement, props & play, and a bubble party!\n\nThis program meets on the following Tuesdays and Saturdays:\n\n\tJanuary 12 & 23\n\tFebruary 9 & 27\n\tMarch 9 & 27\n\tApril 6 & 17\n\tMay 4 & 15\n\tJune 8\n\tSeptember 7 & 11\n\tOctober 5 & 9\n\tNovember 6 & 16\n\tDecember 7 & 18\n\nAdvanced registration is required for each session individually. Walk-ins will be accommodated if spa",
+   "start": "2027-02-09T11:00:00-05:00",
+   "end": "2027-02-09T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17721949",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music"
+   ],
+   "free": true,
+   "path": "/events/shimmy-and-shake-story-time-feb-9-5370a9/"
   },
   {
    "id": "eventbrite:1397814754559",
@@ -10201,16 +10186,16 @@
    "path": "/events/bayonne-public-schools-class-visit-feb-10-5d343b/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282412",
+   "id": "Bayonne Public Library:LibCal-17197-18318410",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-10T10:00:00-05:00",
    "end": "2027-02-10T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282412",
+   "url": "https://bayonnelibrary.libcal.com/event/18318410",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10218,7 +10203,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-10-4a3398/"
+   "path": "/events/esl-class-feb-10-c2ac87/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18049379",
@@ -10302,16 +10287,16 @@
    "path": "/events/tween-teen-art-club-bedazzling-with-lauren-feb-10-71a935/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282413",
+   "id": "Bayonne Public Library:LibCal-17197-18318411",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-11T10:00:00-05:00",
    "end": "2027-02-11T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282413",
+   "url": "https://bayonnelibrary.libcal.com/event/18318411",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10319,7 +10304,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-11-120c79/"
+   "path": "/events/esl-class-feb-11-66fe0b/"
   },
   {
    "id": "eventbrite:2005925783015",
@@ -10445,16 +10430,16 @@
    "path": "/events/a-midsummer-night-s-dream-performance-feb-11-9e2c76/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282414",
+   "id": "Bayonne Public Library:LibCal-17197-18318412",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-12T10:00:00-05:00",
    "end": "2027-02-12T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282414",
+   "url": "https://bayonnelibrary.libcal.com/event/18318412",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10462,7 +10447,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-12-46a631/"
+   "path": "/events/esl-class-feb-12-fccf91/"
   },
   {
    "id": "eventbrite:1999737054361",
@@ -10546,6 +10531,28 @@
    ],
    "free": false,
    "path": "/events/storytime-with-laura-saturday-feb-13-1d2e41/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-17722029",
+   "title": "Little Spanish Scholars Bilingual Story Time",
+   "description": "Little Spanish Scholars presents a fun and interactive bilingual Spanish Story Time with music &. This class is for ages 1 to 5 and will be on Saturdays at 11 am in the Children\u2019s Room of the Bayonne Public Library. The class will be on the following dates:\n\n\tJanuary 9th\n\tFebruary 13th\n\tMarch 13th\n\tApril 3rd\n\tMay 22nd\n\tJune 5th\n\tSeptember 25th\n\tOctober 23rd\n\tNovember 20th\n\tDecember 4th\n\nIt is perfect for children and their caregivers who want to immerse themselves in the Spanish language through storytelling, song, and dance. Registration is required every session individually. Please register",
+   "start": "2027-02-13T11:00:00-05:00",
+   "end": "2027-02-13T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Children's Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/17722029",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family",
+    "Music",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/little-spanish-scholars-bilingual-story-time-feb-13-2c59b7/"
   },
   {
    "id": "Stevens Institute:AMjY47CDDhblIZRoodve",
@@ -10650,26 +10657,6 @@
    "path": "/events/stevens-baseball-vs-rutgers-newark-feb-14-579f39/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282372",
-   "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
-   "start": "2027-02-15T10:00:00-05:00",
-   "end": "2027-02-15T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Classroom A, Classroom B, Classrooms C&D",
-   "address": "Classroom A, Classroom B, Classrooms C&D",
-   "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282372",
-   "image": null,
-   "price": "Free",
-   "source": "Bayonne Public Library",
-   "categories": [
-    "Learning"
-   ],
-   "free": true,
-   "path": "/events/esl-class-feb-15-1926ac/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-18272582",
    "title": "Intuitive Tarot Card Reading",
    "description": "Join us at the Bayonne Public Library for intuitive tarot card reading classes for beginners!\n\nUnlock the power of tarot in this beginner friendly class with Bayonne tarot card reader, @tarot2thepeople! You\u2019ll learn how to interpret the imagery and symbolism of the cards to spark your intuitive insights in order to start reading for yourself and others. \n\nThis monthly class will meet on the following Mondays at 7 pm:\n\n\tJanuary 25th\n\tFebruary 15th\n\tMarch 15th\n\tApril 19th\n\tMay 17th\n\tJune 21st\n\tJuly 26th\n\tAugust 23rd\n\tSeptember 27th\n\tOctober 18th\n\tNovember 15th\n\tDecember 20th\n\nThis class is inten",
@@ -10711,16 +10698,16 @@
    "path": "/events/bboed-principals-meeting-feb-16-8a2ea0/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282415",
+   "id": "Bayonne Public Library:LibCal-17197-18318414",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-16T10:00:00-05:00",
    "end": "2027-02-16T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282415",
+   "url": "https://bayonnelibrary.libcal.com/event/18318414",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10728,7 +10715,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-16-fcb56b/"
+   "path": "/events/esl-class-feb-16-bf3b43/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18159135",
@@ -10852,16 +10839,16 @@
    "path": "/events/bayonne-public-schools-class-visit-feb-17-98de96/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282416",
+   "id": "Bayonne Public Library:LibCal-17197-18318415",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-17T10:00:00-05:00",
    "end": "2027-02-17T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282416",
+   "url": "https://bayonnelibrary.libcal.com/event/18318415",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10869,7 +10856,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-17-c9f287/"
+   "path": "/events/esl-class-feb-17-c9216a/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18300289",
@@ -10932,16 +10919,16 @@
    "path": "/events/exploration-station-feb-18-b3e25b/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282417",
+   "id": "Bayonne Public Library:LibCal-17197-18318416",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-18T10:00:00-05:00",
    "end": "2027-02-18T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282417",
+   "url": "https://bayonnelibrary.libcal.com/event/18318416",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -10949,7 +10936,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-18-21c561/"
+   "path": "/events/esl-class-feb-18-461cea/"
   },
   {
    "id": "seatgeek:18540697",
@@ -11015,16 +11002,16 @@
    "path": "/events/jersey-city-bitcoin-socratic-seminar-series-feb-18-b3824c/"
   },
   {
-   "id": "Bayonne Public Library:LibCal-17197-18282418",
+   "id": "Bayonne Public Library:LibCal-17197-18318417",
    "title": "ESL Class",
-   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 25th. Morning classes will be held from 10 am to 12 pm on Mondays through Thursdays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
    "start": "2027-02-19T10:00:00-05:00",
    "end": "2027-02-19T12:00:00-05:00",
    "all_day": false,
    "venue": "Bayonne Public Library",
    "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
    "city": "Bayonne",
-   "url": "https://bayonnelibrary.libcal.com/event/18282418",
+   "url": "https://bayonnelibrary.libcal.com/event/18318417",
    "image": null,
    "price": "Free",
    "source": "Bayonne Public Library",
@@ -11032,7 +11019,7 @@
     "Learning"
    ],
    "free": true,
-   "path": "/events/esl-class-feb-19-ac7a22/"
+   "path": "/events/esl-class-feb-19-0c134a/"
   },
   {
    "id": "eventbrite:1999737055364",
@@ -11096,6 +11083,46 @@
    ],
    "free": false,
    "path": "/events/acoustic-feb-19-c32d40/"
+  },
+  {
+   "id": "eventbrite:2006676094216",
+   "title": "Storytime with Laura - Saturday",
+   "description": "Storytime with Laura Saturdays at 9am at Little City Books! $10",
+   "start": "2027-02-20T09:00:00-05:00",
+   "end": "2027-02-20T10:00:00-05:00",
+   "all_day": false,
+   "venue": "Little City Books",
+   "address": "100 Bloomfield Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/storytime-with-laura-saturday-tickets-2006676094216",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179694701%2F294282509964%2F1%2Foriginal.20260312-152844?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=68b976d406464fb8184a1a561dc2933b",
+   "price": "$13+",
+   "source": "Eventbrite",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": false,
+   "path": "/events/storytime-with-laura-saturday-feb-20-93c434/"
+  },
+  {
+   "id": "Stevens Institute:ZzYpZHNQTbOXjXAqlJZu",
+   "title": "Stevens Women's Basketball vs DeSales",
+   "description": "Sports Game",
+   "start": "2027-02-20T11:30:00-05:00",
+   "end": "2027-02-20T14:00:00-05:00",
+   "all_day": false,
+   "venue": "Schaefer Canavan Arena (Entire Arena)",
+   "address": "Schaefer Canavan Arena (Entire Arena)",
+   "city": "Hoboken",
+   "url": "https://events.stevens.edu/",
+   "image": null,
+   "price": null,
+   "source": "Stevens Institute",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/stevens-women-s-basketball-vs-desales-feb-20-4da2fa/"
   }
  ]
 }

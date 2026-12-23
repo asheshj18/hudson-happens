@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T20:54:53.622123-05:00",
+ "generated": "2026-12-23T11:58:42.846144-05:00",
  "sources": {
-  "jersey_city_gov": 161,
+  "jersey_city_gov": 159,
   "bayonne_library": 398,
-  "hoboken_library": 101,
+  "hoboken_library": 104,
   "stevens": 61,
   "jc_families": 4,
-  "luma": 11,
+  "luma": 12,
   "ticketmaster": 10,
   "seatgeek": 19,
-  "eventbrite": 396,
+  "eventbrite": 394,
   "serpapi_google_events": 77
  },
  "events": [
@@ -74,46 +74,6 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "eventbrite:2002475763915",
-   "title": "Jazz Nights at The Exchange",
-   "description": "Enjoy live jazz, cocktails, and skyline views at The Exchange. Bar access only. Dining reservations booked separately.",
-   "start": "2026-12-22T18:00:00-05:00",
-   "end": "2026-12-22T21:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jazz-nights-at-the-exchange-tickets-2002475763915",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194571081%2F2894508074541%2F1%2Foriginal.20260928-213629?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f551421040ad86f554104cd74af8eca9",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/jazz-nights-at-the-exchange-dec-22-ee054a/"
-  },
-  {
-   "id": "eventbrite:1397814684349",
-   "title": "Taco Tuesdays at Madd Hatter",
-   "description": "Unlimited Tacos every Tuesday at the madd hatter",
-   "start": "2026-12-22T19:00:00-05:00",
-   "end": "2026-12-22T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/taco-tuesdays-at-madd-hatter-tickets-1397814684349",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1046383773%2F1927671691523%2F1%2Foriginal.20250605-061908?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481082800663&fp-y=0.555270522388&s=5600ffa6cc73c5e57593a6505864a6a3",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/taco-tuesdays-at-madd-hatter-dec-22-ab1e97/"
-  },
-  {
    "id": "eventbrite:1984580530791",
    "title": "Taco & Tequila Tuesdays at The Exchange",
    "description": "Kick off your Tuesdays with $6 chef\u2011selected tacos and $12 house margaritas from 4\u20137 PM at The Exchange\u2014your perfect midweek flavor break.",
@@ -134,47 +94,6 @@
    "path": "/events/taco-tequila-tuesdays-at-the-exchange-dec-22-0add9a/"
   },
   {
-   "id": "eventbrite:1986557156933",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-22T19:00:00-05:00",
-   "end": "2026-12-22T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557156933",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-22-7a713f/"
-  },
-  {
-   "id": "eventbrite:2006068517939",
-   "title": "2026 Year End Review Trivia at Farside Tavern",
-   "description": "Come show what you know at 2026 Year End Review Trivia!",
-   "start": "2026-12-22T19:30:00-05:00",
-   "end": "2026-12-22T21:30:00-05:00",
-   "all_day": false,
-   "venue": "Farside Tavern",
-   "address": "531 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2026-year-end-review-trivia-at-farside-tavern-tickets-2006068517939",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199341449%2F2124635856523%2F1%2Foriginal.20261207-161349?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fa31ff9d6d113663d91e3869e379d96d",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/2026-year-end-review-trivia-at-farside-tavern-dec-22-7e47c4/"
-  },
-  {
    "id": "google:storyhourwithmisssheena20261223jerseycity",
    "title": "Story Hour with Miss Sheena",
    "description": "",
@@ -193,26 +112,6 @@
    ],
    "free": false,
    "path": "/events/story-hour-with-miss-sheena-dec-23-b33f7f/"
-  },
-  {
-   "id": "hoboken-library:17979586",
-   "title": "Toddler Story Time",
-   "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
-   "start": "2026-12-23T10:30:00-05:00",
-   "end": "2026-12-23T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17979586",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Toddler_Story_Time.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/toddler-story-time-dec-23-b96865/"
   },
   {
    "id": "eventbrite:1986851357896",
@@ -3340,6 +3239,26 @@
    "path": "/events/willie-mcbride-s-jan-2-440d77/"
   },
   {
+   "id": "luma:evt-reBnlHL4UEGuVoL",
+   "title": "Dianor Vision Board Brunch: Women Uplifting Women",
+   "description": "",
+   "start": "2027-01-03T11:00:00-05:00",
+   "end": "2027-01-03T14:00:00-05:00",
+   "all_day": false,
+   "venue": "DIANOR STUDIOS",
+   "address": "DIANOR STUDIOS, 86 Forrest St, Jersey City, NJ 07304, USA",
+   "city": "Jersey City",
+   "url": "https://lu.ma/usdcnb8r",
+   "image": "https://images.lumacdn.com/uploads/d9/2613bd62-3a6e-43c4-8c5c-ad8ed2842c28.jpg",
+   "price": "Free",
+   "source": "Luma",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/dianor-vision-board-brunch-women-uplifting-women-jan-3-ac3a56/"
+  },
+  {
    "id": "luma:evt-UJiGV8ZxBIBD8Gf",
    "title": "k\u00f6re x bestiesevents: 2027 reset \ud83e\ude77",
    "description": "",
@@ -5160,6 +5079,27 @@
    ],
    "free": true,
    "path": "/events/maker-monday-jan-11-14e75a/"
+  },
+  {
+   "id": "hoboken-library:18285434",
+   "title": "Tween-Led Chess Club",
+   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
+   "start": "2027-01-11T15:30:00-05:00",
+   "end": "2027-01-11T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18285434",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Chess_Club.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Sports"
+   ],
+   "free": true,
+   "path": "/events/tween-led-chess-club-jan-11-4dae2c/"
   },
   {
    "id": "City of Jersey City:21458332",
@@ -8032,6 +7972,26 @@
    "path": "/events/the-vazopolos-music-school-new-year-s-piano-recital-pra-jan-23-608918/"
   },
   {
+   "id": "hoboken-library:18285449",
+   "title": "Sip and Paint for Adults",
+   "description": "Join us for a relaxing Sip & Paint experience at the library, featuring creative painting and refreshing mocktails. This guided program invites participants to unwind, socialize, and explore their artistic side in a welcoming, alcohol-free environment. Participants will enjoy step-by-step painting instruction while sipping on thoughtfully prepared mocktails, making this a fun and accessible event for all experience levels.\n\nNo prior painting experience is required, and all art supplies will be provided. Whether you\u2019re looking to try something new, connect with others in the community, or simpl",
+   "start": "2027-01-23T14:00:00-05:00",
+   "end": "2027-01-23T16:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18285449",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Sip.and.paint.jan.27.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": true,
+   "path": "/events/sip-and-paint-for-adults-jan-23-b7c354/"
+  },
+  {
    "id": "Stevens Institute:DkI47phLo8Ji1Nzfs7aZ",
    "title": "Stevens Men's Basketball vs Marywood",
    "description": "Sports Game",
@@ -8294,6 +8254,27 @@
    ],
    "free": true,
    "path": "/events/maker-monday-jan-25-ae0cd8/"
+  },
+  {
+   "id": "hoboken-library:18285435",
+   "title": "Tween-Led Chess Club",
+   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
+   "start": "2027-01-25T15:30:00-05:00",
+   "end": "2027-01-25T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18285435",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Chess_Club.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Sports"
+   ],
+   "free": true,
+   "path": "/events/tween-led-chess-club-jan-25-8fc696/"
   },
   {
    "id": "City of Jersey City:21458334",
@@ -9555,6 +9536,28 @@
    ],
    "free": false,
    "path": "/events/garden-state-radio-jan-30-5763da/"
+  },
+  {
+   "id": "eventbrite:2007084067475",
+   "title": "Jersey City Connects | Arsenal vs. Manchester City Watch Party",
+   "description": "Join fellow Arsenal supporters in Jersey City to watch the Gunners face Manchester City, enjoy the game, and connect with local soccer fans!",
+   "start": "2027-01-31T11:00:00-05:00",
+   "end": "2027-01-31T13:30:00-05:00",
+   "all_day": false,
+   "venue": "Legends FC",
+   "address": "130 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/jersey-city-connects-arsenal-vs-manchester-city-watch-party-tickets-2007084067475",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199976549%2F3018376597838%2F1%2Foriginal.20261217-152341?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9df51268569d94297df6c78ac495b841",
+   "price": "$0+",
+   "source": "Eventbrite",
+   "categories": [
+    "Fitness & Wellness",
+    "Sports",
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/jersey-city-connects-arsenal-vs-manchester-city-watch-p-jan-31-b404bb/"
   },
   {
    "id": "luma:evt-B7Ev4gsLEsFw3Ex",
@@ -11468,6 +11471,26 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-feb-20-6af50a/"
+  },
+  {
+   "id": "Stevens Institute:UD8pNiRE8k7GKMtTRikc",
+   "title": "Stevens Baseball Game vs WPU DH",
+   "description": "Game",
+   "start": "2027-02-21T08:30:00-05:00",
+   "end": "2027-02-21T16:30:00-05:00",
+   "all_day": false,
+   "venue": "Schaefer DeBaun Field 1",
+   "address": "Schaefer DeBaun Field 1",
+   "city": "Hoboken",
+   "url": "https://events.stevens.edu/",
+   "image": null,
+   "price": null,
+   "source": "Stevens Institute",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/stevens-baseball-game-vs-wpu-dh-feb-21-7b39d2/"
   }
  ]
 }

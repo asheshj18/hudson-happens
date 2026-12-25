@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-24T21:03:16.172505-05:00",
+ "generated": "2026-12-25T11:59:25.291968-05:00",
  "sources": {
   "jersey_city_gov": 159,
-  "bayonne_library": 394,
+  "bayonne_library": 387,
   "hoboken_library": 102,
   "stevens": 66,
-  "jc_families": 0,
+  "jc_families": 4,
   "luma": 14,
   "ticketmaster": 11,
   "seatgeek": 20,
-  "eventbrite": 383,
+  "eventbrite": 332,
   "serpapi_google_events": 73
  },
  "events": [
@@ -32,6 +32,46 @@
    ],
    "free": false,
    "path": "/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/"
+  },
+  {
+   "id": "JC Families:105809-1768561200-1798628400@jcfamilies.com",
+   "title": "Liberty Science Center\u2019s New Touch Tank and Climate Time Machine Virtual Reality Experience",
+   "description": "Liberty Science Center introduces two new interactive experiences\u2014the Izzo Family Touch Tank and the Climate Time Machine VR viewfinder\u2014as part of the reimagining of its longtime Our Hudson Home gallery. The Touch Tank features a 29-foot-long, 1,000-gallon, two-level riverscape habitat showcasing seven native Hudson River species, with hands-on encounters guided by trained STEM educators exploring how climate change impacts local marine life. The Climate Time Machine invites visitors to peer through a VR viewfinder overlooking the Hudson River and travel through time from the Ice Age to today ",
+   "start": "2026-01-16T11:00:00-05:00",
+   "end": "2026-12-30T11:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/liberty-science-centers-new-touch-tank-and-climate-time-machine-virtual-reality-experience-2/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": false,
+   "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
+  },
+  {
+   "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
+   "title": "Autism 2026",
+   "description": "Autism Conference 2026 \u2013 The World Congress on Autism and Neurodevelopmental Disorders will take place on November 19\u201320, 2026, in London, UK, with virtual participation available. The conference brings together researchers, clinicians, psychologists, therapists, educators, healthcare professionals, and autism specialists to explore the latest developments in autism research, diagnosis, early intervention, neurobiology, behavioral approaches, inclusive education, sensory processing, co-occurring conditions, and lifelong support.\nUnder the theme \u201cAdvancing Research, Care, and Inclusion,\u201d Autism",
+   "start": "2026-11-20T08:00:00-05:00",
+   "end": "2027-11-20T18:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/autism-2026/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/autism-2026-nov-20-7a94b8/"
   },
   {
    "id": "eventbrite:2002891795276",
@@ -72,48 +112,6 @@
    ],
    "free": true,
    "path": "/events/christmas-specials-at-the-exchange-dec-24-dffa54/"
-  },
-  {
-   "id": "eventbrite:1406594555179",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-24T19:00:00-05:00",
-   "end": "2026-12-24T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594555179",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-24-c96d7a/"
-  },
-  {
-   "id": "eventbrite:1986557158939",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-24T19:00:00-05:00",
-   "end": "2026-12-24T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557158939",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-24-fdd637/"
   },
   {
    "id": "eventbrite:1986851359902",
@@ -544,6 +542,26 @@
    ],
    "free": false,
    "path": "/events/dance-party-dec-26-334138/"
+  },
+  {
+   "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
+   "title": "The Power of Poison Exhibition at Liberty Science Center",
+   "description": "Whether as a defense against predators, a magical source of immortality, a lethal weapon, or a lifesaving medical treatment, the story of poison is full of surprising turns. \nThis premium exhibition organized by the American Museum of Natural History explores the many facets of poison\u2014its roles in nature, history, myth, health, and forensic science\u2014and shows the immense power of transformation that can be contained in a tiny drop. \nLifelike models and interactive exhibits illustrate how poisons show up in the natural world. The exhibition also features unique live presentations by the Science ",
+   "start": "2026-12-27T10:00:00-05:00",
+   "end": "2027-01-03T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/the-power-of-poison-exhibition-at-liberty-science-center/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Arts & Culture"
+   ],
+   "free": false,
+   "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
   },
   {
    "id": "eventbrite:1774166061449",
@@ -11190,6 +11208,26 @@
    ],
    "free": true,
    "path": "/events/family-game-night-feb-22-84e638/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318419",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
+   "start": "2027-02-23T10:00:00-05:00",
+   "end": "2027-02-23T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318419",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-23-9303c7/"
   }
  ]
 }

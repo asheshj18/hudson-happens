@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:00:28.128481-05:00",
+ "generated": "2026-12-26T14:55:03.050288-05:00",
  "sources": {
   "jersey_city_gov": 155,
   "bayonne_library": 381,
@@ -9,7 +9,7 @@
   "luma": 14,
   "ticketmaster": 11,
   "seatgeek": 20,
-  "eventbrite": 378,
+  "eventbrite": 377,
   "serpapi_google_events": 88
  },
  "events": [
@@ -72,26 +72,6 @@
    ],
    "free": true,
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
-   "id": "google:basfskidslabenergylovesproduce20261226jerseycity",
-   "title": "BASF's Kids' Lab: Energy Loves Produce",
-   "description": "",
-   "start": "2026-12-26T10:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Jennifer Chalsty Planetarium",
-   "address": "Jennifer Chalsty Planetarium, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://tinyout.com/events/basfs-kids-lab-energy-loves-produce-jennifer-chalsty-planetarium-dec-26",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReGt5zYDyad8z9xHzRUlsrguteewLeiH2sa16DUyb0zk4tO1cwB9Q2DCQgUiRBjt6SC7_YSTEDRSYj-Tg",
-   "price": null,
-   "source": "tinyout.com",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/basf-s-kids-lab-energy-loves-produce-dec-26-4af1ff/"
   },
   {
    "id": "google:meetforcoffee20261226jerseycity",
@@ -196,27 +176,6 @@
    ],
    "free": false,
    "path": "/events/dinner-with-entrepreneurs-bayonne-dec-26-cf1f5a/"
-  },
-  {
-   "id": "eventbrite:1988922304152",
-   "title": "Single Awareness Dinner Monthly: Hoboken | Foodies + New Friends",
-   "description": "Celebrate your singleness and make new friends over dinner! Connect with other happily single locals and shake your fist at couples.",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Park Avenue, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/single-awareness-dinner-monthly-hoboken-foodies-new-friends-tickets-1988922304152",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175254854%2F2560545315651%2F1%2Foriginal.20260119-170319?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=407cbfdbdf29a49cbc7cd4195bff00ba",
-   "price": "$25+",
-   "source": "Eventbrite",
-   "categories": [
-    "Community",
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/single-awareness-dinner-monthly-hoboken-foodies-new-fri-dec-26-fc3871/"
   },
   {
    "id": "eventbrite:1996323241555",
@@ -2725,12 +2684,12 @@
    "city": "Jersey City",
    "url": "https://lu.ma/usdcnb8r",
    "image": "https://images.lumacdn.com/uploads/d9/2613bd62-3a6e-43c4-8c5c-ad8ed2842c28.jpg",
-   "price": "Free",
+   "price": "Paid",
    "source": "Luma",
    "categories": [
     "Food & Drink"
    ],
-   "free": true,
+   "free": false,
    "path": "/events/dianor-vision-board-brunch-women-uplifting-women-jan-3-ac3a56/"
   },
   {

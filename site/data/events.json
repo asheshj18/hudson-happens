@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-25T20:58:42.827418-05:00",
+ "generated": "2026-12-26T11:00:28.128481-05:00",
  "sources": {
-  "jersey_city_gov": 159,
-  "bayonne_library": 387,
+  "jersey_city_gov": 155,
+  "bayonne_library": 381,
   "hoboken_library": 102,
   "stevens": 67,
   "jc_families": 4,
   "luma": 14,
   "ticketmaster": 11,
   "seatgeek": 20,
-  "eventbrite": 329,
+  "eventbrite": 378,
   "serpapi_google_events": 88
  },
  "events": [
@@ -72,129 +72,6 @@
    ],
    "free": true,
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
-   "id": "eventbrite:2002893425151",
-   "title": "Christmas Specials at The Exchange",
-   "description": "Celebrate Christmas Eve and Christmas Day with holiday \u00e0 la carte specials, seasonal favorites and skyline views.",
-   "start": "2026-12-24T16:00:00-05:00",
-   "end": "2026-12-25T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/christmas-specials-at-the-exchange-tickets-2002893425151",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194978446%2F2894508074541%2F1%2Foriginal.20261003-170837?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f403b810c4c1e42227d0d347e583ff52",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/christmas-specials-at-the-exchange-dec-24-dffa54/"
-  },
-  {
-   "id": "eventbrite:1406594565209",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-25T19:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594565209",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-25-1271e8/"
-  },
-  {
-   "id": "eventbrite:1986557159942",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-25T19:00:00-05:00",
-   "end": "2026-12-25T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557159942",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-25-0d71b8/"
-  },
-  {
-   "id": "google:danceparty20261225jerseycity",
-   "title": "Dance Party",
-   "description": "",
-   "start": "2026-12-25T23:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVvMaplovSszchhMH4hIPSyOjn14V6SxXacuT9QARfUZpHlGPIf8atVFrLgagq037yFjTqvjma8jgZmVk",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/dance-party-dec-25-613927/"
-  },
-  {
-   "id": "google:lunchcruisetickets20261226jerseycity",
-   "title": "Lunch Cruise Tickets",
-   "description": "",
-   "start": "2026-12-26T00:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Liberty Landing Marina",
-   "address": "Liberty Landing Marina, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/liberty-landing-marina-80-audrey-zapp-dr-jersey-city-07305-jersey-city-us/new-jersey-lunch-cruise-jersey-city-tickets/3053668338304567/",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPqt-SnpqVSCdIvb5hypBBM92yvJpHDIEH1UPT8yeTwOO5o0tcsdR7tzvJtIW5mqL3dAY1T8-Fy_aKDQ4",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/lunch-cruise-tickets-dec-26-f439f6/"
-  },
-  {
-   "id": "eventbrite:2006676086192",
-   "title": "Storytime with Laura - Saturday",
-   "description": "Storytime with Laura Saturdays at 9am at Little City Books! $10",
-   "start": "2026-12-26T09:00:00-05:00",
-   "end": "2026-12-26T10:00:00-05:00",
-   "all_day": false,
-   "venue": "Little City Books",
-   "address": "100 Bloomfield Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/storytime-with-laura-saturday-tickets-2006676086192",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179694701%2F294282509964%2F1%2Foriginal.20260312-152844?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=68b976d406464fb8184a1a561dc2933b",
-   "price": "$13+",
-   "source": "Eventbrite",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/storytime-with-laura-saturday-dec-26-214486/"
   },
   {
    "id": "google:basfskidslabenergylovesproduce20261226jerseycity",
@@ -319,6 +196,27 @@
    ],
    "free": false,
    "path": "/events/dinner-with-entrepreneurs-bayonne-dec-26-cf1f5a/"
+  },
+  {
+   "id": "eventbrite:1988922304152",
+   "title": "Single Awareness Dinner Monthly: Hoboken | Foodies + New Friends",
+   "description": "Celebrate your singleness and make new friends over dinner! Connect with other happily single locals and shake your fist at couples.",
+   "start": "2026-12-26T19:00:00-05:00",
+   "end": "2026-12-26T22:00:00-05:00",
+   "all_day": false,
+   "venue": "Restaurant of the Week",
+   "address": "Park Avenue, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/single-awareness-dinner-monthly-hoboken-foodies-new-friends-tickets-1988922304152",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1175254854%2F2560545315651%2F1%2Foriginal.20260119-170319?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=407cbfdbdf29a49cbc7cd4195bff00ba",
+   "price": "$25+",
+   "source": "Eventbrite",
+   "categories": [
+    "Community",
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/single-awareness-dinner-monthly-hoboken-foodies-new-fri-dec-26-fc3871/"
   },
   {
    "id": "eventbrite:1996323241555",
@@ -1718,6 +1616,46 @@
    ],
    "free": true,
    "path": "/events/glitter-glow-new-year-s-eve-gala-dec-31-ca1f54/"
+  },
+  {
+   "id": "eventbrite:2003479028707",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2026-12-31T17:00:00-05:00",
+   "end": "2026-12-31T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479028707",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-dec-31-cb4091/"
+  },
+  {
+   "id": "eventbrite:2003479281463",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2026-12-31T17:00:00-05:00",
+   "end": "2026-12-31T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479281463",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-dec-31-930f06/"
   },
   {
    "id": "eventbrite:2003959632205",
@@ -3770,6 +3708,46 @@
    "path": "/events/hudson-happy-hour-jan-7-9c69ea/"
   },
   {
+   "id": "eventbrite:2003479029710",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-07T17:00:00-05:00",
+   "end": "2027-01-07T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479029710",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-jan-7-1623b4/"
+  },
+  {
+   "id": "eventbrite:2003479282466",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-07T17:00:00-05:00",
+   "end": "2027-01-07T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479282466",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-jan-7-7efc0e/"
+  },
+  {
    "id": "seatgeek:18540686",
    "title": "Canisius Golden Griffins at Saint Peter's Peacocks Womens Basketball",
    "description": "",
@@ -5694,6 +5672,46 @@
    "path": "/events/hudson-happy-hour-jan-14-6fcab3/"
   },
   {
+   "id": "eventbrite:2003479030713",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-14T17:00:00-05:00",
+   "end": "2027-01-14T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479030713",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-jan-14-d6f917/"
+  },
+  {
+   "id": "eventbrite:2003479283469",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-14T17:00:00-05:00",
+   "end": "2027-01-14T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479283469",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-jan-14-0b9faf/"
+  },
+  {
    "id": "luma:evt-uk4Y7YiY2ZtGhMM",
    "title": "Happy Hour at The Roxy (now called Small Talk)",
    "description": "",
@@ -7156,6 +7174,46 @@
    ],
    "free": true,
    "path": "/events/hudson-happy-hour-jan-21-d11f1f/"
+  },
+  {
+   "id": "eventbrite:2003479031716",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-21T17:00:00-05:00",
+   "end": "2027-01-21T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479031716",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-jan-21-09583f/"
+  },
+  {
+   "id": "eventbrite:2003479284472",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-21T17:00:00-05:00",
+   "end": "2027-01-21T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479284472",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-jan-21-da7153/"
   },
   {
    "id": "Stevens Institute:DCu8TDQjfAwkioZ6t0d4",
@@ -8802,6 +8860,46 @@
    "path": "/events/hudson-happy-hour-jan-28-4a19eb/"
   },
   {
+   "id": "eventbrite:2003479032719",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-28T17:00:00-05:00",
+   "end": "2027-01-28T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479032719",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-jan-28-910926/"
+  },
+  {
+   "id": "eventbrite:2003479285475",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-01-28T17:00:00-05:00",
+   "end": "2027-01-28T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479285475",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-jan-28-50d869/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-18262956",
    "title": "Bayonne Book Club: \"How to Be Okay When Nothing is Okay\"",
    "description": "Join Bayonne Public Library and Mamas in Bayonne for our January 2027 Bayonne Book Club! \n\nAll are welcomed and encouraged to attend. The genre / theme of the books chosen will vary. The discussions will be moderated by Bayonne local, Angela van Genderen (@angela_the_ninja).\n\nThis month\u2019s meeting will be Thursday, January 28th at 7 pm in the Small Programming Room on the 2nd Floor at the Bayonne Public Library. In celebration of new year self-improvement vibes, we will be reading \u201cHow to Be Okay When Nothing is Okay: Tips & Tricks That Kept Me Alive, Happy, and Creative in Spite of Myself\u201d by ",
@@ -9779,6 +9877,46 @@
    "path": "/events/stevens-men-s-volleyball-vs-baruch-feb-4-cb86ab/"
   },
   {
+   "id": "eventbrite:2003479033722",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-04T17:00:00-05:00",
+   "end": "2027-02-04T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479033722",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-feb-4-870abd/"
+  },
+  {
+   "id": "eventbrite:2003479286478",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-04T17:00:00-05:00",
+   "end": "2027-02-04T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479286478",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-feb-4-b73e00/"
+  },
+  {
    "id": "seatgeek:18540694",
    "title": "Merrimack Warriors at Saint Peter's Peacocks Womens Basketball",
    "description": "",
@@ -10286,6 +10424,46 @@
    ],
    "free": true,
    "path": "/events/esl-class-feb-11-66fe0b/"
+  },
+  {
+   "id": "eventbrite:2003479034725",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-11T17:00:00-05:00",
+   "end": "2027-02-11T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479034725",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-feb-11-ba8ee8/"
+  },
+  {
+   "id": "eventbrite:2003479287481",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-11T17:00:00-05:00",
+   "end": "2027-02-11T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479287481",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-feb-11-68405c/"
   },
   {
    "id": "eventbrite:2005925783015",
@@ -10940,6 +11118,46 @@
    "path": "/events/exploration-station-in-person-feb-18-506685/"
   },
   {
+   "id": "eventbrite:2003479035728",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-18T17:00:00-05:00",
+   "end": "2027-02-18T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479035728",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-feb-18-ca2a8c/"
+  },
+  {
+   "id": "eventbrite:2003479288484",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-18T17:00:00-05:00",
+   "end": "2027-02-18T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479288484",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-feb-18-344cdf/"
+  },
+  {
    "id": "seatgeek:18540697",
    "title": "Sacred Heart Pioneers at Saint Peter's Peacocks Womens Basketball",
    "description": "",
@@ -11469,6 +11687,26 @@
    ],
    "free": false,
    "path": "/events/taco-tuesdays-at-madd-hatter-feb-23-117b1f/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318420",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
+   "start": "2027-02-24T10:00:00-05:00",
+   "end": "2027-02-24T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318420",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-24-9f6544/"
   }
  ]
 }

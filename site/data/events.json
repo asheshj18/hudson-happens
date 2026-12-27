@@ -1,37 +1,57 @@
 {
- "generated": "2026-12-26T20:09:12.104623-05:00",
+ "generated": "2026-12-27T11:46:01.653714-05:00",
  "sources": {
   "jersey_city_gov": 155,
   "bayonne_library": 381,
   "hoboken_library": 101,
   "stevens": 69,
-  "jc_families": 0,
+  "jc_families": 4,
   "luma": 14,
   "ticketmaster": 11,
   "seatgeek": 20,
-  "eventbrite": 378,
+  "eventbrite": 373,
   "serpapi_google_events": 78
  },
  "events": [
   {
-   "id": "eventbrite:1979284761001",
-   "title": "Foodies + New Friends Weekly: Jersey City | 2026 Dinner Club",
-   "description": "Join us for cozy dinners with locals to share experiences, make new connections, and support local business! Restaurant hopping each week!",
-   "start": "2026-01-01T19:00:00-05:00",
-   "end": "2026-12-31T22:00:00-05:00",
+   "id": "JC Families:105809-1768561200-1798628400@jcfamilies.com",
+   "title": "Liberty Science Center\u2019s New Touch Tank and Climate Time Machine Virtual Reality Experience",
+   "description": "Liberty Science Center introduces two new interactive experiences\u2014the Izzo Family Touch Tank and the Climate Time Machine VR viewfinder\u2014as part of the reimagining of its longtime Our Hudson Home gallery. The Touch Tank features a 29-foot-long, 1,000-gallon, two-level riverscape habitat showcasing seven native Hudson River species, with hands-on encounters guided by trained STEM educators exploring how climate change impacts local marine life. The Climate Time Machine invites visitors to peer through a VR viewfinder overlooking the Hudson River and travel through time from the Ice Age to today ",
+   "start": "2026-01-16T11:00:00-05:00",
+   "end": "2026-12-30T11:00:00-05:00",
    "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "4th Street, Jersey City, NJ 07302",
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
    "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-weekly-jersey-city-2026-dinner-club-tickets-1979284761001",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$109+",
-   "source": "Eventbrite",
+   "url": "https://jcfamilies.com/event/liberty-science-centers-new-touch-tank-and-climate-time-machine-virtual-reality-experience-2/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
    "categories": [
-    "Food & Drink"
+    "Kids & Family"
    ],
    "free": false,
-   "path": "/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/"
+   "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
+  },
+  {
+   "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
+   "title": "Autism 2026",
+   "description": "Autism Conference 2026 \u2013 The World Congress on Autism and Neurodevelopmental Disorders will take place on November 19\u201320, 2026, in London, UK, with virtual participation available. The conference brings together researchers, clinicians, psychologists, therapists, educators, healthcare professionals, and autism specialists to explore the latest developments in autism research, diagnosis, early intervention, neurobiology, behavioral approaches, inclusive education, sensory processing, co-occurring conditions, and lifelong support.\nUnder the theme \u201cAdvancing Research, Care, and Inclusion,\u201d Autism",
+   "start": "2026-11-20T08:00:00-05:00",
+   "end": "2027-11-20T18:00:00-05:00",
+   "all_day": false,
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/autism-2026/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/autism-2026-nov-20-7a94b8/"
   },
   {
    "id": "eventbrite:2002891795276",
@@ -54,109 +74,24 @@
    "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
   },
   {
-   "id": "eventbrite:1406594575239",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
+   "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
+   "title": "The Power of Poison Exhibition at Liberty Science Center",
+   "description": "Whether as a defense against predators, a magical source of immortality, a lethal weapon, or a lifesaving medical treatment, the story of poison is full of surprising turns. \nThis premium exhibition organized by the American Museum of Natural History explores the many facets of poison\u2014its roles in nature, history, myth, health, and forensic science\u2014and shows the immense power of transformation that can be contained in a tiny drop. \nLifelike models and interactive exhibits illustrate how poisons show up in the natural world. The exhibition also features unique live presentations by the Science ",
+   "start": "2026-12-27T10:00:00-05:00",
+   "end": "2027-01-03T17:00:00-05:00",
    "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594575239",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
+   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
+   "city": "Jersey City",
+   "url": "https://jcfamilies.com/event/the-power-of-poison-exhibition-at-liberty-science-center/",
+   "image": null,
+   "price": null,
+   "source": "JC Families",
    "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-26-afdebe/"
-  },
-  {
-   "id": "eventbrite:1831587660999",
-   "title": "Dinner with Entrepreneurs | Hoboken",
-   "description": "Join us for a cozy dinner with entrepreneurs to network, share experiences, and make new connections! Meet your next collaborator here.",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Hoboken, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-hoboken-tickets-1831587660999",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$29+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Food & Drink"
+    "Arts & Culture"
    ],
    "free": false,
-   "path": "/events/dinner-with-entrepreneurs-hoboken-dec-26-7940d3/"
-  },
-  {
-   "id": "eventbrite:1835447215029",
-   "title": "Dinner with Entrepreneurs | Bayonne",
-   "description": "Join us for a cozy dinner with entrepreneurs to network, share experiences, and make new connections! Meet your next collaborator here.",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Bayonne, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/dinner-with-entrepreneurs-bayonne-tickets-1835447215029",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$23+",
-   "source": "Eventbrite",
-   "categories": [
-    "Tech & Business",
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/dinner-with-entrepreneurs-bayonne-dec-26-cf1f5a/"
-  },
-  {
-   "id": "eventbrite:1996323241555",
-   "title": "Tally Ho Customer Appreciation Party",
-   "description": "This one's on us.",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Tally-Ho",
-   "address": "215 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/tally-ho-customer-appreciation-party-tickets-1996323241555",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190084654%2F234542736450%2F1%2Foriginal.20260801-063847?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66ad8dd108c81913a22b44588b1bce13",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/tally-ho-customer-appreciation-party-dec-26-fd0f79/"
-  },
-  {
-   "id": "eventbrite:1986557160945",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-26T19:00:00-05:00",
-   "end": "2026-12-26T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557160945",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-26-aa1e7d/"
+   "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
   },
   {
    "id": "eventbrite:1774166061449",
@@ -11547,6 +11482,26 @@
    ],
    "free": true,
    "path": "/events/city-council-meeting-feb-24-653aee/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318421",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
+   "start": "2027-02-25T10:00:00-05:00",
+   "end": "2027-02-25T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318421",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-feb-25-686958/"
   }
  ]
 }

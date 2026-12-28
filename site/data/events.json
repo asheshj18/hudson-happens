@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-27T11:46:01.653714-05:00",
+ "generated": "2026-12-27T20:50:27.199759-05:00",
  "sources": {
   "jersey_city_gov": 155,
   "bayonne_library": 381,
-  "hoboken_library": 101,
-  "stevens": 69,
+  "hoboken_library": 102,
+  "stevens": 70,
   "jc_families": 4,
   "luma": 14,
   "ticketmaster": 11,
   "seatgeek": 20,
   "eventbrite": 373,
-  "serpapi_google_events": 78
+  "serpapi_google_events": 64
  },
  "events": [
   {
@@ -114,46 +114,6 @@
    "path": "/events/breakfast-with-the-bros-jersey-city-dec-27-c29b3c/"
   },
   {
-   "id": "google:adriennemckayduo20261227jerseycity",
-   "title": "Adrienne McKay Duo",
-   "description": "",
-   "start": "2026-12-27T12:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Hudson House Wedding & Event Venue",
-   "address": "Hudson House Wedding & Event Venue, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.bandsintown.com/e/109008818?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1AGnMf1kGLlw95vnl4F_L7cq_E75lH8jETVCEEfTYPfV0WWXguf2D7uZKPgV7Pp4Ek-XMsUE5dqSilWw",
-   "price": null,
-   "source": "bandsintown.com",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/adrienne-mckay-duo-dec-27-0d9250/"
-  },
-  {
-   "id": "google:bettysbrunchclub20261227jerseycity",
-   "title": "Betty's Brunch Club",
-   "description": "",
-   "start": "2026-12-27T13:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Betty's Ceramics Club",
-   "address": "Betty's Ceramics Club, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.visithudson.org/hcgrouptours/bettys-ceramics-club/",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3ZzMDHNPqd6O22gapyKk00uAWzyar6-0OFfGbt9ukDnjslqMPgfOgNLbUFNGniUyjyf6EFTrLtmxVkWw",
-   "price": null,
-   "source": "visithudson.org",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/betty-s-brunch-club-dec-27-849e6d/"
-  },
-  {
    "id": "eventbrite:1984582762466",
    "title": "Sunday Supper at The Exchange",
    "description": "Unwind Sundays at The Exchange with a $45 Pasta Prix Fixe\u2014your choice of salad, pasta entr\u00e9e, and dessert from 4\u201311 PM.",
@@ -174,46 +134,6 @@
    "path": "/events/sunday-supper-at-the-exchange-dec-27-cacbe0/"
   },
   {
-   "id": "eventbrite:1999108339859",
-   "title": "Live Music: Irish Music Session Every Sunday at The Hutton",
-   "description": "Come join us at The Hutton for a lively Irish session every Sunday!",
-   "start": "2026-12-27T17:00:00-05:00",
-   "end": "2026-12-27T20:00:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/live-music-irish-music-session-every-sunday-at-the-hutton-tickets-1999108339859",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1039750163%2F196151990297%2F1%2Foriginal.20250527-152612?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.895833333333&fp-y=0.475247524752&s=d4846f37b74a72b5237fcf3a8e5a7891",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music"
-   ],
-   "free": true,
-   "path": "/events/live-music-irish-music-session-every-sunday-at-the-hutt-dec-27-976360/"
-  },
-  {
-   "id": "google:livemusicirishmusicsession20261227jerseycity",
-   "title": "Live Music: Irish Music Session",
-   "description": "",
-   "start": "2026-12-27T17:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Hutton Restaurant and Bar",
-   "address": "The Hutton Restaurant and Bar, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/the-hutton-bar-and-grill-225-hutton-st-jersey-city-nj-07307-us/live-music-irish-music-session-every-sunday-at-the-hutton/2187100545220678/",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCJWAq8wTrjJ-IjJ6NLFXltCTWi4Wd8ql-GxT-EchMcy49TsvN30I0kIxlbadZ-uo1zHD9IGVUB47sk78",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/live-music-irish-music-session-dec-27-710948/"
-  },
-  {
    "id": "eventbrite:1986557161948",
    "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
    "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
@@ -232,46 +152,6 @@
    ],
    "free": false,
    "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-27-5ca5d8/"
-  },
-  {
-   "id": "google:beginnerfriendlycampaign20261227hoboken",
-   "title": "Beginner Friendly Campaign",
-   "description": "",
-   "start": "2026-12-27T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Play! Hoboken",
-   "address": "Play! Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Play%21+Hoboken&ludocid=5615373856709654540&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhM22H8KHXRn_iRiJ0p_8fRkXuldpQEM2FN-6_7POgMsGGd250si8waleE04pD-5ubkH5NtNOgyzHudjk",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/beginner-friendly-campaign-dec-27-d4c9e4/"
-  },
-  {
-   "id": "google:jazzjamsessionwithdrummerwinardharper20261227jerseycity",
-   "title": "Jazz Jam session with drummer Winard Harper",
-   "description": "",
-   "start": "2026-12-27T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Moore's Place",
-   "address": "Moore's Place, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/moores-lounge-189-monticello-ave-jersey-city-nj-07304-us/jazz-jam-session-with-drummer-winard-harper-every-sun-eve-no-cover/1078870051873432/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-VK_7ObeL2QKZ96P_EKcIGArtokBx1YuuJloyGK4PZjqap-F5KhR621d5oFFiGYNBQBfP1cFCrS6zd78",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/jazz-jam-session-with-drummer-winard-harper-dec-27-796fa7/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18165338",
@@ -610,7 +490,7 @@
    "address": "Bayonne Public Library, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b306518d12e2e8df014b7ee/images/v4nU8k6Vf3r3CZLm7ZJMzMfzppiCcQCm1BXWXFVWD58.jpg",
+   "image": "https://serpapi.com/searches/6b31c0537d1a13ccd1d49158/images/H4OnP-w9l11im2VpiVDCmszzV7mZcK0qopZKGRSG-RA.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -1451,8 +1331,8 @@
    "path": "/events/hoboken-new-years-eve-bar-crawl-2027-dec-31-7708cd/"
   },
   {
-   "id": "google:nyedinnerontheterrace20261231jerseycity",
-   "title": "NYE Dinner on the Terrace",
+   "id": "google:nyerooftoppartyreservations20261231jerseycity",
+   "title": "NYE Rooftop Party & Reservations!",
    "description": "",
    "start": "2026-12-31T17:00:00-05:00",
    "end": null,
@@ -1465,10 +1345,10 @@
    "price": null,
    "source": "njmonthly.com",
    "categories": [
-    "Food & Drink"
+    "Nightlife"
    ],
    "free": false,
-   "path": "/events/nye-dinner-on-the-terrace-dec-31-6e9726/"
+   "path": "/events/nye-rooftop-party-reservations-dec-31-042534/"
   },
   {
    "id": "google:kidsrockinnyeparty20261231hoboken",
@@ -1498,13 +1378,13 @@
    "start": "2026-12-31T17:00:00-05:00",
    "end": null,
    "all_day": false,
-   "venue": "Texas Arizona",
-   "address": "Texas Arizona, Hoboken, NJ",
+   "venue": "The Shannon",
+   "address": "The Shannon, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2003959632205?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSduMEqfXitfnf4E6pZItsxEZFQy5jrsJK8TGbTBDAU_1upQf2txWv7e5VT2JRgBgu7GM4TttQoY7r5xpk",
+   "url": "https://www.google.com/search?q=The+Shannon&ludocid=16976315709736305058&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR814nP_p-yfnbKUlPE1zqniKHY7jWrJshR976_ozaY28TkNLy5NzMqFuoPr_FqEgIKowQA9HIUhE_aw5s",
    "price": null,
-   "source": "Eventbrite",
+   "source": "Google Events",
    "categories": [
     "Nightlife"
    ],
@@ -1675,8 +1555,8 @@
    "path": "/events/atelier-nye-buffet-dec-31-a6ef1c/"
   },
   {
-   "id": "google:nyecomedyshow20261231jerseycity",
-   "title": "NYE Comedy Show",
+   "id": "google:nyecomedyshow8pm20261231jerseycity",
+   "title": "NYE Comedy Show 8PM",
    "description": "",
    "start": "2026-12-31T20:00:00-05:00",
    "end": null,
@@ -1692,29 +1572,7 @@
     "Comedy"
    ],
    "free": false,
-   "path": "/events/nye-comedy-show-dec-31-f5502a/"
-  },
-  {
-   "id": "google:newyearsevemusicartparty20261231jerseycity",
-   "title": "New Years Eve Music + Art Party",
-   "description": "",
-   "start": "2026-12-31T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "SMUSH Gallery",
-   "address": "SMUSH Gallery, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://feverup.com/m/874665?utm_source=google&utm_medium=live_events-&utm_campaign=874665_dss&channel_id=FVR_MKT&session_id=655369423&date=2026-12-31&bf=itemised",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR0qwpnDm0kJ4V_16NqQDGdsYRoCwM7VzM5Yk7Mp4kaN-bN4uKyyfMFv8IEW1QsOmb_b9TIp3qkY0F9Tc",
-   "price": null,
-   "source": "feverup.com",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/new-years-eve-music-art-party-dec-31-5a2d2d/"
+   "path": "/events/nye-comedy-show-8pm-dec-31-608b90/"
   },
   {
    "id": "google:nyeatriverstreetgarage20261231hoboken",
@@ -1775,6 +1633,46 @@
    ],
    "free": false,
    "path": "/events/nye-2027-dec-31-3a92d3/"
+  },
+  {
+   "id": "google:newyearseveparty20261231hoboken",
+   "title": "New Years Eve Party",
+   "description": "",
+   "start": "2026-12-31T20:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "The Hoboken Biergarten",
+   "address": "The Hoboken Biergarten, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=The+Hoboken+Biergarten&ludocid=12638639175150184445&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b31c03b4e12bd7f64c6665d/images/e8IJ7rOcMz2RH7L9KKsSrEW015UBfiAEqH_YYqYLAZA.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/new-years-eve-party-dec-31-66f6c8/"
+  },
+  {
+   "id": "google:newyearseve202720261231jerseycity",
+   "title": "NEW YEARS EVE 2027",
+   "description": "",
+   "start": "2026-12-31T20:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Battello - Italian Restaurant / Wedding & Events Venue",
+   "address": "Battello - Italian Restaurant / Wedding & Events Venue, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://battello.yapsody.com/event/index/879403/NEW-YEARS-EVE-2027",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbIdHGoNrFpfV9bekDWKaIDPpz7V8dWj7ARwRSUJ3ECYbdkToeAFTqMauD2UkZLBOw0kWBIvILNaNal_w",
+   "price": null,
+   "source": "battello.yapsody.com",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/new-years-eve-2027-dec-31-4b705e/"
   },
   {
    "id": "google:newyearseve20261231hoboken",
@@ -2029,7 +1927,7 @@
    "address": "JJ Sports Bar, Jersey City, NJ",
    "city": "Jersey City",
    "url": "https://www.google.com/search?q=JJ+Sports+Bar&ludocid=17129668909350651147&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-QE5VNSpXA7taVcHeW2OjzaQaIwmGCPaAhGtOVhbe2brn6eeC9qXe7xiY1Rs26ucEkTCBnPLlf8Pv5fE",
+   "image": "https://serpapi.com/searches/6b31c03145e422b4a1059be3/images/glf5DCch8gHK4SqOUwnPdvrcx1iDhN9IXFl5e8lVW5s.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -2079,26 +1977,6 @@
    "path": "/events/the-lola-nye-party-dec-31-c59f63/"
   },
   {
-   "id": "google:newyearseveparty20261231hoboken",
-   "title": "New Years Eve Party",
-   "description": "",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Shannon",
-   "address": "The Shannon, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2003999463341?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTeQbICo4oTvmPKBpx9g2TyC39YW1K-xBWhVlNzaybT802oyrWMm9nmCjqDqiti5EP9u7jnYX5gm70zRuU",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/new-years-eve-party-dec-31-66f6c8/"
-  },
-  {
    "id": "google:newyearsevemasquerade20261231hoboken",
    "title": "New Year's Eve Masquerade",
    "description": "",
@@ -2117,6 +1995,26 @@
    ],
    "free": false,
    "path": "/events/new-year-s-eve-masquerade-dec-31-163fbe/"
+  },
+  {
+   "id": "google:newyearseve5houropenbarbuffet20261231hoboken",
+   "title": "New Years Eve: 5 Hour Open Bar & Buffet",
+   "description": "",
+   "start": "2026-12-31T21:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "The Shepherd & the Knucklehead of Hoboken",
+   "address": "The Shepherd & the Knucklehead of Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2005100156544?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRDmbeojsi0U4M0Pn9LAYm6vxSFMcmyKzn09FGbaAMrmK692fyCOjC76-dsb0rTZOhl3nK8oWmxEsYtRG4",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/new-years-eve-5-hour-open-bar-buffet-dec-31-6bbd10/"
   },
   {
    "id": "eventbrite:2007016949724",
@@ -2149,7 +2047,7 @@
    "address": "Hoboken Historical Museum, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.google.com/search?q=Hoboken+Historical+Museum&ludocid=8891198615277564082&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b30650566900e128c5b8e1e/images/qi1Hr64TBKgRELKK70IKrsk9-2LoCUNALjh_y84C1sg.jpg",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSysd47KOlsVSIV4B7Qk0gqK-eFnExwwaS_2tZ9eNZEmLOMBbKuVUJHkaIDLLo0Rest3RRJUbnC7RuOOPs",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -2335,7 +2233,7 @@
    "address": "Madd Hatter Hoboken, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b30650566900e128c5b8e1e/images/nIsqRhcdXFkPEkS8jS9HrzTsADtWiD1QmawTE2Ht_0c.jpg",
+   "image": "https://serpapi.com/searches/6b31c03b4e12bd7f64c6665d/images/UVTb79dV3htJLtYpLv7SCAW5CqysYaYEBjn7Sm0IQNc.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -2426,26 +2324,6 @@
    "path": "/events/meet-for-coffee-jan-2-5b8044/"
   },
   {
-   "id": "google:meetforcoffee20270102hoboken",
-   "title": "Meet for coffee",
-   "description": "",
-   "start": "2027-01-02T13:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Dear Maud",
-   "address": "Dear Maud, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.forbes.com/sites/alywalansky/2025/06/11/new-york-city-celebrity-hotspot-caf-maud-to-open-upper-east-side-location/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTf56CwT7a2PX3e_c9_HbVxN4EY_-rcXO4yEbdhd4V-Y9c95c3chscQ4QhqVYQMk-MHeQs5Th5qPz5Hqfw",
-   "price": null,
-   "source": "forbes.com",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/meet-for-coffee-jan-2-1b922e/"
-  },
-  {
    "id": "eventbrite:1406594605329",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -2517,15 +2395,36 @@
    "venue": "Willie McBride\u2019s",
    "address": "Willie McBride\u2019s, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Willie+McBride%E2%80%99s&ludocid=8162576473449026667&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxP4eM2KHSTnkuF1TuUvswyP1AknCDn_acNbrmmV9VryklMaJwjTFb74cG-7JggfdkyVGwJrEGipYRyrg",
+   "url": "https://www.bandsintown.com/e/109082114?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFSe1C70y7wNU0RDd1Ow7R17zM8IKBYzgF8J3JK4qu6Jftu1xxkUnCawcVigkhZhK401peS8YwoOIYyI0",
    "price": null,
-   "source": "Google Events",
+   "source": "bandsintown.com",
    "categories": [
-    "Community"
+    "Music"
    ],
    "free": false,
    "path": "/events/willie-mcbride-s-jan-2-440d77/"
+  },
+  {
+   "id": "google:danceparty20270102jerseycity",
+   "title": "Dance Party",
+   "description": "",
+   "start": "2027-01-02T23:30:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVvMaplovSszchhMH4hIPSyOjn14V6SxXacuT9QARfUZpHlGPIf8atVFrLgagq037yFjTqvjma8jgZmVk",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Arts & Culture",
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/dance-party-jan-2-5cc053/"
   },
   {
    "id": "luma:evt-reBnlHL4UEGuVoL",
@@ -2687,6 +2586,26 @@
    ],
    "free": false,
    "path": "/events/beginner-salsa-jan-3-634cb7/"
+  },
+  {
+   "id": "google:jazzjamsessionwithdrummerwinardharper20270103jerseycity",
+   "title": "Jazz Jam session with drummer Winard Harper",
+   "description": "",
+   "start": "2027-01-03T20:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Moore's Place",
+   "address": "Moore's Place, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.facebook.com/events/moores-lounge-189-monticello-ave-jersey-city-nj-07304-us/jazz-jam-session-with-drummer-winard-harper-every-sun-eve-no-cover/1078870055206765/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR-VK_7ObeL2QKZ96P_EKcIGArtokBx1YuuJloyGK4PZjqap-F5KhR621d5oFFiGYNBQBfP1cFCrS6zd78",
+   "price": null,
+   "source": "Facebook",
+   "categories": [
+    "Music"
+   ],
+   "free": false,
+   "path": "/events/jazz-jam-session-with-drummer-winard-harper-jan-3-ef0162/"
   },
   {
    "id": "google:sundaynightfever20270103jerseycity",
@@ -4572,26 +4491,6 @@
    "path": "/events/writers-circle-monthly-meet-up-jan-11-9ed9e0/"
   },
   {
-   "id": "google:noelsagermantrioplusjamsession20270111jerseycity",
-   "title": "NOEL SAGERMAN TRIO PLUS JAM SESSION",
-   "description": "",
-   "start": "2027-01-11T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Brightside Tavern",
-   "address": "The Brightside Tavern, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=The+Brightside+Tavern&ludocid=1144250280380696930&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN3zLU8DJp1JjwOyHTcpyjBvGK0bnGOc7_Wbn39ZDEj9lGEHAbWAYHBRBU9mZI9t1dxbKPU5Ehx0Zgkzs",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/noel-sagerman-trio-plus-jam-session-jan-11-291016/"
-  },
-  {
    "id": "City of Jersey City:21468377",
    "title": "JCCS Court Outreach @ Prevention Links",
    "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
@@ -6038,26 +5937,6 @@
    "path": "/events/dance-party-at-madd-hatter-jan-16-34b173/"
   },
   {
-   "id": "google:strangersstoppingstrangersintheplanetarium20270116jerseycity",
-   "title": "Strangers Stopping Strangers in the Planetarium",
-   "description": "",
-   "start": "2027-01-16T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Liberty Science Center",
-   "address": "Liberty Science Center, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/2005086778530?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrBiRpeMGp_cOfK-gz8g24mR3p-2YAC6r0QYxqqfjIA4F5YOhDof3DmJPUUtv8P4HIxux4OnzxlJF3uVU",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/strangers-stopping-strangers-in-the-planetarium-jan-16-17caba/"
-  },
-  {
    "id": "google:salsafeveron2social20270116jerseycity",
    "title": "Salsa Fever On2 Social",
    "description": "",
@@ -7319,26 +7198,6 @@
    "path": "/events/dance-party-at-madd-hatter-jan-22-2fdf7c/"
   },
   {
-   "id": "google:candlelighttributetofleetwoodmac20270122jerseycity",
-   "title": "Candlelight: Tribute to Fleetwood Mac",
-   "description": "",
-   "start": "2027-01-22T20:45:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Saint Peter's University Events Company",
-   "address": "Saint Peter's University Events Company, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.pcs.org/events/candlelight-tribute-fleetwood-mac",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV6rv-62Scj0LZQ7obynU0hegcxPhwsrI0aWUH5TFRM73wpTZkDTGw-IpW6cuG8pT1rbONO_0wC7GgiaU",
-   "price": null,
-   "source": "pcs.org",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/candlelight-tribute-to-fleetwood-mac-jan-22-62e334/"
-  },
-  {
    "id": "eventbrite:2006676090204",
    "title": "Storytime with Laura - Saturday",
    "description": "Storytime with Laura Saturdays at 9am at Little City Books! $10",
@@ -7868,26 +7727,6 @@
    "path": "/events/intuitive-tarot-card-reading-jan-25-73d17b/"
   },
   {
-   "id": "google:noelsagermantrioplusjamsession20270125jerseycity",
-   "title": "Noel Sagerman Trio Plus Jam Session",
-   "description": "",
-   "start": "2027-01-25T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Brightside Tavern",
-   "address": "The Brightside Tavern, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=The+Brightside+Tavern&ludocid=1144250280380696930&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN3zLU8DJp1JjwOyHTcpyjBvGK0bnGOc7_Wbn39ZDEj9lGEHAbWAYHBRBU9mZI9t1dxbKPU5Ehx0Zgkzs",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/noel-sagerman-trio-plus-jam-session-jan-25-1e4717/"
-  },
-  {
    "id": "City of Jersey City:21468526",
    "title": "JCCS Court Outreach @ Grace Community Services",
    "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
@@ -8410,6 +8249,26 @@
    ],
    "free": false,
    "path": "/events/tequila-margarita-experience-at-living-room-bar-jan-27-cd5b0d/"
+  },
+  {
+   "id": "google:tequilamargaritaexperience20270127hoboken",
+   "title": "Tequila & Margarita Experience",
+   "description": "",
+   "start": "2027-01-27T18:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "W Hoboken",
+   "address": "W Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2006342745160?aff=ebdiglgoogleliveevents",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbImaHfLzG9RyuVjthDw-5uIFpjgkk09mKoH1RFUkcd1S0QxQsINjI075303kJasRxmBSwc716a2YQjW4",
+   "price": null,
+   "source": "Eventbrite",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/tequila-margarita-experience-jan-27-785cfa/"
   },
   {
    "id": "eventbrite:2007633741565",
@@ -9046,26 +8905,6 @@
    "path": "/events/vision-board-making-jan-30-eb52d5/"
   },
   {
-   "id": "google:thejazzroomajourneytotheheartofneworleans20270130jerseycity",
-   "title": "The Jazz Room: A Journey to the Heart of New Orleans",
-   "description": "",
-   "start": "2027-01-30T18:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Saint Peter's University",
-   "address": "Saint Peter's University, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://eventseeker.com/jersey-city/573095987-the-jazz-room-a-journey-to-the-heart-of-new-orleans",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEOb_OXHDoM7EvCAV_yPhdldQcsJ4LUHIeUWUOz-9_X7FnFSC1lZOiEIevnAqI6W_aIELSAbDe37HEsbY",
-   "price": null,
-   "source": "eventseeker.com",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/the-jazz-room-a-journey-to-the-heart-of-new-orleans-jan-30-6cb0ed/"
-  },
-  {
    "id": "eventbrite:1406594725689",
    "title": "Dance Party at Madd Hatter",
    "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
@@ -9086,46 +8925,6 @@
    ],
    "free": true,
    "path": "/events/dance-party-at-madd-hatter-jan-30-d17a1a/"
-  },
-  {
-   "id": "google:laurahulljazztrioreturns20270130jerseycity",
-   "title": "Laura Hull Jazz Trio Returns",
-   "description": "",
-   "start": "2027-01-30T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Maddy Rose Jersey City",
-   "address": "Maddy Rose Jersey City, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://patch.com/new-jersey/jersey-city/calendar/event/20270130/b028075b-f10c-4a23-897c-69c0da7e0078/laura-hull-jazz-trio-returns-to-maddy-rose-restaurant-at-liberty-house",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVsrXgZp7gpR0UOKolfu76MSjuTu9LfLrF2IcAre8_RS7XVwzWGEut1hi2328nsi2ltCAQAT0t552gOPg",
-   "price": null,
-   "source": "Patch",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/laura-hull-jazz-trio-returns-jan-30-c0dfd6/"
-  },
-  {
-   "id": "google:thejazzroomneworleans20270130jerseycity",
-   "title": "The Jazz Room: New Orleans",
-   "description": "",
-   "start": "2027-01-30T20:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Saint Peter's University Events Company",
-   "address": "Saint Peter's University Events Company, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Saint+Peter%27s+University+Events+Company&ludocid=7662620275376731451&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRFQyt-uILiD1AerYBsdHbvHpYT9MUakoSX2s1KrrhOc852ssy5fGJE_M3GlOZCfA9ph9XD0wFlh7mZ2Eo",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/the-jazz-room-new-orleans-jan-30-0f4482/"
   },
   {
    "id": "eventbrite:2007084067475",
@@ -10843,7 +10642,7 @@
    "address": "Bayonne Public Library, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b306518d12e2e8df014b7ee/images/60OhUIvT2RSk89GixDuSvGWLlgvRWIEi6SA0fMHAcvo.jpg",
+   "image": "https://serpapi.com/searches/6b31c0537d1a13ccd1d49158/images/2oHQRldAf3w3khfth6wMGFwjMICwYPvbEMjNo27QUxs.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -11029,7 +10828,7 @@
    "address": "The Well & Grill, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=The+Well+%26+Grill&ludocid=10116056019807360396&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b306518d12e2e8df014b7ee/images/nYhGQchJfWI6R0sHspJqgfyeEoiZFtrP7FiGIThDd68.jpg",
+   "image": "https://serpapi.com/searches/6b31c0537d1a13ccd1d49158/images/epHyhu_yOM5RyvSQQNUx8CzYMceX-Nxcanp8L-cLQVs.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -11502,6 +11301,68 @@
    ],
    "free": true,
    "path": "/events/esl-class-feb-25-686958/"
+  },
+  {
+   "id": "eventbrite:2003479036731",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-25T17:00:00-05:00",
+   "end": "2027-02-25T23:00:00-05:00",
+   "all_day": false,
+   "venue": "The Ashford",
+   "address": "145 Newark Avenue, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479036731",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-feb-25-f337d7/"
+  },
+  {
+   "id": "eventbrite:2003479289487",
+   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
+   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
+   "start": "2027-02-25T17:00:00-05:00",
+   "end": "2027-02-25T23:00:00-05:00",
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479289487",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": true,
+   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-feb-25-09ebfa/"
+  },
+  {
+   "id": "eventbrite:1406594825989",
+   "title": "Dance Party at Madd Hatter",
+   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "start": "2027-02-25T19:00:00-05:00",
+   "end": "2027-02-25T22:00:00-05:00",
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "221 Washington Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594825989",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Music",
+    "Arts & Culture",
+    "Nightlife"
+   ],
+   "free": true,
+   "path": "/events/dance-party-at-madd-hatter-feb-25-ffc20d/"
   }
  ]
 }

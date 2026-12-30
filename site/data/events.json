@@ -1,58 +1,18 @@
 {
- "generated": "2026-12-29T21:23:24.584904-05:00",
+ "generated": "2026-12-30T12:25:27.021583-05:00",
  "sources": {
-  "jersey_city_gov": 158,
+  "jersey_city_gov": 157,
   "bayonne_library": 380,
   "hoboken_library": 99,
   "stevens": 71,
   "jc_families": 4,
   "luma": 16,
-  "ticketmaster": 13,
-  "seatgeek": 22,
-  "eventbrite": 417,
+  "ticketmaster": 14,
+  "seatgeek": 23,
+  "eventbrite": 365,
   "serpapi_google_events": 75
  },
  "events": [
-  {
-   "id": "eventbrite:1979284761001",
-   "title": "Foodies + New Friends Weekly: Jersey City | 2026 Dinner Club",
-   "description": "Join us for cozy dinners with locals to share experiences, make new connections, and support local business! Restaurant hopping each week!",
-   "start": "2026-01-01T19:00:00-05:00",
-   "end": "2026-12-31T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "4th Street, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-weekly-jersey-city-2026-dinner-club-tickets-1979284761001",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$109+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/"
-  },
-  {
-   "id": "JC Families:105809-1768561200-1798628400@jcfamilies.com",
-   "title": "Liberty Science Center\u2019s New Touch Tank and Climate Time Machine Virtual Reality Experience",
-   "description": "Liberty Science Center introduces two new interactive experiences\u2014the Izzo Family Touch Tank and the Climate Time Machine VR viewfinder\u2014as part of the reimagining of its longtime Our Hudson Home gallery. The Touch Tank features a 29-foot-long, 1,000-gallon, two-level riverscape habitat showcasing seven native Hudson River species, with hands-on encounters guided by trained STEM educators exploring how climate change impacts local marine life. The Climate Time Machine invites visitors to peer through a VR viewfinder overlooking the Hudson River and travel through time from the Ice Age to today ",
-   "start": "2026-01-16T11:00:00-05:00",
-   "end": "2026-12-30T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "address": "Waterfront Montesoori, 150 Warren St., Suite 108, Jersey City, NJ, United States",
-   "city": "Jersey City",
-   "url": "https://jcfamilies.com/event/liberty-science-centers-new-touch-tank-and-climate-time-machine-virtual-reality-experience-2/",
-   "image": null,
-   "price": null,
-   "source": "JC Families",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": false,
-   "path": "/events/liberty-science-centers-new-touch-tank-and-climate-time-jan-16-6421f3/"
-  },
   {
    "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
    "title": "Autism 2026",
@@ -114,26 +74,6 @@
    "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
   },
   {
-   "id": "eventbrite:1397814694379",
-   "title": "Taco Tuesdays at Madd Hatter",
-   "description": "Unlimited Tacos every Tuesday at the madd hatter",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/taco-tuesdays-at-madd-hatter-tickets-1397814694379",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1046383773%2F1927671691523%2F1%2Foriginal.20250605-061908?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481082800663&fp-y=0.555270522388&s=5600ffa6cc73c5e57593a6505864a6a3",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/taco-tuesdays-at-madd-hatter-dec-29-5e3244/"
-  },
-  {
    "id": "eventbrite:1984580531794",
    "title": "Taco & Tequila Tuesdays at The Exchange",
    "description": "Kick off your Tuesdays with $6 chef\u2011selected tacos and $12 house margaritas from 4\u20137 PM at The Exchange\u2014your perfect midweek flavor break.",
@@ -152,26 +92,6 @@
    ],
    "free": true,
    "path": "/events/taco-tequila-tuesdays-at-the-exchange-dec-29-5dba25/"
-  },
-  {
-   "id": "eventbrite:1986557163954",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-29T19:00:00-05:00",
-   "end": "2026-12-29T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557163954",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-29-a9d8a9/"
   },
   {
    "id": "hoboken-library:18054244",
@@ -194,26 +114,6 @@
    ],
    "free": true,
    "path": "/events/art-with-liz-lecture-and-workshop-dec-30-326b0a/"
-  },
-  {
-   "id": "hoboken-library:17979587",
-   "title": "Toddler Story Time",
-   "description": "Through reading, talking, singing, and dancing, Toddler Story Time helps your little one develop their early literacy skills with a focus on phonological awareness, vocabulary expansion, and print awareness.\n\nAttending story times regularly helps prep your toddler for the transition to preschool as they develop the necessary listening and social skills they\u2019ll need in the classroom.\n\nThis program is geared for children 18 months to 3 years old.\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
-   "start": "2026-12-30T10:30:00-05:00",
-   "end": "2026-12-30T11:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/17979587",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Toddler_Story_Time.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family"
-   ],
-   "free": true,
-   "path": "/events/toddler-story-time-dec-30-70189a/"
   },
   {
    "id": "eventbrite:1986851362911",
@@ -1059,7 +959,7 @@
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/new-years-eve-masquerade-at-tally-ho-tickets-1996323803235",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198447950%2F234542736450%2F1%2Foriginal.20261121-150156?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.015&fp-y=0.487&s=0fc08c16d46f40fd5be65b8587adfda2",
-   "price": "$45+",
+   "price": "$47+",
    "source": "Eventbrite",
    "categories": [
     "Community"
@@ -1099,7 +999,7 @@
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/ainsworth-hoboken-nye-27-hob-tickets-1995098893497",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194939461%2F3016026460231%2F1%2Foriginal.20261002-203339?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=19f87fcb92f7ea7b5ad9ea926b9ce235",
-   "price": "$40+",
+   "price": "$52+",
    "source": "Eventbrite",
    "categories": [
     "Music"
@@ -1126,6 +1026,26 @@
    ],
    "free": false,
    "path": "/events/2027-posh-w-hotel-vip-hoboken-new-year-s-eve-party-dec-31-5b3f2e/"
+  },
+  {
+   "id": "eventbrite:2001695157099",
+   "title": "2027 Posh W Hotel Hoboken New Year's Eve Party",
+   "description": "Join us for a swanky New Year's Eve Party in Hoboken. Posh brings you 4hrs of prepaid drinks, top Hoboken DJs & LED Countdown experience.",
+   "start": "2026-12-31T21:00:00-05:00",
+   "end": "2027-01-01T01:30:00-05:00",
+   "all_day": false,
+   "venue": "W Hotel Hoboken",
+   "address": "225 River St, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/2027-posh-w-hotel-hoboken-new-years-eve-party-tickets-2001695157099",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198630785%2F401761721573%2F1%2Foriginal.20261124-185611?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.894&fp-y=0.913&s=778903b9af4f9407a2b0e618f4ae3608",
+   "price": "$124+",
+   "source": "Eventbrite",
+   "categories": [
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/2027-posh-w-hotel-hoboken-new-year-s-eve-party-dec-31-9e38ce/"
   },
   {
    "id": "eventbrite:1991466300313",

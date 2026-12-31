@@ -1,18 +1,38 @@
 {
- "generated": "2026-12-30T21:04:38.170798-05:00",
+ "generated": "2026-12-31T12:38:15.533758-05:00",
  "sources": {
   "jersey_city_gov": 157,
-  "bayonne_library": 380,
+  "bayonne_library": 377,
   "hoboken_library": 96,
   "stevens": 70,
   "jc_families": 3,
-  "luma": 16,
+  "luma": 15,
   "ticketmaster": 14,
   "seatgeek": 23,
-  "eventbrite": 364,
+  "eventbrite": 363,
   "serpapi_google_events": 55
  },
  "events": [
+  {
+   "id": "eventbrite:1979284761001",
+   "title": "Foodies + New Friends Weekly: Jersey City | 2026 Dinner Club",
+   "description": "Join us for cozy dinners with locals to share experiences, make new connections, and support local business! Restaurant hopping each week!",
+   "start": "2026-01-01T19:00:00-05:00",
+   "end": "2026-12-31T22:00:00-05:00",
+   "all_day": false,
+   "venue": "Restaurant of the Week",
+   "address": "4th Street, Jersey City, NJ 07302",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/foodies-new-friends-weekly-jersey-city-2026-dinner-club-tickets-1979284761001",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
+   "price": "$109+",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/"
+  },
   {
    "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
    "title": "Autism 2026",
@@ -72,67 +92,6 @@
    ],
    "free": false,
    "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
-  },
-  {
-   "id": "eventbrite:1986851460202",
-   "title": "Wine Wednesday at The Exchange \u2013 Sip with Skyline Views",
-   "description": "Enjoy 15% off bottles of wine and $15 local cheese plates every Wednesday, 4\u201311 PM, with Manhattan skyline views.",
-   "start": "2026-12-30T16:00:00-05:00",
-   "end": "2026-12-30T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/wine-wednesday-at-the-exchange-sip-with-skyline-views-tickets-1986851460202",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1132150203%2F2894508074541%2F1%2Foriginal.20250923-015933?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=91ecb775a8a4b6d778354dc1a9f69adf",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/wine-wednesday-at-the-exchange-sip-with-skyline-views-dec-30-24a6bc/"
-  },
-  {
-   "id": "eventbrite:1986557164957",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-30T19:00:00-05:00",
-   "end": "2026-12-30T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557164957",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-30-d15716/"
-  },
-  {
-   "id": "google:nyekidsparty20261231hoboken",
-   "title": "NYE Kid's Party",
-   "description": "",
-   "start": "2026-12-31T10:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Hoboken Biergarten",
-   "address": "The Hoboken Biergarten, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=The+Hoboken+Biergarten&ludocid=12638639175150184445&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRA2qA43W49QARKu1ZKo95vXXJuiW-7QuYbQVW7Sq47drw8SLu6ta4Wh2_lF0jja3w3r7xRXYx4GgnraeU",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Kids & Family",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/nye-kid-s-party-dec-31-63c726/"
   },
   {
    "id": "eventbrite:1986851363914",
@@ -734,7 +693,7 @@
    "city": "Hoboken",
    "url": "https://www.eventbrite.com/e/2027-posh-w-hotel-vip-hoboken-new-years-eve-party-tickets-1988898225131",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198631141%2F401761721573%2F1%2Foriginal.20261124-190116?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.837&fp-y=0.854&s=f84b7f4ca23369199dadccd16bdffd7f",
-   "price": "$214+",
+   "price": "$229+",
    "source": "Eventbrite",
    "categories": [
     "Nightlife"
@@ -8323,26 +8282,6 @@
    "path": "/events/jersey-city-connects-arsenal-vs-manchester-city-watch-p-jan-31-b404bb/"
   },
   {
-   "id": "luma:evt-B7Ev4gsLEsFw3Ex",
-   "title": "Krayon Kare: Play & Connect",
-   "description": "",
-   "start": "2027-01-31T14:00:00-05:00",
-   "end": "2027-01-31T17:00:00-05:00",
-   "all_day": false,
-   "venue": "206 Van Vorst St 2nd floor",
-   "address": "206 Van Vorst St 2nd floor, Jersey City, NJ 07302, USA",
-   "city": "Jersey City",
-   "url": "https://lu.ma/9lj5i9nl",
-   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-17.png",
-   "price": "Free",
-   "source": "Luma",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/krayon-kare-play-connect-jan-31-243b70/"
-  },
-  {
    "id": "ticketmaster:Z7r9jZ1AAA6-f",
    "title": "Saint Peters Peacocks Mens Basketball vs. Niagra University Purple Eagles Mens Basketball",
    "description": "",
@@ -11065,6 +11004,26 @@
    ],
    "free": false,
    "path": "/events/jimmy-o-yang-feb-27-a10338/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318423",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
+   "start": "2027-03-01T10:00:00-05:00",
+   "end": "2027-03-01T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Classroom A, Classroom B, Classrooms C&D",
+   "address": "Classroom A, Classroom B, Classrooms C&D",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318423",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-mar-1-a30b95/"
   }
  ]
 }

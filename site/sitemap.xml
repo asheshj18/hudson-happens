@@ -1,12 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://hudsonhappens.com/</loc></url>
+  <url><loc>https://hudsonhappens.com/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/</loc></url>
   <url><loc>https://hudsonhappens.com/events/autism-2026-nov-20-7a94b8/</loc></url>
   <url><loc>https://hudsonhappens.com/events/holiday-spirits-at-the-exchange-dec-1-6c518a/</loc></url>
   <url><loc>https://hudsonhappens.com/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/</loc></url>
-  <url><loc>https://hudsonhappens.com/events/wine-wednesday-at-the-exchange-sip-with-skyline-views-dec-30-24a6bc/</loc></url>
-  <url><loc>https://hudsonhappens.com/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-30-d15716/</loc></url>
-  <url><loc>https://hudsonhappens.com/events/nye-kid-s-party-dec-31-63c726/</loc></url>
   <url><loc>https://hudsonhappens.com/events/power-lunch-for-people-on-the-go-dec-31-0f7fd2/</loc></url>
   <url><loc>https://hudsonhappens.com/events/family-new-year-s-eve-party-in-jersey-city-kids-nye-cel-dec-31-ed6b3f/</loc></url>
   <url><loc>https://hudsonhappens.com/events/nye-kid-s-party-session-2-dec-31-8dfa6f/</loc></url>
@@ -24,6 +22,7 @@
   <url><loc>https://hudsonhappens.com/events/nye-dinner-dec-31-b10a0d/</loc></url>
   <url><loc>https://hudsonhappens.com/events/dance-party-at-madd-hatter-dec-31-5219f3/</loc></url>
   <url><loc>https://hudsonhappens.com/events/new-year-s-eve-comedy-show-at-pet-shop-dec-31-9aed79/</loc></url>
+  <url><loc>https://hudsonhappens.com/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-31-2ffebb/</loc></url>
   <url><loc>https://hudsonhappens.com/events/new-year-s-eve-all-the-glitter-dec-31-31c762/</loc></url>
   <url><loc>https://hudsonhappens.com/events/journal-square-laughs-free-weekly-standup-comedy-dec-31-e91de7/</loc></url>
   <url><loc>https://hudsonhappens.com/events/green-rock-hoboken-new-years-eve-party-2027-dec-31-9a8e8c/</loc></url>
@@ -102,6 +101,7 @@
   <url><loc>https://hudsonhappens.com/events/toddler-story-time-jan-6-167678/</loc></url>
   <url><loc>https://hudsonhappens.com/events/afternoon-story-time-jan-6-643fb4/</loc></url>
   <url><loc>https://hudsonhappens.com/events/move-play-wednesday-jan-6-5137d1/</loc></url>
+  <url><loc>https://hudsonhappens.com/events/wine-wednesday-at-the-exchange-sip-with-skyline-views-jan-6-467150/</loc></url>
   <url><loc>https://hudsonhappens.com/events/community-meeting-st-joseph-s-jan-6-7ee70a/</loc></url>
   <url><loc>https://hudsonhappens.com/events/community-meeting-with-mayor-james-solomon-jan-6-bd09e8/</loc></url>
   <url><loc>https://hudsonhappens.com/events/general-knowledge-trivia-at-black-bear-jan-6-b920bf/</loc></url>
@@ -239,7 +239,6 @@
   <url><loc>https://hudsonhappens.com/events/the-vazopolos-music-school-new-year-s-piano-recital-jan-30-9c9442/</loc></url>
   <url><loc>https://hudsonhappens.com/events/vision-board-making-jan-30-eb52d5/</loc></url>
   <url><loc>https://hudsonhappens.com/events/jersey-city-connects-arsenal-vs-manchester-city-watch-p-jan-31-b404bb/</loc></url>
-  <url><loc>https://hudsonhappens.com/events/krayon-kare-play-connect-jan-31-243b70/</loc></url>
   <url><loc>https://hudsonhappens.com/events/saint-peters-peacocks-mens-basketball-vs-niagra-univers-jan-31-6704b9/</loc></url>
   <url><loc>https://hudsonhappens.com/events/niagara-purple-eagles-at-saint-peter-s-peacocks-mens-ba-jan-31-0861f8/</loc></url>
   <url><loc>https://hudsonhappens.com/events/places-i-saw-you-last-jan-31-5e5953/</loc></url>
@@ -314,9 +313,10 @@
   <url><loc>https://hudsonhappens.com/new-years-eve/</loc></url>
   <url><loc>https://hudsonhappens.com/jersey-city/new-years-eve/</loc></url>
   <url><loc>https://hudsonhappens.com/hoboken/new-years-eve/</loc></url>
+  <url><loc>https://hudsonhappens.com/bayonne/new-years-eve/</loc></url>
   <url><loc>https://hudsonhappens.com/advertise/</loc></url>
-  <url><loc>https://hudsonhappens.com/venues/hyatt-regency-jersey-city-on-the-hudson/</loc></url>
   <url><loc>https://hudsonhappens.com/venues/restaurant-of-the-week/</loc></url>
+  <url><loc>https://hudsonhappens.com/venues/hyatt-regency-jersey-city-on-the-hudson/</loc></url>
   <url><loc>https://hudsonhappens.com/venues/the-hoboken-biergarten/</loc></url>
   <url><loc>https://hudsonhappens.com/venues/the-hutton-bar-and-grill/</loc></url>
   <url><loc>https://hudsonhappens.com/venues/the-ashford/</loc></url>

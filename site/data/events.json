@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31T21:19:32.297600-05:00",
+ "generated": "2027-01-01T12:49:24.599910-05:00",
  "sources": {
-  "jersey_city_gov": 157,
+  "jersey_city_gov": 155,
   "bayonne_library": 377,
   "hoboken_library": 95,
   "stevens": 71,
@@ -9,30 +9,10 @@
   "luma": 16,
   "ticketmaster": 14,
   "seatgeek": 23,
-  "eventbrite": 361,
+  "eventbrite": 335,
   "serpapi_google_events": 76
  },
  "events": [
-  {
-   "id": "eventbrite:1979284761001",
-   "title": "Foodies + New Friends Weekly: Jersey City | 2026 Dinner Club",
-   "description": "Join us for cozy dinners with locals to share experiences, make new connections, and support local business! Restaurant hopping each week!",
-   "start": "2026-01-01T19:00:00-05:00",
-   "end": "2026-12-31T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "4th Street, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-weekly-jersey-city-2026-dinner-club-tickets-1979284761001",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1117045753%2F2665070848231%2F1%2Foriginal.20250908-025603?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&s=7f94cbd2d1b0f1c0ee0ae30c273c222b",
-   "price": "$109+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-weekly-jersey-city-2026-dinner-club-jan-1-87f917/"
-  },
   {
    "id": "JC Families:108453-1795161600-1826733600@jcfamilies.com",
    "title": "Autism 2026",
@@ -54,26 +34,6 @@
    "path": "/events/autism-2026-nov-20-7a94b8/"
   },
   {
-   "id": "eventbrite:2002891795276",
-   "title": "Holiday Spirits at The Exchange",
-   "description": "Celebrate the season with four festive cocktails available throughout December.",
-   "start": "2026-12-01T07:00:00-05:00",
-   "end": "2026-12-31T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/holiday-spirits-at-the-exchange-tickets-2002891795276",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194975874%2F2894508074541%2F1%2Foriginal.20261003-160145?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8af8f5d3c25c41a7f7b68aa81fd78e28",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": true,
-   "path": "/events/holiday-spirits-at-the-exchange-dec-1-6c518a/"
-  },
-  {
    "id": "JC Families:108668-1798365600-1798995600@jcfamilies.com",
    "title": "The Power of Poison Exhibition at Liberty Science Center",
    "description": "Whether as a defense against predators, a magical source of immortality, a lethal weapon, or a lifesaving medical treatment, the story of poison is full of surprising turns. \nThis premium exhibition organized by the American Museum of Natural History explores the many facets of poison\u2014its roles in nature, history, myth, health, and forensic science\u2014and shows the immense power of transformation that can be contained in a tiny drop. \nLifelike models and interactive exhibits illustrate how poisons show up in the natural world. The exhibition also features unique live presentations by the Science ",
@@ -92,409 +52,6 @@
    ],
    "free": false,
    "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
-  },
-  {
-   "id": "eventbrite:2007011808346",
-   "title": "NYE Dinner at The Hutton",
-   "description": "Make reservations on OPEN TABLE  for dinner with everyone you love through 11PM! Families welcome with a \u201cKid Friendly Ball Drop\u201d at 7pm!",
-   "start": "2026-12-31T16:00:00-05:00",
-   "end": "2026-12-31T23:00:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/nye-dinner-at-the-hutton-tickets-2007011808346",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199918149%2F196151990297%2F1%2Foriginal.20261216-173800?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=502ffbeda76d620aa502353c299814a5",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/nye-dinner-at-the-hutton-dec-31-f6f967/"
-  },
-  {
-   "id": "eventbrite:2002342991790",
-   "title": "Glitter Glow: New Year's Eve Gala",
-   "description": "Three-course prix fixe dinner, live entertainment, champagne selections and a Glitter Glow celebration.",
-   "start": "2026-12-31T17:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/glitter-glow-new-years-eve-gala-tickets-2002342991790",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194979353%2F2894508074541%2F1%2Foriginal.20261003-173229?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e1a5d6e26a1f69508819e643aff0e0dc",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/glitter-glow-new-year-s-eve-gala-dec-31-ca1f54/"
-  },
-  {
-   "id": "eventbrite:2003479028707",
-   "title": "$19 LOBSTER DINNER THURSDAYS AT THE ASHFORD | JERSEY CITY",
-   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
-   "start": "2026-12-31T17:00:00-05:00",
-   "end": "2026-12-31T23:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ashford",
-   "address": "145 Newark Avenue, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-tickets-2003479028707",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898544%2F2997424828956%2F1%2Foriginal.20261015-202957?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.485&fp-y=0.698&s=7962b536f13b7cdd26627c927213c8d2",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/19-lobster-dinner-thursdays-at-the-ashford-jersey-city-dec-31-cb4091/"
-  },
-  {
-   "id": "eventbrite:2003479281463",
-   "title": "$19 LOBSTER DINNER THURSDAYS AT SIX26 | JERSEY CITY",
-   "description": "Get your claws on a $19 lobster feast every Thursday and treat yourself to some serious seafood vibes!",
-   "start": "2026-12-31T17:00:00-05:00",
-   "end": "2026-12-31T23:00:00-05:00",
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/19-lobster-dinner-thursdays-at-six26-jersey-city-tickets-2003479281463",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195898875%2F2997424828956%2F1%2Foriginal.20261015-203426?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.222&s=b217c2fdd7ff13b036634efc189a008d",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/19-lobster-dinner-thursdays-at-six26-jersey-city-dec-31-930f06/"
-  },
-  {
-   "id": "eventbrite:2003959091588",
-   "title": "Jersey City New Years Eve Bar Crawl 2027",
-   "description": "Celebrate Jersey City  New Year's Eve in style with the best NYE bar crawl! Join us on December 31st 2026 for unforgettable memories!",
-   "start": "2026-12-31T18:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "BOOTS & BONES",
-   "address": "116 Newark Avenue, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/jersey-city-new-years-eve-bar-crawl-2027-tickets-2003959091588",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196667373%2F2161917795983%2F1%2Foriginal.20261027-093927?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=29182a36286eac7d777a89038478434e",
-   "price": "$0+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/jersey-city-new-years-eve-bar-crawl-2027-dec-31-e412e6/"
-  },
-  {
-   "id": "eventbrite:1406594585269",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
-   "start": "2026-12-31T19:00:00-05:00",
-   "end": "2026-12-31T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "221 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594585269",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/dance-party-at-madd-hatter-dec-31-5219f3/"
-  },
-  {
-   "id": "eventbrite:1986557165960",
-   "title": "Foodies + New Friends: Bayonne | Dinner Meetup (DUOS EDITION)",
-   "description": "Connect with another friendly local in the city, meet your next collaborator or friend, + give back! A different restaurant each gathering!",
-   "start": "2026-12-31T19:00:00-05:00",
-   "end": "2026-12-31T22:00:00-05:00",
-   "all_day": false,
-   "venue": "Restaurant of the Week",
-   "address": "Broadway, Bayonne, NJ 07002",
-   "city": "Bayonne",
-   "url": "https://www.eventbrite.com/e/foodies-new-friends-bayonne-dinner-meetup-duos-edition-tickets-1986557165960",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180785449%2F2972884566231%2F1%2Foriginal.20260326-193902?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.541&fp-y=0.388&s=d88cf21d9149e43871237ad2cdc18400",
-   "price": "$33+",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": false,
-   "path": "/events/foodies-new-friends-bayonne-dinner-meetup-duos-edition-dec-31-2ffebb/"
-  },
-  {
-   "id": "eventbrite:2008116397201",
-   "title": "Green Rock Hoboken New Years Eve Party 2027",
-   "description": "Ring in 2027 at Green Rock in Hoboken, NJ: 4-hour premium open bar, food buffet, DJ and champagne toast. Dec 31, 8 PM-2 AM. 21+",
-   "start": "2026-12-31T20:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "Green Rock Tap & Grill",
-   "address": "70 Hudson Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/green-rock-hoboken-new-years-eve-party-2027-tickets-2008116397201",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200507534%2F3014637355088%2F1%2Foriginal.20261229-022417?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=d1ce7386c24ba2a15ad659fb199c559e",
-   "price": "$115+",
-   "source": "Eventbrite",
-   "categories": [
-    "Music",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/green-rock-hoboken-new-years-eve-party-2027-dec-31-9a8e8c/"
-  },
-  {
-   "id": "eventbrite:1996323803235",
-   "title": "New Year's Eve Masquerade at Tally Ho",
-   "description": "Unmask the night. Welcome the new year.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2026-12-31T23:30:00-05:00",
-   "all_day": false,
-   "venue": "Tally-Ho",
-   "address": "215 Washington Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/new-years-eve-masquerade-at-tally-ho-tickets-1996323803235",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198447950%2F234542736450%2F1%2Foriginal.20261121-150156?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.015&fp-y=0.487&s=0fc08c16d46f40fd5be65b8587adfda2",
-   "price": "$47+",
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/new-year-s-eve-masquerade-at-tally-ho-dec-31-f378e5/"
-  },
-  {
-   "id": "eventbrite:1995094469264",
-   "title": "All Access NYE Party Pass NYE 27 HOB",
-   "description": "Bring your friends to Hoboken NYE with an All Access Pass featuring The Ainsworth Hoboken, The Lola, and multiple party spots.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ainsworth Hoboken",
-   "address": "310 Sinatra Drive, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/all-access-nye-party-pass-nye-27-hob-tickets-1995094469264",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1189550003%2F3003363033438%2F1%2Foriginal.20260724-143620?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2361d76db5c06ef8e59702f1b1026a07",
-   "price": "Paid",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/all-access-nye-party-pass-nye-27-hob-dec-31-14bfbe/"
-  },
-  {
-   "id": "eventbrite:1995098893497",
-   "title": "Ainsworth Hoboken NYE 27 HOB",
-   "description": "Celebrate Hoboken NYE with friends or come solo to meet new people, enjoy a 5 hour open bar, DJ, dancing, and waterfront views.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T04:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ainsworth Hoboken",
-   "address": "310 Sinatra Drive, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/ainsworth-hoboken-nye-27-hob-tickets-1995098893497",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194939461%2F3016026460231%2F1%2Foriginal.20261002-203339?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=19f87fcb92f7ea7b5ad9ea926b9ce235",
-   "price": "$52+",
-   "source": "Eventbrite",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/ainsworth-hoboken-nye-27-hob-dec-31-49d0d2/"
-  },
-  {
-   "id": "eventbrite:1988898225131",
-   "title": "2027 Posh W Hotel VIP Hoboken New Year's Eve Party",
-   "description": "Join us for a swanky New Year's Eve Party in Hoboken. Posh brings you 4hrs of prepaid drinks, top Hoboken DJs & LED Countdown experience.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T01:30:00-05:00",
-   "all_day": false,
-   "venue": "W Hotel Hoboken",
-   "address": "225 River St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2027-posh-w-hotel-vip-hoboken-new-years-eve-party-tickets-1988898225131",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198631141%2F401761721573%2F1%2Foriginal.20261124-190116?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.837&fp-y=0.854&s=f84b7f4ca23369199dadccd16bdffd7f",
-   "price": "$229+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/2027-posh-w-hotel-vip-hoboken-new-year-s-eve-party-dec-31-5b3f2e/"
-  },
-  {
-   "id": "eventbrite:2001695157099",
-   "title": "2027 Posh W Hotel Hoboken New Year's Eve Party",
-   "description": "Join us for a swanky New Year's Eve Party in Hoboken. Posh brings you 4hrs of prepaid drinks, top Hoboken DJs & LED Countdown experience.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T01:30:00-05:00",
-   "all_day": false,
-   "venue": "W Hotel Hoboken",
-   "address": "225 River St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/2027-posh-w-hotel-hoboken-new-years-eve-party-tickets-2001695157099",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198630785%2F401761721573%2F1%2Foriginal.20261124-185611?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.894&fp-y=0.913&s=778903b9af4f9407a2b0e618f4ae3608",
-   "price": "$124+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/2027-posh-w-hotel-hoboken-new-year-s-eve-party-dec-31-9e38ce/"
-  },
-  {
-   "id": "eventbrite:1991466300313",
-   "title": "The W Hotel Hoboken NYE Party 2027",
-   "description": "Celebrate New Year\u2019s Eve at W Hoboken with great music, skyline views, and an unforgettable night. Join us for the ultimate NYE celebration!",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T01:30:00-05:00",
-   "all_day": false,
-   "venue": "W Hoboken",
-   "address": "225 River Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/the-w-hotel-hoboken-nye-party-2027-tickets-1991466300313",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1186589713%2F131949733542%2F1%2Foriginal.20260610-133347?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c56c9eeee904013a370fcf23ddee464d",
-   "price": "$169+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/the-w-hotel-hoboken-nye-party-2027-dec-31-3d0fe4/"
-  },
-  {
-   "id": "eventbrite:2003999463341",
-   "title": "The Shannon Hoboken New Years Eve Party 2027",
-   "description": "Join us for the best Hoboken New Years Eve 2027 Party at The Shannon! Experience Hoboken NYE at one of the best bars with a 4 hour open bar!",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "The Shannon",
-   "address": "106 1st St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/the-shannon-hoboken-new-years-eve-party-2027-tickets-2003999463341",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196777872%2F131949733542%2F1%2Foriginal.20261028-154817?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a4535e93e085af6767529cb706b2f76f",
-   "price": "$104+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/the-shannon-hoboken-new-years-eve-party-2027-dec-31-6462e9/"
-  },
-  {
-   "id": "eventbrite:2005788117253",
-   "title": "The Hoboken Biergarten New Years Eve Party 2027",
-   "description": "If you are looking for things to do in Hoboken for NYE look no further! Attend The Hoboken Biergarten New Years Eve Party to ring in 2027!",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "The Hoboken Biergarten",
-   "address": "1422 Grand Street, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/the-hoboken-biergarten-new-years-eve-party-2027-tickets-2005788117253",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199066297%2F131949733542%2F1%2Foriginal.20261202-154106?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.464&fp-y=0.481&s=a35e15474d0b39f8c12459b4f5f4f9b4",
-   "price": "$26+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/the-hoboken-biergarten-new-years-eve-party-2027-dec-31-58f2b3/"
-  },
-  {
-   "id": "eventbrite:2006904090158",
-   "title": "Texas Arizona Hoboken NYE Party 2027 | Midnight Kiss",
-   "description": "Ring in 2027 at Texas Arizona by the Hoboken PATH: Midnight Kiss NYE party, 9 PM\u20132 AM. Skip the cover with a ticket. Limited tickets.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T02:00:00-05:00",
-   "all_day": false,
-   "venue": "Texas Arizona",
-   "address": "76 River St, Hoboken, NJ 07030",
-   "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/texas-arizona-hoboken-nye-party-2027-midnight-kiss-tickets-2006904090158",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199879364%2F3014637355088%2F1%2Foriginal.20261216-024629?h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=f91dec31fb4127aa58096d33481503e0",
-   "price": "$22+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/texas-arizona-hoboken-nye-party-2027-midnight-kiss-dec-31-b44505/"
-  },
-  {
-   "id": "eventbrite:2008077153823",
-   "title": "The Ashford Jersey City NYE Party 2027",
-   "description": "New Year's Eve at The Ashford on Newark Ave, Jersey City: 9 PM-3 AM, DJ, champagne toast at midnight, plus a Rooftop VIP open bar option.",
-   "start": "2026-12-31T21:00:00-05:00",
-   "end": "2027-01-01T03:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ashford",
-   "address": "145 Newark Ave, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/the-ashford-jersey-city-nye-party-2027-tickets-2008077153823",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200507206%2F131949733542%2F1%2Foriginal.20261229-021621?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.189&fp-y=0.457&s=af8415fc713ce8d5734cb44a71fda48d",
-   "price": "$60+",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/the-ashford-jersey-city-nye-party-2027-dec-31-8eb01b/"
-  },
-  {
-   "id": "eventbrite:2007016949724",
-   "title": "NYE Party at The Hutton",
-   "description": "Celebrate NYE for FREE at The Hutton! Make a reservation online on OpenTable!",
-   "start": "2026-12-31T22:00:00-05:00",
-   "end": "2027-01-01T02:30:00-05:00",
-   "all_day": false,
-   "venue": "The Hutton Bar and Grill",
-   "address": "225 Hutton St., Jersey City, NJ 07307",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/nye-party-at-the-hutton-tickets-2007016949724",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199918562%2F196151990297%2F1%2Foriginal.20261216-174601?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.311&fp-y=0.207&s=d5062db3e77c421b4a1810af2a38c8ce",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/nye-party-at-the-hutton-dec-31-f187b4/"
-  },
-  {
-   "id": "eventbrite:2008098712305",
-   "title": "BollyX with Arayna Singh",
-   "description": "Sweat, dance & unleash your inner Bollywood star! A high-energy BollyX cardio workout with Bollywood-inspired moves. All levels! \u2728",
-   "start": "2027-01-01T11:00:00-05:00",
-   "end": "2027-01-01T12:00:00-05:00",
-   "all_day": false,
-   "venue": "Fluid Arts Studio",
-   "address": "99 Mallory Ave, Jersey City, NJ 07304",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/bollyx-with-arayna-singh-tickets-2008098712305",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200499637%2F3009697406825%2F1%2Foriginal.20261228-231332?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.017&fp-y=0.543&s=8226ecd98142cc0da716df700520b650",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Fitness & Wellness"
-   ],
-   "free": true,
-   "path": "/events/bollyx-with-arayna-singh-jan-1-b1c048/"
   },
   {
    "id": "eventbrite:1986851364917",
@@ -620,15 +177,15 @@
   },
   {
    "id": "eventbrite:1406594595299",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-01T19:00:00-05:00",
    "end": "2027-01-01T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594595299",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594595299",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -638,7 +195,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-1-64e5c0/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-1-64e5c0/"
   },
   {
    "id": "eventbrite:1831587831509",
@@ -804,15 +361,15 @@
   },
   {
    "id": "eventbrite:1406594605329",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-02T19:00:00-05:00",
    "end": "2027-01-02T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594605329",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594605329",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -822,7 +379,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-2-f2773d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-2-f2773d/"
   },
   {
    "id": "google:davideastonbandduowithrob20270102jerseycity",
@@ -2164,15 +1721,15 @@
   },
   {
    "id": "eventbrite:1406594615359",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-07T19:00:00-05:00",
    "end": "2027-01-07T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594615359",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594615359",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -2182,7 +1739,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-7-29838b/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-7-29838b/"
   },
   {
    "id": "eventbrite:2005923133089",
@@ -2492,15 +2049,15 @@
   },
   {
    "id": "eventbrite:1406594625389",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-08T19:00:00-05:00",
    "end": "2027-01-08T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594625389",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594625389",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -2510,7 +2067,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-8-28af2d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-8-28af2d/"
   },
   {
    "id": "eventbrite:2006676088198",
@@ -2862,15 +2419,15 @@
   },
   {
    "id": "eventbrite:1406594635419",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-09T19:00:00-05:00",
    "end": "2027-01-09T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594635419",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594635419",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -2880,7 +2437,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-9-21fd0d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-9-21fd0d/"
   },
   {
    "id": "eventbrite:2007070912127",
@@ -4347,15 +3904,15 @@
   },
   {
    "id": "eventbrite:1406594645449",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-14T19:00:00-05:00",
    "end": "2027-01-14T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594645449",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594645449",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -4365,7 +3922,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-14-fa456d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-14-fa456d/"
   },
   {
    "id": "eventbrite:1316854269569",
@@ -4633,15 +4190,15 @@
   },
   {
    "id": "eventbrite:1406594655479",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-15T19:00:00-05:00",
    "end": "2027-01-15T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594655479",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594655479",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -4651,7 +4208,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-15-6e02e6/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-15-6e02e6/"
   },
   {
    "id": "google:strangersstoppingstrangersintheplanetarium20270115jerseycity",
@@ -4860,15 +4417,15 @@
   },
   {
    "id": "eventbrite:1406594665509",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-16T19:00:00-05:00",
    "end": "2027-01-16T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594665509",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594665509",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -4878,7 +4435,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-16-34b173/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-16-34b173/"
   },
   {
    "id": "google:strangersstoppingstrangersintheplanetarium20270116jerseycity",
@@ -5995,15 +5552,15 @@
   },
   {
    "id": "eventbrite:1406594675539",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-21T19:00:00-05:00",
    "end": "2027-01-21T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594675539",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594675539",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -6013,7 +5570,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-21-a987b3/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-21-a987b3/"
   },
   {
    "id": "eventbrite:2007083872893",
@@ -6263,15 +5820,15 @@
   },
   {
    "id": "eventbrite:1406594685569",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-22T19:00:00-05:00",
    "end": "2027-01-22T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594685569",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594685569",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -6281,7 +5838,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-22-2fdf7c/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-22-2fdf7c/"
   },
   {
    "id": "google:candlelighttributetofleetwoodmac20270122jerseycity",
@@ -6546,15 +6103,15 @@
   },
   {
    "id": "eventbrite:1406594695599",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-23T19:00:00-05:00",
    "end": "2027-01-23T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594695599",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594695599",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -6564,7 +6121,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-23-69d326/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-23-69d326/"
   },
   {
    "id": "ticketmaster:vv1FFZ_fjb77ZdCAA",
@@ -7744,15 +7301,15 @@
   },
   {
    "id": "eventbrite:1406594705629",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-28T19:00:00-05:00",
    "end": "2027-01-28T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594705629",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594705629",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -7762,7 +7319,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-28-076002/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-28-076002/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18318402",
@@ -7990,15 +7547,15 @@
   },
   {
    "id": "eventbrite:1406594715659",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-29T19:00:00-05:00",
    "end": "2027-01-29T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594715659",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594715659",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -8008,7 +7565,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-29-51497c/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-29-51497c/"
   },
   {
    "id": "eventbrite:2006676091207",
@@ -8194,15 +7751,15 @@
   },
   {
    "id": "eventbrite:1406594725689",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-01-30T19:00:00-05:00",
    "end": "2027-01-30T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594725689",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594725689",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -8212,7 +7769,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-jan-30-d17a1a/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-30-d17a1a/"
   },
   {
    "id": "google:laurahulljazztrioreturns20270130jerseycity",
@@ -8880,15 +8437,15 @@
   },
   {
    "id": "eventbrite:1406594735719",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-04T19:00:00-05:00",
    "end": "2027-02-04T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594735719",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594735719",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -8898,7 +8455,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-4-b19930/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-4-b19930/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-17068944",
@@ -8983,15 +8540,15 @@
   },
   {
    "id": "eventbrite:1406594745749",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-05T19:00:00-05:00",
    "end": "2027-02-05T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594745749",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594745749",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -9001,7 +8558,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-5-ce9f72/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-5-ce9f72/"
   },
   {
    "id": "eventbrite:2006676092210",
@@ -9045,15 +8602,15 @@
   },
   {
    "id": "eventbrite:1406594755779",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-06T19:00:00-05:00",
    "end": "2027-02-06T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594755779",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594755779",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -9063,7 +8620,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-6-639401/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-6-639401/"
   },
   {
    "id": "eventbrite:2008103050280",
@@ -9451,15 +9008,15 @@
   },
   {
    "id": "eventbrite:1406594765809",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-11T19:00:00-05:00",
    "end": "2027-02-11T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594765809",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594765809",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -9469,7 +9026,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-11-ccc5f7/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-11-ccc5f7/"
   },
   {
    "id": "eventbrite:1316854279599",
@@ -9554,15 +9111,15 @@
   },
   {
    "id": "eventbrite:1406594775839",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-12T19:00:00-05:00",
    "end": "2027-02-12T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594775839",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594775839",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -9572,7 +9129,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-12-3324a7/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-12-3324a7/"
   },
   {
    "id": "Stevens Institute:bDkdlyyk1K2BAIN7D4P0",
@@ -9698,15 +9255,15 @@
   },
   {
    "id": "eventbrite:1406594785869",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-13T19:00:00-05:00",
    "end": "2027-02-13T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594785869",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594785869",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -9716,7 +9273,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-13-a41c54/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-13-a41c54/"
   },
   {
    "id": "Stevens Institute:Dun7lX7atGPv6oo5KYcT",
@@ -10102,15 +9659,15 @@
   },
   {
    "id": "eventbrite:1406594795899",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-18T19:00:00-05:00",
    "end": "2027-02-18T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594795899",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594795899",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -10120,7 +9677,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-18-39c257/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-18-39c257/"
   },
   {
    "id": "eventbrite:1977992390486",
@@ -10186,15 +9743,15 @@
   },
   {
    "id": "eventbrite:1406594805929",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-19T19:00:00-05:00",
    "end": "2027-02-19T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594805929",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594805929",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -10204,7 +9761,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-19-b77853/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-19-b77853/"
   },
   {
    "id": "google:acoustic20270219bayonne",
@@ -10370,15 +9927,15 @@
   },
   {
    "id": "eventbrite:1406594815959",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-20T19:00:00-05:00",
    "end": "2027-02-20T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594815959",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594815959",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -10388,7 +9945,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-20-6af50a/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-20-6af50a/"
   },
   {
    "id": "Stevens Institute:UD8pNiRE8k7GKMtTRikc",
@@ -10753,15 +10310,15 @@
   },
   {
    "id": "eventbrite:1406594825989",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-25T19:00:00-05:00",
    "end": "2027-02-25T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594825989",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594825989",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -10771,7 +10328,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-25-ffc20d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-25-ffc20d/"
   },
   {
    "id": "Bayonne Public Library:LibCal-17197-18318422",
@@ -10916,15 +10473,15 @@
   },
   {
    "id": "eventbrite:1406594836019",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-26T19:00:00-05:00",
    "end": "2027-02-26T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594836019",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594836019",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -10934,7 +10491,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-26-e1129d/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-26-e1129d/"
   },
   {
    "id": "eventbrite:2006676095219",
@@ -11040,15 +10597,15 @@
   },
   {
    "id": "eventbrite:1406594846049",
-   "title": "Dance Party at Madd Hatter",
-   "description": "Get ready to bust a move and groove all night long at the Dance Party at Madd Hatter - it's going to be lit!",
+   "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
+   "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
    "start": "2027-02-27T19:00:00-05:00",
    "end": "2027-02-27T22:00:00-05:00",
    "all_day": false,
    "venue": "Madd Hatter Hoboken",
    "address": "221 Washington Street, Hoboken, NJ 07030",
    "city": "Hoboken",
-   "url": "https://www.eventbrite.com/e/dance-party-at-madd-hatter-tickets-1406594846049",
+   "url": "https://www.eventbrite.com/e/hoboken-friday-saturday-night-dance-party-madd-hatter-tickets-1406594846049",
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1049405253%2F1927671691523%2F1%2Foriginal.20250609-233401?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.520210170025&fp-y=0.489956985652&s=e25895bf0973affcc40406e03d5f2bad",
    "price": "Free",
    "source": "Eventbrite",
@@ -11058,7 +10615,7 @@
     "Nightlife"
    ],
    "free": true,
-   "path": "/events/dance-party-at-madd-hatter-feb-27-73d336/"
+   "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-feb-27-73d336/"
   },
   {
    "id": "JC Families:108831-1803758400-1803769200@jcfamilies.com",
@@ -11139,6 +10696,87 @@
    ],
    "free": true,
    "path": "/events/writers-circle-monthly-meet-up-mar-1-491525/"
+  },
+  {
+   "id": "google:sunriseyogacollectiveeastcoast20270302hoboken",
+   "title": "Sunrise Yoga Collective \u2013 East Coast",
+   "description": "",
+   "start": "2027-03-02T07:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Pier A Park",
+   "address": "Pier A Park, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=Pier+A+Park&ludocid=5801791240584762090&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShLB65IS1jpoadOrRkaEBw_DQjPZ2Ufka1D8XbQhzwNo-7D5TxpO1hPQZagG_SMq8aLHMVmRrwPkp7ILw",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Fitness & Wellness"
+   ],
+   "free": false,
+   "path": "/events/sunrise-yoga-collective-east-coast-mar-2-96157b/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18318424",
+   "title": "ESL Class",
+   "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
+   "start": "2027-03-02T10:00:00-05:00",
+   "end": "2027-03-02T12:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classroom A, Classroom B, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18318424",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/esl-class-mar-2-835c1f/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18140972",
+   "title": "Kidney Wellness Workshop",
+   "description": "This interactive class, led by certified kidney care educators will provide you with the knowledge to protect your kidney health. Whether you are looking to prevent kidney disease, manage existing conditions, or simply learn more about these vital organs, this class is for you.",
+   "start": "2027-03-02T10:30:00-05:00",
+   "end": "2027-03-02T13:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Classrooms C&D, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18140972",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Fitness & Wellness",
+    "Learning"
+   ],
+   "free": true,
+   "path": "/events/kidney-wellness-workshop-mar-2-66c879/"
+  },
+  {
+   "id": "Stevens Institute:zCklJrImU2mDjTggxPi1",
+   "title": "Stevens Baseball vs Ramapo",
+   "description": "Game",
+   "start": "2027-03-02T12:30:00-05:00",
+   "end": "2027-03-02T18:00:00-05:00",
+   "all_day": false,
+   "venue": "Schaefer DeBaun Field 1",
+   "address": "Schaefer DeBaun Field 1",
+   "city": "Hoboken",
+   "url": "https://events.stevens.edu/",
+   "image": null,
+   "price": null,
+   "source": "Stevens Institute",
+   "categories": [
+    "Sports"
+   ],
+   "free": false,
+   "path": "/events/stevens-baseball-vs-ramapo-mar-2-de440c/"
   }
  ]
 }

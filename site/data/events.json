@@ -1,16 +1,16 @@
 {
- "generated": "2027-01-01T12:49:24.599910-05:00",
+ "generated": "2027-01-01T21:21:16.873094-05:00",
  "sources": {
   "jersey_city_gov": 155,
   "bayonne_library": 377,
   "hoboken_library": 95,
-  "stevens": 71,
+  "stevens": 73,
   "jc_families": 3,
   "luma": 16,
   "ticketmaster": 14,
-  "seatgeek": 23,
+  "seatgeek": 22,
   "eventbrite": 335,
-  "serpapi_google_events": 76
+  "serpapi_google_events": 55
  },
  "events": [
   {
@@ -54,128 +54,6 @@
    "path": "/events/the-power-of-poison-exhibition-at-liberty-science-cente-dec-27-10fd19/"
   },
   {
-   "id": "eventbrite:1986851364917",
-   "title": "Power Lunch for People on the Go",
-   "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
-   "start": "2027-01-01T11:30:00-05:00",
-   "end": "2027-01-01T14:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/power-lunch-for-people-on-the-go-tickets-1986851364917",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1156281893%2F2894508074541%2F1%2Foriginal.20251017-214945?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5651cd982fe95080b9883bc88a1eed42",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/power-lunch-for-people-on-the-go-jan-1-27507b/"
-  },
-  {
-   "id": "eventbrite:1986851555487",
-   "title": "Feel Good Friday \u2013 Drinks & Bites Overlooking the Manhattan Skyline",
-   "description": "Feel Good Friday at The Exchange 4\u20137 PM: skyline views, $14 Espresso Martinis, $13 drinks, $16 bites\u2014get it in a $80 Espresso Tower.",
-   "start": "2027-01-01T16:00:00-05:00",
-   "end": "2027-01-01T19:00:00-05:00",
-   "all_day": false,
-   "venue": "Hyatt Regency Jersey City on the Hudson",
-   "address": "2 Exchange Place, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/feel-good-friday-drinks-bites-overlooking-the-manhattan-skyline-tickets-1986851555487",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185620581%2F2894508074541%2F1%2Foriginal.20260528-150746?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.199&fp-y=0.339&s=a6ee7f0d9e47f18c179337e698d2e0fc",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/feel-good-friday-drinks-bites-overlooking-the-manhattan-jan-1-aa5bb4/"
-  },
-  {
-   "id": "eventbrite:1999736748446",
-   "title": "$5 FRIDAYS JERSEY CITY | HAPPY HOUR \u2192 TOP DJS + 2-FOR-1 BOTTLES",
-   "description": "Kick off your weekend with killer DJs and unbeatable 2-for-1 bottle deals at $5 Fridays!",
-   "start": "2027-01-01T16:00:00-05:00",
-   "end": "2027-01-01T20:00:00-05:00",
-   "all_day": false,
-   "venue": "The Ashford",
-   "address": "145 Newark Avenue, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/5-fridays-jersey-city-happy-hour-top-djs-2-for-1-bottles-tickets-1999736748446",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192645557%2F2997424828956%2F1%2Foriginal.20260904-014259?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.477&fp-y=0.856&s=3e9de0df4d799f0dbd198f1380403c6a",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink"
-   ],
-   "free": true,
-   "path": "/events/5-fridays-jersey-city-happy-hour-top-djs-2-for-1-bottle-jan-1-8eec70/"
-  },
-  {
-   "id": "eventbrite:1999737048343",
-   "title": "$5 FRIDAYS AT SIX26 | HAPPY HOUR + DRAG SHOW + TOP DJS",
-   "description": "Kick off your weekend with killer beats, drag vibes, and happy hour specials that won\u2019t break the bank.",
-   "start": "2027-01-01T16:00:00-05:00",
-   "end": "2027-01-01T20:00:00-05:00",
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "128 Christopher Columbus Drive, Jersey City, NJ 07302",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/5-fridays-at-six26-happy-hour-drag-show-top-djs-tickets-1999737048343",
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192643391%2F2997424828956%2F1%2Foriginal.20260904-010942?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.487&fp-y=0.852&s=e9e21ae1f6d46da2ccf67f51da4f1c48",
-   "price": "Free",
-   "source": "Eventbrite",
-   "categories": [
-    "Food & Drink",
-    "Nightlife"
-   ],
-   "free": true,
-   "path": "/events/5-fridays-at-six26-happy-hour-drag-show-top-djs-jan-1-8c36ef/"
-  },
-  {
-   "id": "google:5fridayshappyhourdragshowtopdjs20270101jerseycity",
-   "title": "$5 Fridays | Happy Hour + Drag Show + Top DJs",
-   "description": "",
-   "start": "2027-01-01T16:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Six26 - Lounge and Rooftop",
-   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.facebook.com/events/six26-lounge-and-rooftop-128-christopher-columbus-drive-jersey-city-nj-07302-us/5-fridays-at-six26-happy-hour-drag-show-top-djs/1148821031133022/",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLPIUrZ2_WmhObS_BH6pR0WOaddEHm9M5uDC0RhOWaWkeNCS9pAGywUqwB0ZO_DjosYXfS7OaJ6_ehyqY",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Food & Drink",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/5-fridays-happy-hour-drag-show-top-djs-jan-1-f6ed93/"
-  },
-  {
-   "id": "seatgeek:18540684",
-   "title": "Quinnipiac Bobcats at Saint Peter's Peacocks Womens Basketball",
-   "description": "",
-   "start": "2027-01-01T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Yanitelli Center",
-   "address": "870 Montgomery Street",
-   "city": "Jersey City",
-   "url": "https://seatgeek.com/saint-peter-s-peacocks-womens-basketball-tickets/ncaa-womens-basketball/2027-01-01-6-pm/18540684",
-   "image": null,
-   "price": "Paid",
-   "source": "SeatGeek",
-   "categories": [
-    "Sports"
-   ],
-   "free": false,
-   "path": "/events/quinnipiac-bobcats-at-saint-peter-s-peacocks-womens-bas-jan-1-cd4f90/"
-  },
-  {
    "id": "eventbrite:1406594595299",
    "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
    "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
@@ -217,27 +95,6 @@
    ],
    "free": false,
    "path": "/events/dinner-with-entrepreneurs-hoboken-jan-1-14396f/"
-  },
-  {
-   "id": "google:danceparty20270101hoboken",
-   "title": "Dance Party",
-   "description": "",
-   "start": "2027-01-01T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.facebook.com/events/madd-hatter-hoboken-221-washington-street-hoboken-nj-07030-us/dance-party-at-madd-hatter/981689904525694/",
-   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTksHhtByJ5T6Lo4I3dStP6muW0eMmOtpPfNdsCMnERPXcX9kKVsuYSGzS4oyWiA7vmLqhwlpgf1b-U7bc",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/dance-party-jan-1-a6411f/"
   },
   {
    "id": "google:sunriseyogacollective20270102hoboken",
@@ -451,10 +308,10 @@
    "venue": "Six26 - Lounge and Rooftop",
    "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
    "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d08895c9ca17dbacdf1/images/LCijE32ljwM07gIFMRLh80ypx2hJyfQ3C3BofDwtUkU.jpg",
+   "url": "https://trickdash.com/events/jersey-city/dance-party-at-six26-01e96c40/",
+   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTL-K2YwuAttWPVZGkAvPUMh1Gc74Ya0alDNZyKiVkeX3drA4kF8O8qKhtlgTJoR_rb8r0Y8C25DHU3pJE",
    "price": null,
-   "source": "Google Events",
+   "source": "trickdash.com",
    "categories": [
     "Arts & Culture",
     "Nightlife"
@@ -654,7 +511,7 @@
    "address": "Play! Hoboken, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.google.com/search?q=Play%21+Hoboken&ludocid=5615373856709654540&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d0dee3fbaaa152f9ecf/images/ErM07SW-OmcurvruvvDLT_E9zqyW4UEH_iX06q5hGP8.jpg",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXsR2Dsnia-izxJs1ILnOoGWu49vGznLe4ioOvelIAdogeRmapmxrUORvBKhU-_oEIdbrAj_30-98Ib0I",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -714,7 +571,7 @@
    "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
    "city": "Jersey City",
    "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d08895c9ca17dbacdf1/images/sjm6UgUXGclhjAdXHc-cqtofCCyZuUHv08Tj4JkGunc.jpg",
+   "image": "https://serpapi.com/searches/6b385ec87e70283f7d606390/images/OosdtvAjdqSzpS5FysX3UDaVIHcAK-DHpx9sQF1c3cQ.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -1129,6 +986,26 @@
    ],
    "free": false,
    "path": "/events/dungeons-and-dragons-beginner-friendly-jan-5-02f168/"
+  },
+  {
+   "id": "eventbrite:1985055238655",
+   "title": "From Fog To Focus",
+   "description": "You will learn essential skills that will increase your productivity so you have more margin in your life and business.",
+   "start": "2027-01-05T20:00:00-05:00",
+   "end": "2027-01-05T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Jersey City",
+   "address": "Online via Zoom, Jersey City, NJ 07030",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/from-fog-to-focus-tickets-1985055238655",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179681451%2F199988229301%2F1%2Foriginal.20260312-131323?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7ca8a827dc641855774efddb3e7eadf3",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/from-fog-to-focus-jan-5-9cb637/"
   },
   {
    "id": "City of Jersey City:21468356",
@@ -1763,26 +1640,6 @@
    "path": "/events/free-stand-up-comedy-at-pet-shop-thursday-jan-7th-at-8-jan-7-a2c3d7/"
   },
   {
-   "id": "google:singathatter20270107hoboken",
-   "title": "Sing At Hatter",
-   "description": "",
-   "start": "2027-01-07T21:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQf2_eOpr6VryfvriHFHMWclehWeT4CLEG_RoicAQDuCOI5CMRQl7Q1NKC6UucKLfxzoqSmiZbpVcQ_KuQ",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/sing-at-hatter-jan-7-24d07f/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-17741939",
    "title": "Bayonne Public Schools Class Visit",
    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
@@ -2068,6 +1925,26 @@
    ],
    "free": true,
    "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-8-28af2d/"
+  },
+  {
+   "id": "google:singathatter20270108hoboken",
+   "title": "Sing At Hatter",
+   "description": "",
+   "start": "2027-01-08T19:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "Madd Hatter Hoboken, Hoboken, NJ",
+   "city": "Hoboken",
+   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuj8cUANuX28KTMNNWI71qriUHuA_owZ9yvcB6xTPVlwOMx6IbnfS5GupcTBdkDzDaaCzxH9J5lk0GvVU",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Community"
+   ],
+   "free": false,
+   "path": "/events/sing-at-hatter-jan-8-c137ab/"
   },
   {
    "id": "eventbrite:2006676088198",
@@ -2685,27 +2562,6 @@
    "path": "/events/social-work-drop-in-hours-with-the-city-of-hoboken-jan-11-a67c75/"
   },
   {
-   "id": "hoboken-library:18285434",
-   "title": "Tween-Led Chess Club",
-   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
-   "start": "2027-01-11T15:30:00-05:00",
-   "end": "2027-01-11T17:00:00-05:00",
-   "all_day": false,
-   "venue": "Grand Street Branch",
-   "address": "500 Park Ave, Hoboken",
-   "city": "Hoboken",
-   "url": "https://hobokenlibrary.libnet.info/event/18285434",
-   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Chess_Club.png",
-   "price": "Free",
-   "source": "Hoboken Public Library",
-   "categories": [
-    "Kids & Family",
-    "Sports"
-   ],
-   "free": true,
-   "path": "/events/tween-led-chess-club-jan-11-4dae2c/"
-  },
-  {
    "id": "hoboken-library:18236920",
    "title": "Maker Monday",
    "description": "Meet us for a weekly kid's craft program! Perfect for young artists and their caregivers who are eager to learn and create in a friendly, supportive environment.\n\nOur rotating craft sessions are designed to engage young minds and fine-tune their artistic skills through a variety of themes and materials.\n\nAll materials will be provided, and no prior experience is necessary. We look forward to crafting with you!\n\nQuestions? Please email grandstreet@hobokenlibrary.org.",
@@ -2725,6 +2581,27 @@
    ],
    "free": true,
    "path": "/events/maker-monday-jan-11-14e75a/"
+  },
+  {
+   "id": "hoboken-library:18285434",
+   "title": "Tween-Led Chess Club",
+   "description": "Come and join our chess club at the Grand Street Branch Library!\n\nGuided by Oli, tweens and teens will have the opportunity to play chess together in a supportive environment. Beginner and intermediate players are welcome.\n\nChess Club is for tweens and teens ages 10-15.\n\nChess boards are provided but feel free to bring your own.\n\nThis walk-in program takes place every other Monday in the Study Room of the Grand Street Branch Library.",
+   "start": "2027-01-11T15:30:00-05:00",
+   "end": "2027-01-11T17:00:00-05:00",
+   "all_day": false,
+   "venue": "Grand Street Branch",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/18285434",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Chess_Club.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Sports"
+   ],
+   "free": true,
+   "path": "/events/tween-led-chess-club-jan-11-4dae2c/"
   },
   {
    "id": "City of Jersey City:21458332",
@@ -3601,26 +3478,6 @@
    "path": "/events/hunger-games-movie-trivia-at-black-bear-jan-13-f17773/"
   },
   {
-   "id": "google:therockrevuepart220270113jerseycity",
-   "title": "The Rock Revue (Part 2)",
-   "description": "",
-   "start": "2027-01-13T20:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Pet Shop",
-   "address": "Pet Shop, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.bandsintown.com/e/109160203?app_id=ggl_feed&came_from=289&utm_medium=web&utm_source=ggl_feed&utm_campaign=event",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ08xsG7TOCYoVu2nBMB61L-qEeNmp884bKcXedJfu3gLMBOSov46UJ_zXr2U9Pb3B08LzMUAwEzXp1BE",
-   "price": null,
-   "source": "bandsintown.com",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/the-rock-revue-part-2-jan-13-275b19/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-17068940",
    "title": "Bayonne Public Schools Class Visit",
    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
@@ -4169,6 +4026,27 @@
    "path": "/events/5-fridays-at-six26-happy-hour-drag-show-top-djs-jan-15-e5b594/"
   },
   {
+   "id": "google:5fridayshappyhourdragshowtopdjs20270115jerseycity",
+   "title": "$5 Fridays | Happy Hour + Drag Show + Top DJs",
+   "description": "",
+   "start": "2027-01-15T16:00:00-05:00",
+   "end": null,
+   "all_day": false,
+   "venue": "Six26 - Lounge and Rooftop",
+   "address": "Six26 - Lounge and Rooftop, Jersey City, NJ",
+   "city": "Jersey City",
+   "url": "https://www.google.com/search?q=Six26+-+Lounge+and+Rooftop&ludocid=4615915155582084759&gl=us&hl=en&ibp=gwp;0,7",
+   "image": "https://serpapi.com/searches/6b385ec87e70283f7d606390/images/NjDe40o-7MwLPhw1OU1En42G_3xy86TYh0_2bjoQF3U.jpg",
+   "price": null,
+   "source": "Google Events",
+   "categories": [
+    "Food & Drink",
+    "Nightlife"
+   ],
+   "free": false,
+   "path": "/events/5-fridays-happy-hour-drag-show-top-djs-jan-15-61ce63/"
+  },
+  {
    "id": "luma:evt-FciHe0vpAn70AwR",
    "title": "CRAFT RAVE \u00b7 JERSEY CITY",
    "description": "",
@@ -4209,26 +4087,6 @@
    ],
    "free": true,
    "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-15-6e02e6/"
-  },
-  {
-   "id": "google:strangersstoppingstrangersintheplanetarium20270115jerseycity",
-   "title": "Strangers Stopping Strangers in the Planetarium",
-   "description": "",
-   "start": "2027-01-15T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Liberty Science Center",
-   "address": "Liberty Science Center, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/2005086775521?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrBiRpeMGp_cOfK-gz8g24mR3p-2YAC6r0QYxqqfjIA4F5YOhDof3DmJPUUtv8P4HIxux4OnzxlJF3uVU",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/strangers-stopping-strangers-in-the-planetarium-jan-15-164ec6/"
   },
   {
    "id": "google:acousticfriday20270115bayonne",
@@ -4323,7 +4181,7 @@
    "address": "Play! Hoboken, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.google.com/search?q=Play%21+Hoboken&ludocid=5615373856709654540&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d0dee3fbaaa152f9ecf/images/awCQupZZ1sofgA4mvFpNuIFO6l_VBBPbTwOHdHYZ4ZM.jpg",
+   "image": "https://serpapi.com/searches/6b385ee621fa2c8325d49023/images/bAzzRjp_Z1KiAsbApvcfsv_KejUPzcPKtz5dSlu0TcY.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -4436,26 +4294,6 @@
    ],
    "free": true,
    "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-16-34b173/"
-  },
-  {
-   "id": "google:strangersstoppingstrangersintheplanetarium20270116jerseycity",
-   "title": "Strangers Stopping Strangers in the Planetarium",
-   "description": "",
-   "start": "2027-01-16T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Liberty Science Center",
-   "address": "Liberty Science Center, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.eventbrite.com/e/2005086778530?aff=ebdiglgoogleliveevents",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrBiRpeMGp_cOfK-gz8g24mR3p-2YAC6r0QYxqqfjIA4F5YOhDof3DmJPUUtv8P4HIxux4OnzxlJF3uVU",
-   "price": null,
-   "source": "Eventbrite",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/strangers-stopping-strangers-in-the-planetarium-jan-16-17caba/"
   },
   {
    "id": "google:salsafeveron2social20270116jerseycity",
@@ -4956,10 +4794,10 @@
    "venue": "Madd Hatter Hoboken",
    "address": "Madd Hatter Hoboken, Hoboken, NJ",
    "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d0dee3fbaaa152f9ecf/images/9C6Hg3MX6vDRxpf6x-c-gQErSR3IluMJwCpz-zuhknU.jpg",
+   "url": "https://www.facebook.com/events/madd-hatter-hoboken-221-washington-street-hoboken-nj-07030-us/taco-tuesdays-at-madd-hatter/3518187031851189/",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSv_8v0-0BKOfzDXjaZaS63sFErAGYWyLIAzyAb-Sc7brS1ZPvhS0rGqL2pNcstecqYeZPaFvEPTGYvNDM",
    "price": null,
-   "source": "Google Events",
+   "source": "Facebook",
    "categories": [
     "Community"
    ],
@@ -5311,26 +5149,6 @@
    "path": "/events/tai-chi-workshop-jan-21-ce78b7/"
   },
   {
-   "id": "google:explorationstationinperson20270121bayonne",
-   "title": "Exploration Station In-Person",
-   "description": "",
-   "start": "2027-01-21T10:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Bayonne Public Library",
-   "address": "Bayonne Public Library, Bayonne, NJ",
-   "city": "Bayonne",
-   "url": "https://www.google.com/search?q=Bayonne+Public+Library&ludocid=6328847952100748602&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d1f5d4ad5f07805a5d5/images/Vc4qSJOXFF2fVNrLIKUVSruowVo3Rk4-lS7Xm90gLkk.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/exploration-station-in-person-jan-21-12b249/"
-  },
-  {
    "id": "eventbrite:1986851378959",
    "title": "Power Lunch for People on the Go",
    "description": "Busy day? Refuel fast with our Power Lunch at The Exchange\u2014nutritious, delicious, and served Mon\u2013Fri, 11:30 AM\u20132 PM.",
@@ -5635,27 +5453,6 @@
    "path": "/events/dinner-club-40s-50s-social-dinner-jan-21-e0c11c/"
   },
   {
-   "id": "google:danceparty20270121hoboken",
-   "title": "Dance Party",
-   "description": "",
-   "start": "2027-01-21T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Madd Hatter Hoboken",
-   "address": "Madd Hatter Hoboken, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Madd+Hatter+Hoboken&ludocid=11061895597016784240&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d1c45e422d89100ec59/images/Lu0zFYHJiUTcP9-MoTES7xN-FfQKXdy8ZQ4GpS6vsFg.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Arts & Culture",
-    "Nightlife"
-   ],
-   "free": false,
-   "path": "/events/dance-party-jan-21-bd0805/"
-  },
-  {
    "id": "Bayonne Public Library:LibCal-17197-18318397",
    "title": "ESL Class",
    "description": "Would you like to learn English? Would you like to improve? Learn English to improve your understanding and use of English. You will learn grammar in use, vocabulary, and speaking.\n\nJoin Bayonne Adult ESL at the Bayonne Public Library in Classroom B in the basement for ESL classes! Classes will run January 18th through March 26th. Morning classes will be held from 10 am to 12 pm on Mondays through Fridays. Evening classes will be held from 6:30 pm to 8:30 pm on Wednesdays and Thursdays.\n\nRegister at www.bayonneadultesl.org \n\n***In-person registration and placement testing will be held at the B",
@@ -5839,26 +5636,6 @@
    ],
    "free": true,
    "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-22-2fdf7c/"
-  },
-  {
-   "id": "google:candlelighttributetofleetwoodmac20270122jerseycity",
-   "title": "Candlelight: Tribute to Fleetwood Mac",
-   "description": "",
-   "start": "2027-01-22T20:45:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Saint Peter's University Events Company",
-   "address": "Saint Peter's University Events Company, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.pcs.org/events/candlelight-tribute-fleetwood-mac",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV6rv-62Scj0LZQ7obynU0hegcxPhwsrI0aWUH5TFRM73wpTZkDTGw-IpW6cuG8pT1rbONO_0wC7GgiaU",
-   "price": null,
-   "source": "pcs.org",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/candlelight-tribute-to-fleetwood-mac-jan-22-62e334/"
   },
   {
    "id": "google:thewolfofwallstreetrave20270122hoboken",
@@ -6165,26 +5942,6 @@
    "path": "/events/gary-owen-jan-23-944430/"
   },
   {
-   "id": "google:emberstheband20270123hoboken",
-   "title": "Embers The Band",
-   "description": "",
-   "start": "2027-01-23T22:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Willie McBride\u2019s",
-   "address": "Willie McBride\u2019s, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Willie+McBride%E2%80%99s&ludocid=8162576473449026667&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d1c45e422d89100ec59/images/rOS9p4VoQel_r_TdCiYLbxfv96bEUc9O0SHiHUORZLY.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/embers-the-band-jan-23-258711/"
-  },
-  {
    "id": "eventbrite:1984582766478",
    "title": "Sunday Supper at The Exchange",
    "description": "Unwind Sundays at The Exchange with a $45 Pasta Prix Fixe\u2014your choice of salad, pasta entr\u00e9e, and dessert from 4\u201311 PM.",
@@ -6450,26 +6207,6 @@
    "path": "/events/intuitive-tarot-card-reading-jan-25-73d17b/"
   },
   {
-   "id": "google:noelsagermantrioplusjamsession20270125jerseycity",
-   "title": "Noel Sagerman Trio Plus Jam Session",
-   "description": "",
-   "start": "2027-01-25T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Brightside Tavern",
-   "address": "The Brightside Tavern, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=The+Brightside+Tavern&ludocid=1144250280380696930&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSN3zLU8DJp1JjwOyHTcpyjBvGK0bnGOc7_Wbn39ZDEj9lGEHAbWAYHBRBU9mZI9t1dxbKPU5Ehx0Zgkzs",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/noel-sagerman-trio-plus-jam-session-jan-25-1e4717/"
-  },
-  {
    "id": "City of Jersey City:21468526",
    "title": "JCCS Court Outreach @ Grace Community Services",
    "description": "JCCS Court Outreach Team expands access to court services by offering community events in partnership with local organizations. Individuals may receive assistance finding information about outstanding court cases and fines. Referrals to support services are available on request, including access to peer support.",
@@ -6723,7 +6460,7 @@
    "address": "Play! Hoboken, Hoboken, NJ",
    "city": "Hoboken",
    "url": "https://www.google.com/search?q=Play%21+Hoboken&ludocid=5615373856709654540&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d0dee3fbaaa152f9ecf/images/qu6faqHFs5EJuNT1gsum1bR_vnB3zJYK95XpqdphZbo.jpg",
+   "image": "https://serpapi.com/searches/6b385ee621fa2c8325d49023/images/1_pW7aHgZYAvCRmpbEIuAQP9fJxdhKc95ZivxIR7QwQ.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -7700,7 +7437,7 @@
    "address": "Saint Peter's University, Jersey City, NJ",
    "city": "Jersey City",
    "url": "https://eventseeker.com/jersey-city/573095987-the-jazz-room-a-journey-to-the-heart-of-new-orleans",
-   "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ1X6hPR5xMLUyZHZNd_9-5h0OGsByj0UZww14aODnuIIl9wL8VN62fF7vwiHJpAjVJvSpGVLjG9mVNv44",
+   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4giK1H89DtOz-sj8hCoFNL1Li-FhkPYs5FWcT1pjCpWApiKGa4haNBQpEjtElvJAwuZVrX6yTn3x7QGM",
    "price": null,
    "source": "eventseeker.com",
    "categories": [
@@ -7730,26 +7467,6 @@
    "path": "/events/the-jazz-room-new-orleans-jan-30-0f4482/"
   },
   {
-   "id": "google:livecomedy20270130jerseycity",
-   "title": "Live Comedy",
-   "description": "",
-   "start": "2027-01-30T18:30:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "The Laugh Tour Comedy Club",
-   "address": "The Laugh Tour Comedy Club, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://thelaughradar.com/event/live-comedy-at-the-laugh-tour-comedy-club-7/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXfSBmzx2RhQDDgFV7DHX5aBTf_vyfjF29tDQOoLVl3uFgig6PxK_GsrvcWEmRaeZ0zLWhvirwkop6dk0",
-   "price": null,
-   "source": "thelaughradar.com",
-   "categories": [
-    "Comedy"
-   ],
-   "free": false,
-   "path": "/events/live-comedy-jan-30-351e14/"
-  },
-  {
    "id": "eventbrite:1406594725689",
    "title": "Hoboken Friday & Saturday Night Dance Party | Madd Hatter",
    "description": "Make your weekend in Hoboken! Live DJs, dancing, cocktails and party vibes every Friday and Saturday at Madd Hatter. Choose your date. 21+.",
@@ -7770,46 +7487,6 @@
    ],
    "free": true,
    "path": "/events/hoboken-friday-saturday-night-dance-party-madd-hatter-jan-30-d17a1a/"
-  },
-  {
-   "id": "google:laurahulljazztrioreturns20270130jerseycity",
-   "title": "Laura Hull Jazz Trio Returns",
-   "description": "",
-   "start": "2027-01-30T19:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Maddy Rose Jersey City",
-   "address": "Maddy Rose Jersey City, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://patch.com/new-jersey/jersey-city/calendar/event/20270130/b028075b-f10c-4a23-897c-69c0da7e0078/laura-hull-jazz-trio-returns-to-maddy-rose-restaurant-at-liberty-house",
-   "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVsrXgZp7gpR0UOKolfu76MSjuTu9LfLrF2IcAre8_RS7XVwzWGEut1hi2328nsi2ltCAQAT0t552gOPg",
-   "price": null,
-   "source": "Patch",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/laura-hull-jazz-trio-returns-jan-30-c0dfd6/"
-  },
-  {
-   "id": "google:gardenstateradio20270130hoboken",
-   "title": "Garden State Radio",
-   "description": "",
-   "start": "2027-01-30T22:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Willie McBride\u2019s",
-   "address": "Willie McBride\u2019s, Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.google.com/search?q=Willie+McBride%E2%80%99s&ludocid=8162576473449026667&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d1c45e422d89100ec59/images/jNPBPXvPN1aw58gQwDXQk0yVSbbNaA3gy5NY0YX0YhQ.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Outdoors"
-   ],
-   "free": false,
-   "path": "/events/garden-state-radio-jan-30-5763da/"
   },
   {
    "id": "eventbrite:2007084067475",
@@ -8176,6 +7853,26 @@
    "path": "/events/taco-tuesdays-at-madd-hatter-feb-2-5df60c/"
   },
   {
+   "id": "eventbrite:1985055239658",
+   "title": "From Fog To Focus",
+   "description": "You will learn essential skills that will increase your productivity so you have more margin in your life and business.",
+   "start": "2027-02-02T20:00:00-05:00",
+   "end": "2027-02-02T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Jersey City",
+   "address": "Online via Zoom, Jersey City, NJ 07030",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/from-fog-to-focus-tickets-1985055239658",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179681451%2F199988229301%2F1%2Foriginal.20260312-131323?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7ca8a827dc641855774efddb3e7eadf3",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/from-fog-to-focus-feb-2-fc7aae/"
+  },
+  {
    "id": "Bayonne Public Library:LibCal-17197-17068942",
    "title": "Bayonne Public Schools Class Visit",
    "description": "There will be a class visit from one of the Bayonne Public Schools. This visit is only open to the students of the given school and grade level. Please contact your child's school for more details.",
@@ -8226,7 +7923,7 @@
    "address": "Jersey City Free Public Library: Earl A. Morgan Branch, Jersey City, NJ",
    "city": "Jersey City",
    "url": "https://www.google.com/search?q=Jersey+City+Free+Public+Library%3A+Earl+A.+Morgan+Branch&ludocid=7796987007602756974&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d08895c9ca17dbacdf1/images/wFUEd9zRt_t4EkA8sUlpeXIUeOF9Xxj8sZmUHKtPbs8.jpg",
+   "image": "https://serpapi.com/searches/6b385ec87e70283f7d606390/images/NjDe40o-7MwLPhw1OU1En5F6mBBAypPWXwBZyG0PgTk.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -9774,7 +9471,7 @@
    "address": "The Well & Grill, Bayonne, NJ",
    "city": "Bayonne",
    "url": "https://www.google.com/search?q=The+Well+%26+Grill&ludocid=10116056019807360396&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d1f5d4ad5f07805a5d5/images/a0gBKWAnie9ezICtiGHCngml3u_by2rz0JiqXk6oRVQ.jpg",
+   "image": "https://serpapi.com/searches/6b385efc2d916a53b07002aa/images/DssbgATsY2exNWrc48qsDF06QZwQYsDmDqxUwwR_QJY.jpg",
    "price": null,
    "source": "Google Events",
    "categories": [
@@ -9782,26 +9479,6 @@
    ],
    "free": false,
    "path": "/events/acoustic-feb-19-c32d40/"
-  },
-  {
-   "id": "google:bandofmakebelieve20270219hoboken",
-   "title": "Band of Make Believe",
-   "description": "",
-   "start": "2027-02-19T22:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "River Street Garage, LLC.",
-   "address": "River Street Garage, LLC., Hoboken, NJ",
-   "city": "Hoboken",
-   "url": "https://www.facebook.com/RiverStreetGarageHBKN/",
-   "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvuGXpzURE2BDQPzSacwKVfTnPMWMTe7TBYZJmmZQnDVw4p7RKteeg_cQzBCGzAiQvNWLucK5HTk00PCQ",
-   "price": null,
-   "source": "Facebook",
-   "categories": [
-    "Music"
-   ],
-   "free": false,
-   "path": "/events/band-of-make-believe-feb-19-437886/"
   },
   {
    "id": "eventbrite:2006676094216",
@@ -10412,26 +10089,6 @@
    "path": "/events/who-runs-the-lab-feb-26-bc976a/"
   },
   {
-   "id": "google:candlelighttributetotheboss20270226jerseycity",
-   "title": "Candlelight: Tribute to The Boss",
-   "description": "",
-   "start": "2027-02-26T18:00:00-05:00",
-   "end": null,
-   "all_day": false,
-   "venue": "Saint Peter's University Events Company",
-   "address": "Saint Peter's University Events Company, Jersey City, NJ",
-   "city": "Jersey City",
-   "url": "https://www.google.com/search?q=Saint+Peter%27s+University+Events+Company&ludocid=7662620275376731451&gl=us&hl=en&ibp=gwp;0,7",
-   "image": "https://serpapi.com/searches/6b370d0cec5aa5752115955f/images/1i7EWeqiV7gN1wcsvfVIcxep1ObWjkmC_dnuz0skipQ.jpg",
-   "price": null,
-   "source": "Google Events",
-   "categories": [
-    "Community"
-   ],
-   "free": false,
-   "path": "/events/candlelight-tribute-to-the-boss-feb-26-e9f8e7/"
-  },
-  {
    "id": "ticketmaster:Z7r9jZ1AA7y33",
    "title": "Saint Peters Peacocks Mens Basketball vs. Quinnipiac Bobcats Mens Basketball",
    "description": "",
@@ -10777,6 +10434,107 @@
    ],
    "free": false,
    "path": "/events/stevens-baseball-vs-ramapo-mar-2-de440c/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18159136",
+   "title": "Tween Dungeons & Dragons",
+   "description": "Watched Stranger Things and want to try some Dungeons & Dragons? Looking for a good after school activity? Used to play but can\u2019t find enough friends for a campaign? Want to make some fun new friends?\n\nThen join us at the Bayonne Public Library for Dungeons & Dragons! What\u2019s that? Dungeons & Dragons (D&D) is a fantasy tabletop role-playing game where the players form an adventuring party who explore fantasy worlds together as they embark on epic quests and level up in experience. \n\nThis every-other-Tuesday gaming session is run by a professional Dungeon Master on the following dates:\n\n\tJanuary",
+   "start": "2027-03-02T16:00:00-05:00",
+   "end": "2027-03-02T18:00:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18159136",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/tween-dungeons-dragons-mar-2-eb2e41/"
+  },
+  {
+   "id": "hoboken-library:17866392",
+   "title": "Hibernation Book Club",
+   "description": "Over the next few months we'll slowly read\u00a0Moby Dick by Herman Melville and discuss what we've read.\u00a0 We'll read a set number of chapters each month, enumerated below.\u00a0 It was published in 1851, so there are lots of options to read it online for free, including:\u00a0 \u00a0\n\nhttps://www.gutenberg.org/ebooks/2701\u00a0\n\nhttps://www.kolbefoundation.org/gbookswebsite/studentlibrary/greatestbooks/aaabooks/melville/mdtoc.htm\u00a0\n\nhttps://mobydick.wales/contents/\u00a0\n\nRead it online or request a copy and we'll get through it together.\u00a0 Be sure and register to get a unique Zoom link for each meeting, emailed/posted appr",
+   "start": "2027-03-02T18:00:00-05:00",
+   "end": "2027-03-02T19:00:00-05:00",
+   "all_day": false,
+   "venue": "Offsite",
+   "address": "500 Park Ave, Hoboken",
+   "city": "Hoboken",
+   "url": "https://hobokenlibrary.libnet.info/event/17866392",
+   "image": "https://hobokenlibrary.libnet.info/images/events/hobokenlibrary/Hibernation_book_club.png",
+   "price": "Free",
+   "source": "Hoboken Public Library",
+   "categories": [
+    "Kids & Family",
+    "Arts & Culture"
+   ],
+   "free": true,
+   "path": "/events/hibernation-book-club-mar-2-05de66/"
+  },
+  {
+   "id": "Bayonne Public Library:LibCal-17197-18160379",
+   "title": "Adult Dungeons & Dragons",
+   "description": "Watched Stranger Things and want to try some Dungeons & Dragons? Looking for a good after school activity? Used to play but can\u2019t find enough friends for a campaign? Want to make some fun new friends?\n\nThen join us at the Bayonne Public Library for Dungeons & Dragons! What\u2019s that? Dungeons & Dragons (D&D) is a fantasy tabletop role-playing game where the players form an adventuring party who explore fantasy worlds together as they embark on epic quests and level up in experience. \n\nThis every-other-Tuesday gaming session is run by a professional Dungeon Master on the following dates:\n\n\tJanuary",
+   "start": "2027-03-02T18:30:00-05:00",
+   "end": "2027-03-02T20:30:00-05:00",
+   "all_day": false,
+   "venue": "Bayonne Public Library",
+   "address": "Small Programming Room, Bayonne Public Library, 697 Avenue C",
+   "city": "Bayonne",
+   "url": "https://bayonnelibrary.libcal.com/event/18160379",
+   "image": null,
+   "price": "Free",
+   "source": "Bayonne Public Library",
+   "categories": [
+    "Kids & Family"
+   ],
+   "free": true,
+   "path": "/events/adult-dungeons-dragons-mar-2-0499d8/"
+  },
+  {
+   "id": "eventbrite:1397814784649",
+   "title": "Taco Tuesdays at Madd Hatter",
+   "description": "Unlimited Tacos every Tuesday at the madd hatter",
+   "start": "2027-03-02T19:00:00-05:00",
+   "end": "2027-03-02T22:00:00-05:00",
+   "all_day": false,
+   "venue": "Madd Hatter Hoboken",
+   "address": "221 Washington Street, Hoboken, NJ 07030",
+   "city": "Hoboken",
+   "url": "https://www.eventbrite.com/e/taco-tuesdays-at-madd-hatter-tickets-1397814784649",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1046383773%2F1927671691523%2F1%2Foriginal.20250605-061908?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481082800663&fp-y=0.555270522388&s=5600ffa6cc73c5e57593a6505864a6a3",
+   "price": "$0+",
+   "source": "Eventbrite",
+   "categories": [
+    "Food & Drink"
+   ],
+   "free": false,
+   "path": "/events/taco-tuesdays-at-madd-hatter-mar-2-2344fb/"
+  },
+  {
+   "id": "eventbrite:1985055240661",
+   "title": "From Fog To Focus",
+   "description": "You will learn essential skills that will increase your productivity so you have more margin in your life and business.",
+   "start": "2027-03-02T20:00:00-05:00",
+   "end": "2027-03-02T21:00:00-05:00",
+   "all_day": false,
+   "venue": "Jersey City",
+   "address": "Online via Zoom, Jersey City, NJ 07030",
+   "city": "Jersey City",
+   "url": "https://www.eventbrite.com/e/from-fog-to-focus-tickets-1985055240661",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1179681451%2F199988229301%2F1%2Foriginal.20260312-131323?crop=focalpoint&fit=crop&h=200&w=450&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7ca8a827dc641855774efddb3e7eadf3",
+   "price": "Free",
+   "source": "Eventbrite",
+   "categories": [
+    "Tech & Business"
+   ],
+   "free": true,
+   "path": "/events/from-fog-to-focus-mar-2-fd2c0d/"
   }
  ]
 }
